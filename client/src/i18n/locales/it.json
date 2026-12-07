@@ -187,5 +187,38 @@
     "university": "Università",
     "campus": "Campus",
     "finish": "Fine"
+  },
+  "browseOnly": {
+    "banner": "Non sei ancora verificato. Puoi navigare, ma non pubblicare, inviare messaggi o prenotare.",
+    "verifyNow": "Verificati ora",
+    "inReview": "La tua ESNcard è in verifica. Nel frattempo puoi navigare."
+  },
+  "verifyPrompt": {
+    "notNow": "Non ora",
+    "verifyNow": "Verificati ora",
+    "post": {
+      "title": "Verificati per pubblicare",
+      "text": "Solo gli studenti verificati possono pubblicare annunci. Ci vuole circa un minuto."
+    },
+    "message": {
+      "title": "Verificati per scrivere",
+      "text": "Solo gli studenti verificati possono scrivere ai venditori. Ci vuole circa un minuto."
+    },
+    "reserve": {
+      "title": "Verificati per prenotare",
+      "text": "Solo gli studenti verificati possono prenotare. Ci vuole circa un minuto."
+    }
+  },
+  "profile": {
+    "verify": "Verifica di essere uno studente",
+    "inReview": "ESNcard in verifica",
+    "editCampus": "Campus",
+    "adminReviews": "Verifica delle ESNcard",
+    "logOut": "Esci"
+  },
+  "logout": {
+    "title": "Uscire?",
+    "text": "Dovrai accedere di nuovo per inviare messaggi o prenotare.",
+    "confirm": "Esci"
   }
 }

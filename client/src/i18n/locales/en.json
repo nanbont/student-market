@@ -187,5 +187,38 @@
     "university": "University",
     "campus": "Campus",
     "finish": "Finish"
+  },
+  "browseOnly": {
+    "banner": "Not verified yet. You can browse, but not post, message or reserve.",
+    "verifyNow": "Verify now",
+    "inReview": "Your ESNcard is in review. You can browse in the meantime."
+  },
+  "verifyPrompt": {
+    "notNow": "Not now",
+    "verifyNow": "Verify now",
+    "post": {
+      "title": "Verify to post",
+      "text": "Only verified students can post listings. It takes about a minute."
+    },
+    "message": {
+      "title": "Verify to message",
+      "text": "Only verified students can message sellers. It takes about a minute."
+    },
+    "reserve": {
+      "title": "Verify to reserve",
+      "text": "Only verified students can reserve items. It takes about a minute."
+    }
+  },
+  "profile": {
+    "verify": "Verify that you are a student",
+    "inReview": "ESNcard in review",
+    "editCampus": "Campus",
+    "adminReviews": "ESNcard reviews",
+    "logOut": "Log out"
+  },
+  "logout": {
+    "title": "Log out?",
+    "text": "You will need to log in again to message or reserve.",
+    "confirm": "Log out"
   }
 }
