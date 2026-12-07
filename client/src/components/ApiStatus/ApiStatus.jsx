@@ -1,20 +1,16 @@
-import { useEffect, useState } from 'react';
+import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import { apiRequest } from '../../lib/api.js';
 import styles from './ApiStatus.module.css';
 
 export default function ApiStatus() {
   const { t } = useTranslation();
-  const [health, setHealth] = useState(null);
-  const [failed, setFailed] = useState(false);
+  const { data: health, isError } = useQuery({
+    queryKey: ['health'],
+    queryFn: () => apiRequest('/health'),
+  });
 
-  useEffect(() => {
-    apiRequest('/health')
-      .then(setHealth)
-      .catch(() => setFailed(true));
-  }, []);
-
-  if (failed) return <p className={styles.error}>{t('apiStatus.unreachable')}</p>;
+  if (isError) return <p className={styles.error}>{t('apiStatus.unreachable')}</p>;
   if (!health) return <p className={styles.status}>{t('apiStatus.checking')}</p>;
 
   return (
