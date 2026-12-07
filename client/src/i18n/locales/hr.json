@@ -52,7 +52,19 @@
     "UNIVERSITY_NOT_FOUND": "Odaberi sveučilište s popisa",
     "TOO_MANY_REQUESTS": "Previše pokušaja. Pričekaj nekoliko minuta i pokušaj ponovno.",
     "VALIDATION_ERROR": "Neka polja nisu ispravna",
-    "RESET_LINK_INVALID": "Ova poveznica nije ispravna ili je istekla."
+    "RESET_LINK_INVALID": "Ova poveznica nije ispravna ili je istekla.",
+    "EMAIL_DOMAIN_MISMATCH": "Upotrijebi sveučilišnu e-mail adresu ({{allowedDomains}}).",
+    "UNIVERSITY_EMAIL_TAKEN": "Ovaj sveučilišni e-mail već koristi drugi račun.",
+    "RESEND_TOO_SOON": "Pričekaj {{retryAfterSeconds}} sekundi prije novog koda.",
+    "CODE_INVALID": "Kod nije ispravan. Preostalo pokušaja: {{attemptsLeft}}.",
+    "CODE_EXPIRED": "Kod je istekao. Pošalji novi kod.",
+    "CODE_TOO_MANY_ATTEMPTS": "Previše pogrešnih pokušaja. Pošalji novi kod.",
+    "CODE_NOT_FOUND": "Najprije pošalji kod na sveučilišni e-mail.",
+    "ALREADY_VERIFIED": "Već si provjeren.",
+    "INVALID_FILE_TYPE": "Učitaj sliku u formatu JPG, PNG ili WebP.",
+    "FILE_TOO_LARGE": "Slika može imati najviše 5 MB.",
+    "FILE_REQUIRED": "Dodaj fotografiju.",
+    "CAMPUS_NOT_FOUND": "Odaberi kampus svog sveučilišta."
   },
   "language": {
     "label": "Jezik"
@@ -107,5 +119,73 @@
     "submit": "Spremi novu lozinku",
     "done": "Lozinka je promijenjena. Prijavi se novom lozinkom.",
     "requestNew": "Zatraži novu poveznicu"
+  },
+  "verifyChoice": {
+    "title": "Provjera",
+    "intro": "Samo provjereni studenti mogu objavljivati, slati poruke i rezervirati.",
+    "email": {
+      "title": "Sveučilišni e-mail",
+      "description": "Najbrže. Poslat ćemo ti 6-znamenkasti kod."
+    },
+    "esncard": {
+      "title": "ESNcard",
+      "description": "Za studente na razmjeni. Učitaj fotografiju."
+    },
+    "later": {
+      "title": "Kasnije",
+      "description": "Za sada samo pregledavanje."
+    }
+  },
+  "universityEmail": {
+    "title": "Sveučilišni e-mail",
+    "intro": "Upotrijebi svoju adresu sveučilišta {{university}} ({{domains}}).",
+    "label": "Sveučilišni e-mail",
+    "submit": "Pošalji kod"
+  },
+  "enterCode": {
+    "title": "Unesi kod",
+    "sentTo": "Poslali smo 6-znamenkasti kod na {{email}}",
+    "label": "6-znamenkasti kod",
+    "validity": "Kod vrijedi 10 minuta.",
+    "submit": "Potvrdi",
+    "tryAgain": "Pokušaj ponovno",
+    "resend": "Pošalji novi kod",
+    "resendIn": "Pošalji novi kod ({{time}})",
+    "newCodeSent": "Poslali smo ti novi kod.",
+    "esnHint": "Problemi s kodom?",
+    "useEsnCard": "Upotrijebi ESNcard"
+  },
+  "esnCard": {
+    "title": "ESNcard",
+    "intro": "Snimi jasnu fotografiju prednje strane svoje ESNcard.",
+    "noPhoto": "Fotografija kartice",
+    "previewAlt": "Fotografija tvoje ESNcard",
+    "takePhoto": "Snimi fotografiju",
+    "retake": "Snimi drugu fotografiju",
+    "submit": "Pošalji na provjeru",
+    "reviewTime": "Obično provjeravamo u roku od 24 h. U međuvremenu možeš pregledavati.",
+    "inReview": {
+      "title": "Tvoja ESNcard je na provjeri",
+      "text": "Obično je provjerimo u roku od 24 sata. U međuvremenu možeš pregledavati.",
+      "browse": "Pregledaj oglase"
+    },
+    "rejected": {
+      "title": "ESNcard nije odobrena",
+      "reason": "Razlog",
+      "tip": "Koristi dobro svjetlo i prikaži cijelu karticu.",
+      "uploadAgain": "Učitaj novu fotografiju",
+      "useEmail": "Upotrijebi sveučilišni e-mail"
+    }
+  },
+  "verified": {
+    "title": "Provjeren si",
+    "text": "Tvoj profil sada prikazuje oznaku provjerenog studenta.",
+    "setUpProfile": "Postavi profil"
+  },
+  "profileSetup": {
+    "title": "Tvoj profil",
+    "university": "Sveučilište",
+    "campus": "Kampus",
+    "finish": "Završi"
   }
 }

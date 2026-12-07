@@ -1,7 +1,7 @@
-import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { LANGUAGES } from '../../i18n/languages.js';
 import { useLanguage } from '../../i18n/useLanguage.js';
+import ButtonLink from '../../components/ButtonLink/ButtonLink.jsx';
 import styles from './WelcomePage.module.css';
 
 export default function WelcomePage() {
@@ -19,12 +19,10 @@ export default function WelcomePage() {
       </div>
 
       <div className={styles.actions}>
-        <Link to="/signup" className={`${styles.link} ${styles.primary}`}>
-          {t('welcome.createAccount')}
-        </Link>
-        <Link to="/login" className={`${styles.link} ${styles.secondary}`}>
+        <ButtonLink to="/signup">{t('welcome.createAccount')}</ButtonLink>
+        <ButtonLink to="/login" variant="secondary">
           {t('welcome.logIn')}
-        </Link>
+        </ButtonLink>
         <nav className={styles.languages} aria-label={t('language.label')}>
           {LANGUAGES.map(({ code, name }) => (
             <button
