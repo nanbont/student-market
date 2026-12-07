@@ -34,6 +34,7 @@
 
 .reason {
   width: 100%;
+  margin: 0;
   padding: var(--space-3);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
@@ -87,4 +88,8 @@
 .fileInput:focus-visible + .fileButton {
   outline: 2px solid var(--color-primary);
   outline-offset: 2px;
+}
+
+.reason dd {
+  margin: 0;
 }
