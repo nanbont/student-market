@@ -6,7 +6,7 @@ import { hashPassword } from '../utils/password.js';
 import { randomToken, sha256 } from '../utils/tokens.js';
 import { sendEmail } from './email.service.js';
 
-const RESET_TOKEN_TTL_MS = 60 * 60 * 1000;
+const RESET_TOKEN_TTL_MS = 30 * 60 * 1000;
 
 export async function requestPasswordReset(email) {
   const user = await User.findOne({ email });
@@ -24,7 +24,7 @@ export async function requestPasswordReset(email) {
   await sendEmail({
     to: user.email,
     subject: 'Reset your Student Market password',
-    text: `Hi ${user.name},\n\nOpen this link to choose a new password:\n${link}\n\nThe link works once and expires in 1 hour. If you did not ask for this, ignore this email.`,
+    text: `Hi ${user.name},\n\nOpen this link to choose a new password:\n${link}\n\nThe link works once and expires in 30 minutes. If you did not ask for this, ignore this email.`,
   });
 }
 
