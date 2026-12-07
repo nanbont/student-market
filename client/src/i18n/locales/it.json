@@ -51,7 +51,8 @@
     "EMAIL_TAKEN": "Esiste già un account con questa email. Accedi.",
     "UNIVERSITY_NOT_FOUND": "Scegli un'università dall'elenco",
     "TOO_MANY_REQUESTS": "Troppi tentativi. Aspetta qualche minuto e riprova.",
-    "VALIDATION_ERROR": "Alcuni campi non sono validi"
+    "VALIDATION_ERROR": "Alcuni campi non sono validi",
+    "RESET_LINK_INVALID": "Questo link non è valido o è scaduto."
   },
   "language": {
     "label": "Lingua"
@@ -88,6 +89,23 @@
     "nameTooLong": "Il nome può avere al massimo 80 caratteri",
     "universityRequired": "Scegli la tua università",
     "passwordTooShort": "La password deve avere almeno 8 caratteri",
-    "passwordTooLong": "La password può avere al massimo 128 caratteri"
+    "passwordTooLong": "La password può avere al massimo 128 caratteri",
+    "passwordsDontMatch": "Le password non coincidono"
+  },
+  "forgotPassword": {
+    "title": "Reimposta la password",
+    "intro": "Ti invieremo via email un link per impostare una nuova password.",
+    "email": "Email",
+    "submit": "Invia il link",
+    "validity": "Il link è valido per 30 minuti.",
+    "sent": "Se esiste un account con questa email, abbiamo inviato un link. Controlla la posta."
+  },
+  "resetPassword": {
+    "title": "Scegli una nuova password",
+    "password": "Nuova password",
+    "confirmPassword": "Ripeti la nuova password",
+    "submit": "Salva la nuova password",
+    "done": "La password è stata cambiata. Accedi con quella nuova.",
+    "requestNew": "Richiedi un nuovo link"
   }
 }

@@ -32,6 +32,7 @@ export default function LoginPage() {
   return (
     <Screen title={t('login.title')} backTo="/welcome">
       <form className={styles.form} onSubmit={handleSubmit(onSubmit)} noValidate>
+        {location.state?.passwordChanged && <Alert tone="success">{t('resetPassword.done')}</Alert>}
         <TextField
           label={t('login.email')}
           type="email"
