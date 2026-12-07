@@ -23,11 +23,12 @@ export function endSession(res) {
   res.clearCookie(SESSION_COOKIE, cookieOptions);
 }
 
-export function readSessionUserId(req) {
+export function readSession(req) {
   const token = req.cookies?.[SESSION_COOKIE];
   if (!token) return null;
   try {
-    return jwt.verify(token, env.JWT_SECRET).sub;
+    const { sub, iat } = jwt.verify(token, env.JWT_SECRET);
+    return { userId: sub, issuedAt: new Date(iat * 1000) };
   } catch {
     return null;
   }
