@@ -7,6 +7,8 @@ export default defineConfig({
     env: {
       NODE_ENV: 'test',
       MONGODB_URI: 'mongodb://127.0.0.1:27017/unused',
+      JWT_SECRET: 'test-secret-that-is-at-least-32-characters-long',
+      APP_URL: 'http://localhost:5173',
     },
   },
 });
