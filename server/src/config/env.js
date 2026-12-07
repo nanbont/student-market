@@ -9,7 +9,9 @@ const envSchema = z.object({
 function loadEnv() {
   const result = envSchema.safeParse(process.env);
   if (!result.success) {
-    const problems = result.error.issues.map((issue) => `  ${issue.path.join('.')}: ${issue.message}`);
+    const problems = result.error.issues.map(
+      (issue) => `  ${issue.path.join('.')}: ${issue.message}`,
+    );
     console.error(`Invalid environment variables:\n${problems.join('\n')}`);
     process.exit(1);
   }
