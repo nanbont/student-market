@@ -7,7 +7,7 @@ import { sendEmail } from './email.service.js';
 
 export const CODE_TTL_MS = 10 * 60 * 1000;
 export const RESEND_COOLDOWN_MS = 60 * 1000;
-export const MAX_CODE_ATTEMPTS = 5;
+export const MAX_CODE_ATTEMPTS = 3;
 
 const generateCode = () => crypto.randomInt(0, 1_000_000).toString().padStart(6, '0');
 const hashCode = (userId, code) => sha256(`${userId}:${code}`);
