@@ -51,7 +51,8 @@
     "EMAIL_TAKEN": "Račun s ovim e-mailom već postoji. Prijavi se.",
     "UNIVERSITY_NOT_FOUND": "Odaberi sveučilište s popisa",
     "TOO_MANY_REQUESTS": "Previše pokušaja. Pričekaj nekoliko minuta i pokušaj ponovno.",
-    "VALIDATION_ERROR": "Neka polja nisu ispravna"
+    "VALIDATION_ERROR": "Neka polja nisu ispravna",
+    "RESET_LINK_INVALID": "Ova poveznica nije ispravna ili je istekla."
   },
   "language": {
     "label": "Jezik"
@@ -88,6 +89,23 @@
     "nameTooLong": "Ime može imati najviše 80 znakova",
     "universityRequired": "Odaberi svoje sveučilište",
     "passwordTooShort": "Lozinka mora imati najmanje 8 znakova",
-    "passwordTooLong": "Lozinka može imati najviše 128 znakova"
+    "passwordTooLong": "Lozinka može imati najviše 128 znakova",
+    "passwordsDontMatch": "Lozinke se ne podudaraju"
+  },
+  "forgotPassword": {
+    "title": "Nova lozinka",
+    "intro": "Poslat ćemo ti e-mailom poveznicu za postavljanje nove lozinke.",
+    "email": "E-mail",
+    "submit": "Pošalji poveznicu",
+    "validity": "Poveznica vrijedi 30 minuta.",
+    "sent": "Ako postoji račun s ovim e-mailom, poslali smo poveznicu. Provjeri sandučić."
+  },
+  "resetPassword": {
+    "title": "Odaberi novu lozinku",
+    "password": "Nova lozinka",
+    "confirmPassword": "Ponovi novu lozinku",
+    "submit": "Spremi novu lozinku",
+    "done": "Lozinka je promijenjena. Prijavi se novom lozinkom.",
+    "requestNew": "Zatraži novu poveznicu"
   }
 }
