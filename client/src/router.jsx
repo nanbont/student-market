@@ -17,7 +17,7 @@ import HomePage from './pages/HomePage.jsx';
 import MapPage from './pages/MapPage.jsx';
 import SellPage from './pages/SellPage.jsx';
 import MessagesPage from './pages/MessagesPage.jsx';
-import ProfilePage from './pages/ProfilePage.jsx';
+import ProfilePage from './pages/profile/ProfilePage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
 
 export const router = createBrowserRouter([
