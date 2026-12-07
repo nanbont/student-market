@@ -12,3 +12,10 @@ export const loginSchema = z.object({
   email,
   password: z.string().min(1, 'Enter your password'),
 });
+
+export const forgotPasswordSchema = z.object({ email });
+
+export const resetPasswordSchema = z.object({
+  token: z.string().min(1),
+  password,
+});
