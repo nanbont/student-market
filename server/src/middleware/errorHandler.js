@@ -6,6 +6,15 @@ function toAppError(err) {
   if (err.type === 'entity.parse.failed') {
     return new AppError(400, 'INVALID_JSON', 'Request body is not valid JSON');
   }
+  if (err.name === 'CastError') {
+    return new AppError(400, 'INVALID_ID', 'Invalid id');
+  }
+  if (err.code === 'ENOENT') {
+    return new AppError(404, 'FILE_NOT_FOUND', 'File not found');
+  }
+  if (err.code === 11000) {
+    return new AppError(409, 'ALREADY_EXISTS', 'This value is already in use');
+  }
   return new AppError(500, 'INTERNAL_ERROR', 'Something went wrong');
 }
 

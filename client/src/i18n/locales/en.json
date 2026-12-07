@@ -1,0 +1,236 @@
+{
+  "app": {
+    "name": "Student Market",
+    "tagline": "Buy, sell, rent and share with verified students near your campus."
+  },
+  "nav": {
+    "main": "Main",
+    "home": "Home",
+    "map": "Map",
+    "sell": "Sell",
+    "messages": "Messages",
+    "profile": "Profile"
+  },
+  "map": {
+    "title": "Map around campus",
+    "comingSoon": "Listings and safe pickup spots will appear here."
+  },
+  "sell": {
+    "title": "Sell, rent or give away",
+    "comingSoon": "Creating listings is coming soon."
+  },
+  "messages": {
+    "title": "Messages",
+    "comingSoon": "Your conversations will appear here."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "This page does not exist.",
+    "back": "Back to home"
+  },
+  "apiStatus": {
+    "checking": "Checking API…",
+    "ok": "API {{status}}, database {{database}}",
+    "unreachable": "API not reachable"
+  },
+  "common": {
+    "back": "Back",
+    "step": "Step {{step}} of {{total}}",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "tryAgain": "Try again"
+  },
+  "verification": {
+    "badge": "Verified student"
+  },
+  "errors": {
+    "UNKNOWN_ERROR": "Something went wrong. Please try again.",
+    "NETWORK_ERROR": "Can't reach the server. Check your connection.",
+    "INVALID_CREDENTIALS": "Email or password is incorrect",
+    "EMAIL_TAKEN": "An account with this email already exists. Log in instead.",
+    "UNIVERSITY_NOT_FOUND": "Choose a university from the list",
+    "TOO_MANY_REQUESTS": "Too many attempts. Wait a few minutes and try again.",
+    "VALIDATION_ERROR": "Some fields are not valid",
+    "RESET_LINK_INVALID": "This reset link is invalid or has expired.",
+    "EMAIL_DOMAIN_MISMATCH": "Use your university email address ({{allowedDomains}}).",
+    "UNIVERSITY_EMAIL_TAKEN": "This university email is already used by another account.",
+    "RESEND_TOO_SOON": "Wait {{retryAfterSeconds}} seconds before asking for a new code.",
+    "CODE_INVALID": "This code is wrong. {{attemptsLeft}} tries left.",
+    "CODE_EXPIRED": "This code has expired. Send a new code.",
+    "CODE_TOO_MANY_ATTEMPTS": "Too many wrong tries. Send a new code.",
+    "CODE_NOT_FOUND": "Send a code to your university email first.",
+    "ALREADY_VERIFIED": "You are already verified.",
+    "INVALID_FILE_TYPE": "Upload a JPG, PNG or WebP image.",
+    "FILE_TOO_LARGE": "The image must be 5 MB or smaller.",
+    "FILE_REQUIRED": "Add a photo.",
+    "CAMPUS_NOT_FOUND": "Choose a campus of your university.",
+    "NOT_PENDING": "This ESNcard was already reviewed.",
+    "FORBIDDEN": "Only admins can do this.",
+    "FILE_NOT_FOUND": "The photo is no longer available. Ask the student to upload it again."
+  },
+  "language": {
+    "label": "Language"
+  },
+  "welcome": {
+    "createAccount": "Create account",
+    "logIn": "Log in"
+  },
+  "login": {
+    "title": "Log in",
+    "email": "University or personal email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "submit": "Log in",
+    "newHere": "New here?",
+    "createAccount": "Create an account"
+  },
+  "signUp": {
+    "title": "Create account",
+    "name": "Full name",
+    "email": "Email",
+    "university": "University",
+    "chooseUniversity": "Choose your university",
+    "password": "Password",
+    "passwordHint": "At least 8 characters",
+    "terms": "By continuing you accept the terms and privacy policy.",
+    "haveAccount": "Already have an account?",
+    "logIn": "Log in"
+  },
+  "validation": {
+    "email": "Enter a valid email address",
+    "passwordRequired": "Enter your password",
+    "nameTooShort": "Name must be at least 2 characters",
+    "nameTooLong": "Name must be at most 80 characters",
+    "universityRequired": "Choose your university",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "passwordTooLong": "Password must be at most 128 characters",
+    "passwordsDontMatch": "The passwords don't match"
+  },
+  "forgotPassword": {
+    "title": "Reset password",
+    "intro": "We'll email you a link to set a new password.",
+    "email": "Email",
+    "submit": "Send reset link",
+    "validity": "The link is valid for 30 minutes.",
+    "sent": "If an account exists for this email, we sent a reset link. Check your inbox."
+  },
+  "resetPassword": {
+    "title": "Choose a new password",
+    "password": "New password",
+    "confirmPassword": "Repeat new password",
+    "submit": "Save new password",
+    "done": "Your password was changed. Log in with the new one.",
+    "requestNew": "Ask for a new link"
+  },
+  "verifyChoice": {
+    "title": "Verify",
+    "intro": "Only verified students can post, message and reserve.",
+    "email": {
+      "title": "University email",
+      "description": "Fastest. We send you a 6-digit code."
+    },
+    "esncard": {
+      "title": "ESNcard",
+      "description": "For exchange students. Upload a photo."
+    },
+    "later": {
+      "title": "Later",
+      "description": "Browse only for now."
+    }
+  },
+  "universityEmail": {
+    "title": "University email",
+    "intro": "Use your {{university}} address ({{domains}}).",
+    "label": "University email",
+    "submit": "Send code"
+  },
+  "enterCode": {
+    "title": "Enter code",
+    "sentTo": "We sent a 6-digit code to {{email}}",
+    "label": "6-digit code",
+    "validity": "The code is valid for 10 minutes.",
+    "submit": "Verify",
+    "tryAgain": "Try again",
+    "resend": "Send a new code",
+    "resendIn": "Send a new code ({{time}})",
+    "newCodeSent": "We sent you a new code.",
+    "esnHint": "Problems with the code?",
+    "useEsnCard": "Use your ESNcard instead"
+  },
+  "esnCard": {
+    "title": "ESNcard",
+    "intro": "Take a clear photo of the front of your ESNcard.",
+    "noPhoto": "Card photo",
+    "previewAlt": "Your ESNcard photo",
+    "takePhoto": "Take photo",
+    "retake": "Take another photo",
+    "submit": "Submit for review",
+    "reviewTime": "Usually checked within 24 h. You can browse meanwhile.",
+    "inReview": {
+      "title": "Your ESNcard is in review",
+      "text": "We usually check it within 24 hours. You can browse in the meantime.",
+      "browse": "Browse listings"
+    },
+    "rejected": {
+      "title": "ESNcard not approved",
+      "reason": "Reason",
+      "tip": "Use good light and show the whole card.",
+      "uploadAgain": "Upload a new photo",
+      "useEmail": "Use university email instead"
+    }
+  },
+  "verified": {
+    "title": "You are verified",
+    "text": "Your profile now shows the verified badge.",
+    "setUpProfile": "Set up profile"
+  },
+  "profileSetup": {
+    "title": "Your profile",
+    "university": "University",
+    "campus": "Campus",
+    "finish": "Finish"
+  },
+  "browseOnly": {
+    "banner": "Not verified yet. You can browse, but not post, message or reserve.",
+    "verifyNow": "Verify now",
+    "inReview": "Your ESNcard is in review. You can browse in the meantime."
+  },
+  "verifyPrompt": {
+    "notNow": "Not now",
+    "verifyNow": "Verify now",
+    "post": {
+      "title": "Verify to post",
+      "text": "Only verified students can post listings. It takes about a minute."
+    },
+    "message": {
+      "title": "Verify to message",
+      "text": "Only verified students can message sellers. It takes about a minute."
+    },
+    "reserve": {
+      "title": "Verify to reserve",
+      "text": "Only verified students can reserve items. It takes about a minute."
+    }
+  },
+  "profile": {
+    "verify": "Verify that you are a student",
+    "inReview": "ESNcard in review",
+    "editCampus": "Campus",
+    "adminReviews": "ESNcard reviews",
+    "logOut": "Log out"
+  },
+  "logout": {
+    "title": "Log out?",
+    "text": "You will need to log in again to message or reserve.",
+    "confirm": "Log out"
+  },
+  "admin": {
+    "title": "ESNcard reviews",
+    "empty": "No ESNcards waiting for review.",
+    "cardOf": "ESNcard of {{name}}",
+    "approve": "Approve",
+    "reject": "Reject",
+    "reason": "Reason for the student",
+    "reasonExample": "For example: The photo is blurry"
+  }
+}

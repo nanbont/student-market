@@ -1,10 +1,7 @@
+import { useTranslation } from 'react-i18next';
 import PageHeader from '../components/PageHeader/PageHeader.jsx';
 
 export default function MapPage() {
-  return (
-    <PageHeader
-      title="Map around campus"
-      subtitle="Listings and safe pickup spots will appear here."
-    />
-  );
+  const { t } = useTranslation();
+  return <PageHeader title={t('map.title')} subtitle={t('map.comingSoon')} />;
 }
