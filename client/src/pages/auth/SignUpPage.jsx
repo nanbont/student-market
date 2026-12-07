@@ -13,7 +13,7 @@ import Button from '../../components/Button/Button.jsx';
 import Alert from '../../components/Alert/Alert.jsx';
 import styles from './authForm.module.css';
 
-export const signUpSchema = z.object({
+const signUpSchema = z.object({
   name: z.string().trim().min(2, 'validation.nameTooShort').max(80, 'validation.nameTooLong'),
   email: z.string().trim().pipe(z.email('validation.email')),
   universityId: z.string().min(1, 'validation.universityRequired'),

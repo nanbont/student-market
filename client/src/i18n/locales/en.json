@@ -51,7 +51,8 @@
     "EMAIL_TAKEN": "An account with this email already exists. Log in instead.",
     "UNIVERSITY_NOT_FOUND": "Choose a university from the list",
     "TOO_MANY_REQUESTS": "Too many attempts. Wait a few minutes and try again.",
-    "VALIDATION_ERROR": "Some fields are not valid"
+    "VALIDATION_ERROR": "Some fields are not valid",
+    "RESET_LINK_INVALID": "This reset link is invalid or has expired."
   },
   "language": {
     "label": "Language"
@@ -88,6 +89,23 @@
     "nameTooLong": "Name must be at most 80 characters",
     "universityRequired": "Choose your university",
     "passwordTooShort": "Password must be at least 8 characters",
-    "passwordTooLong": "Password must be at most 128 characters"
+    "passwordTooLong": "Password must be at most 128 characters",
+    "passwordsDontMatch": "The passwords don't match"
+  },
+  "forgotPassword": {
+    "title": "Reset password",
+    "intro": "We'll email you a link to set a new password.",
+    "email": "Email",
+    "submit": "Send reset link",
+    "validity": "The link is valid for 30 minutes.",
+    "sent": "If an account exists for this email, we sent a reset link. Check your inbox."
+  },
+  "resetPassword": {
+    "title": "Choose a new password",
+    "password": "New password",
+    "confirmPassword": "Repeat new password",
+    "submit": "Save new password",
+    "done": "Your password was changed. Log in with the new one.",
+    "requestNew": "Ask for a new link"
   }
 }

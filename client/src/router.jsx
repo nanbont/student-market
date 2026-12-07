@@ -5,6 +5,8 @@ import AppLayout from './layouts/AppLayout.jsx';
 import WelcomePage from './pages/auth/WelcomePage.jsx';
 import LoginPage from './pages/auth/LoginPage.jsx';
 import SignUpPage from './pages/auth/SignUpPage.jsx';
+import ForgotPasswordPage from './pages/auth/ForgotPasswordPage.jsx';
+import ResetPasswordPage from './pages/auth/ResetPasswordPage.jsx';
 import HomePage from './pages/HomePage.jsx';
 import MapPage from './pages/MapPage.jsx';
 import SellPage from './pages/SellPage.jsx';
@@ -22,6 +24,7 @@ export const router = createBrowserRouter([
           { path: 'welcome', element: <WelcomePage /> },
           { path: 'login', element: <LoginPage /> },
           { path: 'signup', element: <SignUpPage /> },
+          { path: 'forgot-password', element: <ForgotPasswordPage /> },
         ],
       },
       {
@@ -39,6 +42,7 @@ export const router = createBrowserRouter([
           },
         ],
       },
+      { path: 'reset-password', element: <ResetPasswordPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },
