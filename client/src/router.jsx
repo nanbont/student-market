@@ -7,6 +7,12 @@ import LoginPage from './pages/auth/LoginPage.jsx';
 import SignUpPage from './pages/auth/SignUpPage.jsx';
 import ForgotPasswordPage from './pages/auth/ForgotPasswordPage.jsx';
 import ResetPasswordPage from './pages/auth/ResetPasswordPage.jsx';
+import VerifyChoicePage from './pages/verify/VerifyChoicePage.jsx';
+import UniversityEmailPage from './pages/verify/UniversityEmailPage.jsx';
+import EnterCodePage from './pages/verify/EnterCodePage.jsx';
+import EsnCardPage from './pages/verify/EsnCardPage.jsx';
+import VerifiedPage from './pages/verify/VerifiedPage.jsx';
+import ProfileSetupPage from './pages/verify/ProfileSetupPage.jsx';
 import HomePage from './pages/HomePage.jsx';
 import MapPage from './pages/MapPage.jsx';
 import SellPage from './pages/SellPage.jsx';
@@ -30,6 +36,12 @@ export const router = createBrowserRouter([
       {
         element: <RequireAuth />,
         children: [
+          { path: 'verify', element: <VerifyChoicePage /> },
+          { path: 'verify/email', element: <UniversityEmailPage /> },
+          { path: 'verify/code', element: <EnterCodePage /> },
+          { path: 'verify/esncard', element: <EsnCardPage /> },
+          { path: 'verify/done', element: <VerifiedPage /> },
+          { path: 'profile/setup', element: <ProfileSetupPage /> },
           {
             element: <AppLayout />,
             children: [

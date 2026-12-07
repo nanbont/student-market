@@ -47,26 +47,6 @@
   gap: var(--space-3);
 }
 
-.link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  border-radius: var(--radius-md);
-  font-weight: var(--font-weight-medium);
-  text-decoration: none;
-}
-
-.primary {
-  color: var(--color-on-primary);
-  background: var(--color-primary);
-}
-
-.secondary {
-  color: var(--color-text);
-  border: 1px solid var(--color-border);
-}
-
 .languages {
   display: flex;
   flex-wrap: wrap;
