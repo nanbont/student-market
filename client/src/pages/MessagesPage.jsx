@@ -1,5 +1,7 @@
+import { useTranslation } from 'react-i18next';
 import PageHeader from '../components/PageHeader/PageHeader.jsx';
 
 export default function MessagesPage() {
-  return <PageHeader title="Messages" subtitle="Your conversations will appear here." />;
+  const { t } = useTranslation();
+  return <PageHeader title={t('messages.title')} subtitle={t('messages.comingSoon')} />;
 }
