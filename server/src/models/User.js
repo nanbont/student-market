@@ -24,6 +24,7 @@ const userSchema = new mongoose.Schema(
     name: { type: String, required: true, trim: true, maxlength: 80 },
     email: { type: String, required: true, unique: true, lowercase: true, trim: true },
     passwordHash: { type: String, required: true },
+    passwordChangedAt: Date,
     role: { type: String, enum: ROLES, default: 'user' },
     university: { type: mongoose.Schema.Types.ObjectId, ref: 'University', required: true },
     campusId: mongoose.Schema.Types.ObjectId,
@@ -39,6 +40,7 @@ const userSchema = new mongoose.Schema(
       transform(doc, ret) {
         delete ret._id;
         delete ret.passwordHash;
+        delete ret.passwordChangedAt;
         if (ret.verification) delete ret.verification.esnCardImage;
         return ret;
       },
