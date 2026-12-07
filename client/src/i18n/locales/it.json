@@ -64,7 +64,10 @@
     "INVALID_FILE_TYPE": "Carica un'immagine JPG, PNG o WebP.",
     "FILE_TOO_LARGE": "L'immagine non deve superare i 5 MB.",
     "FILE_REQUIRED": "Aggiungi una foto.",
-    "CAMPUS_NOT_FOUND": "Scegli un campus della tua università."
+    "CAMPUS_NOT_FOUND": "Scegli un campus della tua università.",
+    "NOT_PENDING": "Questa ESNcard è già stata verificata.",
+    "FORBIDDEN": "Solo gli amministratori possono farlo.",
+    "FILE_NOT_FOUND": "La foto non è più disponibile. Chiedi allo studente di caricarla di nuovo."
   },
   "language": {
     "label": "Lingua"
@@ -220,5 +223,14 @@
     "title": "Uscire?",
     "text": "Dovrai accedere di nuovo per inviare messaggi o prenotare.",
     "confirm": "Esci"
+  },
+  "admin": {
+    "title": "Verifica delle ESNcard",
+    "empty": "Nessuna ESNcard in attesa di verifica.",
+    "cardOf": "ESNcard di {{name}}",
+    "approve": "Approva",
+    "reject": "Rifiuta",
+    "reason": "Motivo per lo studente",
+    "reasonExample": "Per esempio: La foto è sfocata"
   }
 }
