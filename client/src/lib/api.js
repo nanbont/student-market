@@ -15,7 +15,9 @@ function buildBody(body) {
 }
 
 export async function apiRequest(path, { method = 'GET', body } = {}) {
-  const response = await fetch(`/api${path}`, { method, ...buildBody(body) });
+  const response = await fetch(`/api${path}`, { method, ...buildBody(body) }).catch(() => {
+    throw new ApiError(0, { code: 'NETWORK_ERROR', message: 'Network error' });
+  });
   const data = await response.json().catch(() => null);
 
   if (!response.ok) throw new ApiError(response.status, data?.error);
