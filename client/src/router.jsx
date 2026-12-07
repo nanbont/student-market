@@ -1,6 +1,6 @@
 import { createBrowserRouter } from 'react-router';
 import RootLayout from './routes/RootLayout.jsx';
-import { GuestOnly, RequireAuth } from './routes/guards.jsx';
+import { GuestOnly, RequireAdmin, RequireAuth } from './routes/guards.jsx';
 import AppLayout from './layouts/AppLayout.jsx';
 import WelcomePage from './pages/auth/WelcomePage.jsx';
 import LoginPage from './pages/auth/LoginPage.jsx';
@@ -18,6 +18,7 @@ import MapPage from './pages/MapPage.jsx';
 import SellPage from './pages/SellPage.jsx';
 import MessagesPage from './pages/MessagesPage.jsx';
 import ProfilePage from './pages/profile/ProfilePage.jsx';
+import AdminVerificationsPage from './pages/admin/AdminVerificationsPage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
 
 export const router = createBrowserRouter([
@@ -42,6 +43,10 @@ export const router = createBrowserRouter([
           { path: 'verify/esncard', element: <EsnCardPage /> },
           { path: 'verify/done', element: <VerifiedPage /> },
           { path: 'profile/setup', element: <ProfileSetupPage /> },
+          {
+            element: <RequireAdmin />,
+            children: [{ path: 'admin/verifications', element: <AdminVerificationsPage /> }],
+          },
           {
             element: <AppLayout />,
             children: [

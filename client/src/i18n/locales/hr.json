@@ -64,7 +64,10 @@
     "INVALID_FILE_TYPE": "Učitaj sliku u formatu JPG, PNG ili WebP.",
     "FILE_TOO_LARGE": "Slika može imati najviše 5 MB.",
     "FILE_REQUIRED": "Dodaj fotografiju.",
-    "CAMPUS_NOT_FOUND": "Odaberi kampus svog sveučilišta."
+    "CAMPUS_NOT_FOUND": "Odaberi kampus svog sveučilišta.",
+    "NOT_PENDING": "Ova ESNcard je već provjerena.",
+    "FORBIDDEN": "Ovo mogu samo administratori.",
+    "FILE_NOT_FOUND": "Fotografija više nije dostupna. Zamoli studenta da je ponovno učita."
   },
   "language": {
     "label": "Jezik"
@@ -220,5 +223,14 @@
     "title": "Odjaviti se?",
     "text": "Morat ćeš se ponovno prijaviti za slanje poruka ili rezervacije.",
     "confirm": "Odjavi se"
+  },
+  "admin": {
+    "title": "Provjera ESNcard kartica",
+    "empty": "Nema ESNcard kartica za provjeru.",
+    "cardOf": "ESNcard korisnika {{name}}",
+    "approve": "Odobri",
+    "reject": "Odbij",
+    "reason": "Razlog za studenta",
+    "reasonExample": "Na primjer: Fotografija je mutna"
   }
 }
