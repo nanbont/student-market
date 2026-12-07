@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "university-of-rijeka",
+    "name": "University of Rijeka",
+    "country": "HR",
+    "city": "Rijeka",
+    "emailDomains": ["uniri.hr"],
+    "campuses": [
+      {
+        "name": "Campus Trsat",
+        "location": { "type": "Point", "coordinates": [14.467, 45.3278] },
+        "pickupSpots": [
+          {
+            "name": "Main library entrance",
+            "location": { "type": "Point", "coordinates": [14.4663, 45.3282] }
+          },
+          {
+            "name": "Faculty main entrance",
+            "location": { "type": "Point", "coordinates": [14.4668, 45.3285] }
+          },
+          {
+            "name": "Student restaurant",
+            "location": { "type": "Point", "coordinates": [14.4681, 45.3272] }
+          }
+        ]
+      }
+    ]
+  }
+]

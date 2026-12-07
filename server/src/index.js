@@ -1,13 +1,7 @@
-import express from 'express';
-import cors from 'cors';
+import app from './app.js';
+import { env } from './config/env.js';
+import { connectDatabase } from './config/db.js';
 
-const app = express();
-const PORT = process.env.PORT || 4000;   
-app.use(cors());           
-app.use(express.json());   
+await connectDatabase(env.MONGODB_URI);
 
-app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', app: 'Student Marketplace API' });
-});
-
-app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`));
+app.listen(env.PORT, () => console.log(`API running on http://localhost:${env.PORT}`));
