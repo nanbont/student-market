@@ -8,4 +8,9 @@ export default defineConfig({
       '/api': 'http://localhost:4000',
     },
   },
+  test: {
+    environment: 'jsdom',
+    setupFiles: ['./src/test/setup.js'],
+    css: { modules: { classNameStrategy: 'non-scoped' } },
+  },
 });
