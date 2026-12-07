@@ -1,0 +1,36 @@
+{
+  "app": {
+    "name": "Student Market",
+    "tagline": "Compra, vendi, affitta e condividi con studenti verificati vicino al tuo campus."
+  },
+  "nav": {
+    "main": "Navigazione principale",
+    "home": "Home",
+    "map": "Mappa",
+    "sell": "Vendi",
+    "messages": "Messaggi",
+    "profile": "Profilo"
+  },
+  "map": {
+    "title": "Mappa del campus",
+    "comingSoon": "Qui compariranno gli annunci e i punti di ritiro sicuri."
+  },
+  "sell": {
+    "title": "Vendi, affitta o regala",
+    "comingSoon": "La creazione di annunci arriva presto."
+  },
+  "messages": {
+    "title": "Messaggi",
+    "comingSoon": "Qui compariranno le tue conversazioni."
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "subtitle": "Questa pagina non esiste.",
+    "back": "Torna alla home"
+  },
+  "apiStatus": {
+    "checking": "Verifica dell'API…",
+    "ok": "API {{status}}, database {{database}}",
+    "unreachable": "API non raggiungibile"
+  }
+}
