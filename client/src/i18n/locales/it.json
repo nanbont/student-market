@@ -32,5 +32,18 @@
     "checking": "Verifica dell'API…",
     "ok": "API {{status}}, database {{database}}",
     "unreachable": "API non raggiungibile"
+  },
+  "common": {
+    "back": "Indietro",
+    "step": "Passo {{step}} di {{total}}",
+    "continue": "Continua",
+    "cancel": "Annulla"
+  },
+  "verification": {
+    "badge": "Studente verificato"
+  },
+  "errors": {
+    "UNKNOWN_ERROR": "Qualcosa è andato storto. Riprova.",
+    "NETWORK_ERROR": "Impossibile raggiungere il server. Controlla la connessione."
   }
 }

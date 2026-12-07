@@ -32,5 +32,18 @@
     "checking": "Provjera API-ja…",
     "ok": "API {{status}}, baza {{database}}",
     "unreachable": "API nije dostupan"
+  },
+  "common": {
+    "back": "Natrag",
+    "step": "Korak {{step}} od {{total}}",
+    "continue": "Nastavi",
+    "cancel": "Odustani"
+  },
+  "verification": {
+    "badge": "Provjereni student"
+  },
+  "errors": {
+    "UNKNOWN_ERROR": "Nešto je pošlo po zlu. Pokušaj ponovno.",
+    "NETWORK_ERROR": "Poslužitelj nije dostupan. Provjeri vezu."
   }
 }
