@@ -37,13 +37,57 @@
     "back": "Natrag",
     "step": "Korak {{step}} od {{total}}",
     "continue": "Nastavi",
-    "cancel": "Odustani"
+    "cancel": "Odustani",
+    "loading": "Učitavanje…",
+    "tryAgain": "Pokušaj ponovno"
   },
   "verification": {
     "badge": "Provjereni student"
   },
   "errors": {
     "UNKNOWN_ERROR": "Nešto je pošlo po zlu. Pokušaj ponovno.",
-    "NETWORK_ERROR": "Poslužitelj nije dostupan. Provjeri vezu."
+    "NETWORK_ERROR": "Poslužitelj nije dostupan. Provjeri vezu.",
+    "INVALID_CREDENTIALS": "E-mail ili lozinka nisu ispravni",
+    "EMAIL_TAKEN": "Račun s ovim e-mailom već postoji. Prijavi se.",
+    "UNIVERSITY_NOT_FOUND": "Odaberi sveučilište s popisa",
+    "TOO_MANY_REQUESTS": "Previše pokušaja. Pričekaj nekoliko minuta i pokušaj ponovno.",
+    "VALIDATION_ERROR": "Neka polja nisu ispravna"
+  },
+  "language": {
+    "label": "Jezik"
+  },
+  "welcome": {
+    "createAccount": "Izradi račun",
+    "logIn": "Prijava"
+  },
+  "login": {
+    "title": "Prijava",
+    "email": "Sveučilišni ili osobni e-mail",
+    "password": "Lozinka",
+    "forgotPassword": "Zaboravljena lozinka?",
+    "submit": "Prijavi se",
+    "newHere": "Prvi put ovdje?",
+    "createAccount": "Izradi račun"
+  },
+  "signUp": {
+    "title": "Izradi račun",
+    "name": "Ime i prezime",
+    "email": "E-mail",
+    "university": "Sveučilište",
+    "chooseUniversity": "Odaberi svoje sveučilište",
+    "password": "Lozinka",
+    "passwordHint": "Najmanje 8 znakova",
+    "terms": "Nastavkom prihvaćaš uvjete korištenja i pravila privatnosti.",
+    "haveAccount": "Već imaš račun?",
+    "logIn": "Prijavi se"
+  },
+  "validation": {
+    "email": "Unesi ispravnu e-mail adresu",
+    "passwordRequired": "Unesi lozinku",
+    "nameTooShort": "Ime mora imati najmanje 2 znaka",
+    "nameTooLong": "Ime može imati najviše 80 znakova",
+    "universityRequired": "Odaberi svoje sveučilište",
+    "passwordTooShort": "Lozinka mora imati najmanje 8 znakova",
+    "passwordTooLong": "Lozinka može imati najviše 128 znakova"
   }
 }
