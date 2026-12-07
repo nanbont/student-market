@@ -10,8 +10,10 @@ const items = [
   { to: '/profile', label: 'Profile', icon: <ProfileIcon /> },
 ];
 
-const linkClassName = (primary) => ({ isActive }) =>
-  [styles.link, primary && styles.primary, isActive && styles.active].filter(Boolean).join(' ');
+const linkClassName =
+  (primary) =>
+  ({ isActive }) =>
+    [styles.link, primary && styles.primary, isActive && styles.active].filter(Boolean).join(' ');
 
 export default function BottomNav() {
   return (
