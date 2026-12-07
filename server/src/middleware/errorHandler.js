@@ -6,6 +6,9 @@ function toAppError(err) {
   if (err.type === 'entity.parse.failed') {
     return new AppError(400, 'INVALID_JSON', 'Request body is not valid JSON');
   }
+  if (err.code === 11000) {
+    return new AppError(409, 'ALREADY_EXISTS', 'This value is already in use');
+  }
   return new AppError(500, 'INTERNAL_ERROR', 'Something went wrong');
 }
 
