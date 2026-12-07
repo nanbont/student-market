@@ -8,14 +8,21 @@ export class ApiError extends Error {
   }
 }
 
+function buildBody(body) {
+  if (body === undefined) return {};
+  if (body instanceof FormData) return { body };
+  return { body: JSON.stringify(body), headers: { 'Content-Type': 'application/json' } };
+}
+
 export async function apiRequest(path, { method = 'GET', body } = {}) {
-  const response = await fetch(`/api${path}`, {
-    method,
-    headers: body ? { 'Content-Type': 'application/json' } : undefined,
-    body: body ? JSON.stringify(body) : undefined,
+  const response = await fetch(`/api${path}`, { method, ...buildBody(body) }).catch(() => {
+    throw new ApiError(0, { code: 'NETWORK_ERROR', message: 'Network error' });
   });
   const data = await response.json().catch(() => null);
 
   if (!response.ok) throw new ApiError(response.status, data?.error);
   return data;
 }
+
+export const post = (path, body) => apiRequest(path, { method: 'POST', body });
+export const patch = (path, body) => apiRequest(path, { method: 'PATCH', body });

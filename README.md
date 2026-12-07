@@ -11,13 +11,13 @@ Student Market works for any university. Universities, campuses and safe pickup 
 
 ## Stack
 
-| Part     | Tech                                                   |
-| -------- | ------------------------------------------------------ |
-| Client   | React 19, Vite, React Router, CSS Modules + CSS tokens |
-| Server   | Node.js 22, Express 5 (ESM), Zod, Mongoose             |
-| Database | MongoDB (Atlas in production)                          |
-| Tests    | Vitest, Supertest, mongodb-memory-server               |
-| Hosting  | Vercel (client), Render (API), MongoDB Atlas           |
+| Part     | Tech                                                                                      |
+| -------- | ----------------------------------------------------------------------------------------- |
+| Client   | React 19, Vite, React Router, TanStack Query, React Hook Form + Zod, i18next, CSS Modules |
+| Server   | Node.js 22, Express 5 (ESM), Zod, Mongoose, JWT in an httpOnly cookie, Multer             |
+| Database | MongoDB (Atlas in production)                                                             |
+| Tests    | Vitest, Supertest, mongodb-memory-server, Testing Library                                 |
+| Hosting  | Vercel (client), Render (API), MongoDB Atlas                                              |
 
 ## Project structure
 
@@ -56,7 +56,7 @@ render.yaml             Render blueprint for the API
 
 ```bash
 cd server
-cp .env.example .env      # then set MONGODB_URI
+cp .env.example .env      # then set MONGODB_URI and JWT_SECRET
 npm install
 npm run seed              # adds the demo university
 npm run dev               # http://localhost:4000/api/health
@@ -74,26 +74,49 @@ In development, Vite forwards every `/api` request to `http://localhost:4000`, s
 
 ### Environment variables (server)
 
-| Variable      | Required | Default       | Description                                            |
-| ------------- | -------- | ------------- | ------------------------------------------------------ |
-| `MONGODB_URI` | yes      |               | MongoDB connection string, including the database name |
-| `PORT`        | no       | `4000`        | Port the API listens on                                |
-| `NODE_ENV`    | no       | `development` | `development`, `test` or `production`                  |
+| Variable              | Required | Default                 | Description                                                        |
+| --------------------- | -------- | ----------------------- | ------------------------------------------------------------------ |
+| `MONGODB_URI`         | yes      |                         | MongoDB connection string, including the database name             |
+| `JWT_SECRET`          | yes      |                         | Random string of at least 32 characters that signs sessions        |
+| `JWT_EXPIRES_IN_DAYS` | no       | `7`                     | How long a login lasts                                             |
+| `APP_URL`             | no       | `http://localhost:5173` | Client URL, used in password reset links                           |
+| `UPLOAD_DIR`          | no       | `uploads`               | Where uploaded images (ESNcards) are stored                        |
+| `TRUST_PROXY`         | no       | `0`                     | Number of proxies in front of the API (`2` behind Vercel + Render) |
+| `PORT`                | no       | `4000`                  | Port the API listens on                                            |
+| `NODE_ENV`            | no       | `development`           | `development`, `test` or `production`                              |
+
+Generate a secret with `node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"`.
 
 The server checks these at startup and stops with a clear message if one is missing or invalid.
 
 ### Scripts
 
-| Where  | Script           | What it does                       |
-| ------ | ---------------- | ---------------------------------- |
-| both   | `npm run dev`    | start in watch mode                |
-| both   | `npm run lint`   | ESLint                             |
-| both   | `npm run format` | Prettier (write)                   |
-| server | `npm test`       | API tests (in-memory MongoDB)      |
-| server | `npm run seed`   | create or update seed universities |
-| client | `npm run build`  | production build into `dist/`      |
+| Where  | Script                            | What it does                       |
+| ------ | --------------------------------- | ---------------------------------- |
+| both   | `npm run dev`                     | start in watch mode                |
+| both   | `npm run lint`                    | ESLint                             |
+| both   | `npm run format`                  | Prettier (write)                   |
+| server | `npm test`                        | API tests (in-memory MongoDB)      |
+| server | `npm run seed`                    | create or update seed universities |
+| server | `npm run create-admin -- <email>` | make an existing account admin     |
+| client | `npm test`                        | component tests                    |
+| client | `npm run build`                   | production build into `dist/`      |
 
 The first `npm test` downloads a MongoDB binary for the in-memory test database (about 100 MB, cached afterwards).
+
+## Accounts and verification
+
+- New accounts are in **browse-only mode**: they can look around, but not post, message or reserve.
+- Students verify with a **university email** (6-digit code, valid 10 minutes, 3 tries, new code after 60 s; the email's domain must belong to their university, subdomains included) or an **ESNcard** photo that an admin reviews.
+- Emails are not sent yet: codes and reset links are **printed in the server console** (in the Render logs in production).
+- To review ESNcards, make yourself admin with `npm run create-admin -- you@example.com`, then open Profile → ESNcard reviews.
+- ESNcard photos are deleted as soon as they are approved or rejected. Until cloud storage is added, Render's free plan loses uploaded files when the server restarts.
+
+## Languages
+
+The app follows the browser's language and falls back to English. Logged-in users can pick a language on their profile; it is saved to their account.
+
+To add a language, add `client/src/i18n/locales/<code>.json` (copy `en.json` and translate the values), import it in `client/src/i18n/index.js` and add it to `client/src/i18n/languages.js`.
 
 ## Run your own instance
 
@@ -139,7 +162,7 @@ MONGODB_URI="<production connection string>" npm run seed
 The client runs on Vercel and the API on Render. Vercel forwards `/api/*` to Render (see `client/vercel.json`), so the browser only talks to one site and login cookies stay first-party.
 
 1. **MongoDB Atlas**: create a free cluster, a database user and a network access rule for `0.0.0.0/0` (Render has no fixed IPs on the free plan). Copy the connection string and add the database name, for example `.../student-market?retryWrites=true&w=majority`.
-2. **Render (API)**: New → Blueprint → pick this repo. Render reads `render.yaml` and asks for `MONGODB_URI`. Check `https://<service>.onrender.com/api/health`.
+2. **Render (API)**: New → Blueprint → pick this repo. Render reads `render.yaml`, generates `JWT_SECRET` and asks for `MONGODB_URI` and `APP_URL` (your Vercel URL). Check `https://<service>.onrender.com/api/health`.
 3. **Vercel (client)**: New Project → import this repo → Root Directory `client` (Vite is detected). If your Render URL differs from `student-market-api.onrender.com`, update it in `client/vercel.json`.
 4. Open the Vercel URL: the home page should show "API ok, database connected".
 
@@ -148,7 +171,7 @@ The free Render plan sleeps after about 15 minutes without traffic, so the first
 ## Roadmap
 
 1. Foundation ✓
-2. Accounts and verification
+2. Accounts and verification ✓
 3. Listings
 4. Browsing and map
 5. Buying safely (reservations, payments, pickup outcomes)

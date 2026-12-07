@@ -1,0 +1,236 @@
+{
+  "app": {
+    "name": "Student Market",
+    "tagline": "Compra, vendi, affitta e condividi con studenti verificati vicino al tuo campus."
+  },
+  "nav": {
+    "main": "Navigazione principale",
+    "home": "Home",
+    "map": "Mappa",
+    "sell": "Vendi",
+    "messages": "Messaggi",
+    "profile": "Profilo"
+  },
+  "map": {
+    "title": "Mappa del campus",
+    "comingSoon": "Qui compariranno gli annunci e i punti di ritiro sicuri."
+  },
+  "sell": {
+    "title": "Vendi, affitta o regala",
+    "comingSoon": "La creazione di annunci arriva presto."
+  },
+  "messages": {
+    "title": "Messaggi",
+    "comingSoon": "Qui compariranno le tue conversazioni."
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "subtitle": "Questa pagina non esiste.",
+    "back": "Torna alla home"
+  },
+  "apiStatus": {
+    "checking": "Verifica dell'API…",
+    "ok": "API {{status}}, database {{database}}",
+    "unreachable": "API non raggiungibile"
+  },
+  "common": {
+    "back": "Indietro",
+    "step": "Passo {{step}} di {{total}}",
+    "continue": "Continua",
+    "cancel": "Annulla",
+    "loading": "Caricamento…",
+    "tryAgain": "Riprova"
+  },
+  "verification": {
+    "badge": "Studente verificato"
+  },
+  "errors": {
+    "UNKNOWN_ERROR": "Qualcosa è andato storto. Riprova.",
+    "NETWORK_ERROR": "Impossibile raggiungere il server. Controlla la connessione.",
+    "INVALID_CREDENTIALS": "Email o password non corretti",
+    "EMAIL_TAKEN": "Esiste già un account con questa email. Accedi.",
+    "UNIVERSITY_NOT_FOUND": "Scegli un'università dall'elenco",
+    "TOO_MANY_REQUESTS": "Troppi tentativi. Aspetta qualche minuto e riprova.",
+    "VALIDATION_ERROR": "Alcuni campi non sono validi",
+    "RESET_LINK_INVALID": "Questo link non è valido o è scaduto.",
+    "EMAIL_DOMAIN_MISMATCH": "Usa il tuo indirizzo email universitario ({{allowedDomains}}).",
+    "UNIVERSITY_EMAIL_TAKEN": "Questa email universitaria è già usata da un altro account.",
+    "RESEND_TOO_SOON": "Aspetta {{retryAfterSeconds}} secondi prima di chiedere un nuovo codice.",
+    "CODE_INVALID": "Il codice non è corretto. Tentativi rimasti: {{attemptsLeft}}.",
+    "CODE_EXPIRED": "Il codice è scaduto. Invia un nuovo codice.",
+    "CODE_TOO_MANY_ATTEMPTS": "Troppi tentativi sbagliati. Invia un nuovo codice.",
+    "CODE_NOT_FOUND": "Invia prima un codice alla tua email universitaria.",
+    "ALREADY_VERIFIED": "Sei già verificato.",
+    "INVALID_FILE_TYPE": "Carica un'immagine JPG, PNG o WebP.",
+    "FILE_TOO_LARGE": "L'immagine non deve superare i 5 MB.",
+    "FILE_REQUIRED": "Aggiungi una foto.",
+    "CAMPUS_NOT_FOUND": "Scegli un campus della tua università.",
+    "NOT_PENDING": "Questa ESNcard è già stata verificata.",
+    "FORBIDDEN": "Solo gli amministratori possono farlo.",
+    "FILE_NOT_FOUND": "La foto non è più disponibile. Chiedi allo studente di caricarla di nuovo."
+  },
+  "language": {
+    "label": "Lingua"
+  },
+  "welcome": {
+    "createAccount": "Crea un account",
+    "logIn": "Accedi"
+  },
+  "login": {
+    "title": "Accedi",
+    "email": "Email universitaria o personale",
+    "password": "Password",
+    "forgotPassword": "Password dimenticata?",
+    "submit": "Accedi",
+    "newHere": "Sei nuovo?",
+    "createAccount": "Crea un account"
+  },
+  "signUp": {
+    "title": "Crea un account",
+    "name": "Nome e cognome",
+    "email": "Email",
+    "university": "Università",
+    "chooseUniversity": "Scegli la tua università",
+    "password": "Password",
+    "passwordHint": "Almeno 8 caratteri",
+    "terms": "Continuando accetti i termini e l'informativa sulla privacy.",
+    "haveAccount": "Hai già un account?",
+    "logIn": "Accedi"
+  },
+  "validation": {
+    "email": "Inserisci un indirizzo email valido",
+    "passwordRequired": "Inserisci la password",
+    "nameTooShort": "Il nome deve avere almeno 2 caratteri",
+    "nameTooLong": "Il nome può avere al massimo 80 caratteri",
+    "universityRequired": "Scegli la tua università",
+    "passwordTooShort": "La password deve avere almeno 8 caratteri",
+    "passwordTooLong": "La password può avere al massimo 128 caratteri",
+    "passwordsDontMatch": "Le password non coincidono"
+  },
+  "forgotPassword": {
+    "title": "Reimposta la password",
+    "intro": "Ti invieremo via email un link per impostare una nuova password.",
+    "email": "Email",
+    "submit": "Invia il link",
+    "validity": "Il link è valido per 30 minuti.",
+    "sent": "Se esiste un account con questa email, abbiamo inviato un link. Controlla la posta."
+  },
+  "resetPassword": {
+    "title": "Scegli una nuova password",
+    "password": "Nuova password",
+    "confirmPassword": "Ripeti la nuova password",
+    "submit": "Salva la nuova password",
+    "done": "La password è stata cambiata. Accedi con quella nuova.",
+    "requestNew": "Richiedi un nuovo link"
+  },
+  "verifyChoice": {
+    "title": "Verifica",
+    "intro": "Solo gli studenti verificati possono pubblicare, inviare messaggi e prenotare.",
+    "email": {
+      "title": "Email universitaria",
+      "description": "Il modo più veloce. Ti inviamo un codice di 6 cifre."
+    },
+    "esncard": {
+      "title": "ESNcard",
+      "description": "Per studenti in scambio. Carica una foto."
+    },
+    "later": {
+      "title": "Più tardi",
+      "description": "Per ora solo navigazione."
+    }
+  },
+  "universityEmail": {
+    "title": "Email universitaria",
+    "intro": "Usa il tuo indirizzo di {{university}} ({{domains}}).",
+    "label": "Email universitaria",
+    "submit": "Invia il codice"
+  },
+  "enterCode": {
+    "title": "Inserisci il codice",
+    "sentTo": "Abbiamo inviato un codice di 6 cifre a {{email}}",
+    "label": "Codice di 6 cifre",
+    "validity": "Il codice è valido per 10 minuti.",
+    "submit": "Verifica",
+    "tryAgain": "Riprova",
+    "resend": "Invia un nuovo codice",
+    "resendIn": "Invia un nuovo codice ({{time}})",
+    "newCodeSent": "Ti abbiamo inviato un nuovo codice.",
+    "esnHint": "Problemi con il codice?",
+    "useEsnCard": "Usa la tua ESNcard"
+  },
+  "esnCard": {
+    "title": "ESNcard",
+    "intro": "Scatta una foto nitida del fronte della tua ESNcard.",
+    "noPhoto": "Foto della carta",
+    "previewAlt": "La foto della tua ESNcard",
+    "takePhoto": "Scatta una foto",
+    "retake": "Scatta un'altra foto",
+    "submit": "Invia per la verifica",
+    "reviewTime": "Di solito la controlliamo entro 24 ore. Nel frattempo puoi navigare.",
+    "inReview": {
+      "title": "La tua ESNcard è in verifica",
+      "text": "Di solito la controlliamo entro 24 ore. Nel frattempo puoi navigare.",
+      "browse": "Guarda gli annunci"
+    },
+    "rejected": {
+      "title": "ESNcard non approvata",
+      "reason": "Motivo",
+      "tip": "Usa una buona luce e mostra tutta la carta.",
+      "uploadAgain": "Carica una nuova foto",
+      "useEmail": "Usa l'email universitaria"
+    }
+  },
+  "verified": {
+    "title": "Sei verificato",
+    "text": "Il tuo profilo ora mostra il badge di verifica.",
+    "setUpProfile": "Completa il profilo"
+  },
+  "profileSetup": {
+    "title": "Il tuo profilo",
+    "university": "Università",
+    "campus": "Campus",
+    "finish": "Fine"
+  },
+  "browseOnly": {
+    "banner": "Non sei ancora verificato. Puoi navigare, ma non pubblicare, inviare messaggi o prenotare.",
+    "verifyNow": "Verificati ora",
+    "inReview": "La tua ESNcard è in verifica. Nel frattempo puoi navigare."
+  },
+  "verifyPrompt": {
+    "notNow": "Non ora",
+    "verifyNow": "Verificati ora",
+    "post": {
+      "title": "Verificati per pubblicare",
+      "text": "Solo gli studenti verificati possono pubblicare annunci. Ci vuole circa un minuto."
+    },
+    "message": {
+      "title": "Verificati per scrivere",
+      "text": "Solo gli studenti verificati possono scrivere ai venditori. Ci vuole circa un minuto."
+    },
+    "reserve": {
+      "title": "Verificati per prenotare",
+      "text": "Solo gli studenti verificati possono prenotare. Ci vuole circa un minuto."
+    }
+  },
+  "profile": {
+    "verify": "Verifica di essere uno studente",
+    "inReview": "ESNcard in verifica",
+    "editCampus": "Campus",
+    "adminReviews": "Verifica delle ESNcard",
+    "logOut": "Esci"
+  },
+  "logout": {
+    "title": "Uscire?",
+    "text": "Dovrai accedere di nuovo per inviare messaggi o prenotare.",
+    "confirm": "Esci"
+  },
+  "admin": {
+    "title": "Verifica delle ESNcard",
+    "empty": "Nessuna ESNcard in attesa di verifica.",
+    "cardOf": "ESNcard di {{name}}",
+    "approve": "Approva",
+    "reject": "Rifiuta",
+    "reason": "Motivo per lo studente",
+    "reasonExample": "Per esempio: La foto è sfocata"
+  }
+}

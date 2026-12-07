@@ -1,0 +1,236 @@
+{
+  "app": {
+    "name": "Student Market",
+    "tagline": "Kupuj, prodaj, iznajmi i dijeli s provjerenim studentima blizu svog kampusa."
+  },
+  "nav": {
+    "main": "Glavna navigacija",
+    "home": "Početna",
+    "map": "Karta",
+    "sell": "Prodaj",
+    "messages": "Poruke",
+    "profile": "Profil"
+  },
+  "map": {
+    "title": "Karta oko kampusa",
+    "comingSoon": "Ovdje će se prikazati oglasi i sigurna mjesta za preuzimanje."
+  },
+  "sell": {
+    "title": "Prodaj, iznajmi ili pokloni",
+    "comingSoon": "Izrada oglasa uskoro stiže."
+  },
+  "messages": {
+    "title": "Poruke",
+    "comingSoon": "Ovdje će se prikazati tvoji razgovori."
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "subtitle": "Ova stranica ne postoji.",
+    "back": "Natrag na početnu"
+  },
+  "apiStatus": {
+    "checking": "Provjera API-ja…",
+    "ok": "API {{status}}, baza {{database}}",
+    "unreachable": "API nije dostupan"
+  },
+  "common": {
+    "back": "Natrag",
+    "step": "Korak {{step}} od {{total}}",
+    "continue": "Nastavi",
+    "cancel": "Odustani",
+    "loading": "Učitavanje…",
+    "tryAgain": "Pokušaj ponovno"
+  },
+  "verification": {
+    "badge": "Provjereni student"
+  },
+  "errors": {
+    "UNKNOWN_ERROR": "Nešto je pošlo po zlu. Pokušaj ponovno.",
+    "NETWORK_ERROR": "Poslužitelj nije dostupan. Provjeri vezu.",
+    "INVALID_CREDENTIALS": "E-mail ili lozinka nisu ispravni",
+    "EMAIL_TAKEN": "Račun s ovim e-mailom već postoji. Prijavi se.",
+    "UNIVERSITY_NOT_FOUND": "Odaberi sveučilište s popisa",
+    "TOO_MANY_REQUESTS": "Previše pokušaja. Pričekaj nekoliko minuta i pokušaj ponovno.",
+    "VALIDATION_ERROR": "Neka polja nisu ispravna",
+    "RESET_LINK_INVALID": "Ova poveznica nije ispravna ili je istekla.",
+    "EMAIL_DOMAIN_MISMATCH": "Upotrijebi sveučilišnu e-mail adresu ({{allowedDomains}}).",
+    "UNIVERSITY_EMAIL_TAKEN": "Ovaj sveučilišni e-mail već koristi drugi račun.",
+    "RESEND_TOO_SOON": "Pričekaj {{retryAfterSeconds}} sekundi prije novog koda.",
+    "CODE_INVALID": "Kod nije ispravan. Preostalo pokušaja: {{attemptsLeft}}.",
+    "CODE_EXPIRED": "Kod je istekao. Pošalji novi kod.",
+    "CODE_TOO_MANY_ATTEMPTS": "Previše pogrešnih pokušaja. Pošalji novi kod.",
+    "CODE_NOT_FOUND": "Najprije pošalji kod na sveučilišni e-mail.",
+    "ALREADY_VERIFIED": "Već si provjeren.",
+    "INVALID_FILE_TYPE": "Učitaj sliku u formatu JPG, PNG ili WebP.",
+    "FILE_TOO_LARGE": "Slika može imati najviše 5 MB.",
+    "FILE_REQUIRED": "Dodaj fotografiju.",
+    "CAMPUS_NOT_FOUND": "Odaberi kampus svog sveučilišta.",
+    "NOT_PENDING": "Ova ESNcard je već provjerena.",
+    "FORBIDDEN": "Ovo mogu samo administratori.",
+    "FILE_NOT_FOUND": "Fotografija više nije dostupna. Zamoli studenta da je ponovno učita."
+  },
+  "language": {
+    "label": "Jezik"
+  },
+  "welcome": {
+    "createAccount": "Izradi račun",
+    "logIn": "Prijava"
+  },
+  "login": {
+    "title": "Prijava",
+    "email": "Sveučilišni ili osobni e-mail",
+    "password": "Lozinka",
+    "forgotPassword": "Zaboravljena lozinka?",
+    "submit": "Prijavi se",
+    "newHere": "Prvi put ovdje?",
+    "createAccount": "Izradi račun"
+  },
+  "signUp": {
+    "title": "Izradi račun",
+    "name": "Ime i prezime",
+    "email": "E-mail",
+    "university": "Sveučilište",
+    "chooseUniversity": "Odaberi svoje sveučilište",
+    "password": "Lozinka",
+    "passwordHint": "Najmanje 8 znakova",
+    "terms": "Nastavkom prihvaćaš uvjete korištenja i pravila privatnosti.",
+    "haveAccount": "Već imaš račun?",
+    "logIn": "Prijavi se"
+  },
+  "validation": {
+    "email": "Unesi ispravnu e-mail adresu",
+    "passwordRequired": "Unesi lozinku",
+    "nameTooShort": "Ime mora imati najmanje 2 znaka",
+    "nameTooLong": "Ime može imati najviše 80 znakova",
+    "universityRequired": "Odaberi svoje sveučilište",
+    "passwordTooShort": "Lozinka mora imati najmanje 8 znakova",
+    "passwordTooLong": "Lozinka može imati najviše 128 znakova",
+    "passwordsDontMatch": "Lozinke se ne podudaraju"
+  },
+  "forgotPassword": {
+    "title": "Nova lozinka",
+    "intro": "Poslat ćemo ti e-mailom poveznicu za postavljanje nove lozinke.",
+    "email": "E-mail",
+    "submit": "Pošalji poveznicu",
+    "validity": "Poveznica vrijedi 30 minuta.",
+    "sent": "Ako postoji račun s ovim e-mailom, poslali smo poveznicu. Provjeri sandučić."
+  },
+  "resetPassword": {
+    "title": "Odaberi novu lozinku",
+    "password": "Nova lozinka",
+    "confirmPassword": "Ponovi novu lozinku",
+    "submit": "Spremi novu lozinku",
+    "done": "Lozinka je promijenjena. Prijavi se novom lozinkom.",
+    "requestNew": "Zatraži novu poveznicu"
+  },
+  "verifyChoice": {
+    "title": "Provjera",
+    "intro": "Samo provjereni studenti mogu objavljivati, slati poruke i rezervirati.",
+    "email": {
+      "title": "Sveučilišni e-mail",
+      "description": "Najbrže. Poslat ćemo ti 6-znamenkasti kod."
+    },
+    "esncard": {
+      "title": "ESNcard",
+      "description": "Za studente na razmjeni. Učitaj fotografiju."
+    },
+    "later": {
+      "title": "Kasnije",
+      "description": "Za sada samo pregledavanje."
+    }
+  },
+  "universityEmail": {
+    "title": "Sveučilišni e-mail",
+    "intro": "Upotrijebi svoju adresu sveučilišta {{university}} ({{domains}}).",
+    "label": "Sveučilišni e-mail",
+    "submit": "Pošalji kod"
+  },
+  "enterCode": {
+    "title": "Unesi kod",
+    "sentTo": "Poslali smo 6-znamenkasti kod na {{email}}",
+    "label": "6-znamenkasti kod",
+    "validity": "Kod vrijedi 10 minuta.",
+    "submit": "Potvrdi",
+    "tryAgain": "Pokušaj ponovno",
+    "resend": "Pošalji novi kod",
+    "resendIn": "Pošalji novi kod ({{time}})",
+    "newCodeSent": "Poslali smo ti novi kod.",
+    "esnHint": "Problemi s kodom?",
+    "useEsnCard": "Upotrijebi ESNcard"
+  },
+  "esnCard": {
+    "title": "ESNcard",
+    "intro": "Snimi jasnu fotografiju prednje strane svoje ESNcard.",
+    "noPhoto": "Fotografija kartice",
+    "previewAlt": "Fotografija tvoje ESNcard",
+    "takePhoto": "Snimi fotografiju",
+    "retake": "Snimi drugu fotografiju",
+    "submit": "Pošalji na provjeru",
+    "reviewTime": "Obično provjeravamo u roku od 24 h. U međuvremenu možeš pregledavati.",
+    "inReview": {
+      "title": "Tvoja ESNcard je na provjeri",
+      "text": "Obično je provjerimo u roku od 24 sata. U međuvremenu možeš pregledavati.",
+      "browse": "Pregledaj oglase"
+    },
+    "rejected": {
+      "title": "ESNcard nije odobrena",
+      "reason": "Razlog",
+      "tip": "Koristi dobro svjetlo i prikaži cijelu karticu.",
+      "uploadAgain": "Učitaj novu fotografiju",
+      "useEmail": "Upotrijebi sveučilišni e-mail"
+    }
+  },
+  "verified": {
+    "title": "Provjeren si",
+    "text": "Tvoj profil sada prikazuje oznaku provjerenog studenta.",
+    "setUpProfile": "Postavi profil"
+  },
+  "profileSetup": {
+    "title": "Tvoj profil",
+    "university": "Sveučilište",
+    "campus": "Kampus",
+    "finish": "Završi"
+  },
+  "browseOnly": {
+    "banner": "Još nisi provjeren. Možeš pregledavati, ali ne i objavljivati, slati poruke ili rezervirati.",
+    "verifyNow": "Provjeri se sada",
+    "inReview": "Tvoja ESNcard je na provjeri. U međuvremenu možeš pregledavati."
+  },
+  "verifyPrompt": {
+    "notNow": "Ne sada",
+    "verifyNow": "Provjeri se sada",
+    "post": {
+      "title": "Provjeri se za objavu",
+      "text": "Samo provjereni studenti mogu objavljivati oglase. Traje otprilike minutu."
+    },
+    "message": {
+      "title": "Provjeri se za poruke",
+      "text": "Samo provjereni studenti mogu slati poruke prodavačima. Traje otprilike minutu."
+    },
+    "reserve": {
+      "title": "Provjeri se za rezervaciju",
+      "text": "Samo provjereni studenti mogu rezervirati. Traje otprilike minutu."
+    }
+  },
+  "profile": {
+    "verify": "Potvrdi da si student",
+    "inReview": "ESNcard na provjeri",
+    "editCampus": "Kampus",
+    "adminReviews": "Provjera ESNcard kartica",
+    "logOut": "Odjava"
+  },
+  "logout": {
+    "title": "Odjaviti se?",
+    "text": "Morat ćeš se ponovno prijaviti za slanje poruka ili rezervacije.",
+    "confirm": "Odjavi se"
+  },
+  "admin": {
+    "title": "Provjera ESNcard kartica",
+    "empty": "Nema ESNcard kartica za provjeru.",
+    "cardOf": "ESNcard korisnika {{name}}",
+    "approve": "Odobri",
+    "reject": "Odbij",
+    "reason": "Razlog za studenta",
+    "reasonExample": "Na primjer: Fotografija je mutna"
+  }
+}

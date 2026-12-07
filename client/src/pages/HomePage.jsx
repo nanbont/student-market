@@ -1,13 +1,12 @@
+import { useTranslation } from 'react-i18next';
 import PageHeader from '../components/PageHeader/PageHeader.jsx';
 import ApiStatus from '../components/ApiStatus/ApiStatus.jsx';
 
 export default function HomePage() {
+  const { t } = useTranslation();
   return (
     <>
-      <PageHeader
-        title="Student Market"
-        subtitle="Buy, sell, rent and share with verified students near your campus."
-      />
+      <PageHeader title={t('app.name')} subtitle={t('app.tagline')} />
       <ApiStatus />
     </>
   );
