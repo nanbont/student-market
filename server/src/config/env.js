@@ -1,3 +1,4 @@
+import path from 'node:path';
 import { z } from 'zod';
 
 const envSchema = z.object({
@@ -8,6 +9,10 @@ const envSchema = z.object({
   JWT_EXPIRES_IN_DAYS: z.coerce.number().int().positive().default(7),
   APP_URL: z.url().default('http://localhost:5173'),
   TRUST_PROXY: z.coerce.number().int().min(0).default(0),
+  UPLOAD_DIR: z
+    .string()
+    .default('uploads')
+    .transform((dir) => path.resolve(dir)),
 });
 
 function loadEnv() {
