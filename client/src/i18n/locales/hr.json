@@ -187,5 +187,38 @@
     "university": "Sveučilište",
     "campus": "Kampus",
     "finish": "Završi"
+  },
+  "browseOnly": {
+    "banner": "Još nisi provjeren. Možeš pregledavati, ali ne i objavljivati, slati poruke ili rezervirati.",
+    "verifyNow": "Provjeri se sada",
+    "inReview": "Tvoja ESNcard je na provjeri. U međuvremenu možeš pregledavati."
+  },
+  "verifyPrompt": {
+    "notNow": "Ne sada",
+    "verifyNow": "Provjeri se sada",
+    "post": {
+      "title": "Provjeri se za objavu",
+      "text": "Samo provjereni studenti mogu objavljivati oglase. Traje otprilike minutu."
+    },
+    "message": {
+      "title": "Provjeri se za poruke",
+      "text": "Samo provjereni studenti mogu slati poruke prodavačima. Traje otprilike minutu."
+    },
+    "reserve": {
+      "title": "Provjeri se za rezervaciju",
+      "text": "Samo provjereni studenti mogu rezervirati. Traje otprilike minutu."
+    }
+  },
+  "profile": {
+    "verify": "Potvrdi da si student",
+    "inReview": "ESNcard na provjeri",
+    "editCampus": "Kampus",
+    "adminReviews": "Provjera ESNcard kartica",
+    "logOut": "Odjava"
+  },
+  "logout": {
+    "title": "Odjaviti se?",
+    "text": "Morat ćeš se ponovno prijaviti za slanje poruka ili rezervacije.",
+    "confirm": "Odjavi se"
   }
 }
