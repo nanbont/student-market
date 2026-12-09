@@ -15,10 +15,6 @@
     "title": "Map around campus",
     "comingSoon": "Listings and safe pickup spots will appear here."
   },
-  "sell": {
-    "title": "Sell, rent or give away",
-    "comingSoon": "Creating listings is coming soon."
-  },
   "messages": {
     "title": "Messages",
     "comingSoon": "Your conversations will appear here."
@@ -67,7 +63,14 @@
     "CAMPUS_NOT_FOUND": "Choose a campus of your university.",
     "NOT_PENDING": "This ESNcard was already reviewed.",
     "FORBIDDEN": "Only admins can do this.",
-    "FILE_NOT_FOUND": "The photo is no longer available. Ask the student to upload it again."
+    "FILE_NOT_FOUND": "The photo is no longer available. Ask the student to upload it again.",
+    "LISTING_NOT_FOUND": "This listing does not exist or was removed.",
+    "LISTING_NOT_EDITABLE": "Live listings can't be edited yet.",
+    "PICKUP_SPOT_NOT_FOUND": "Choose a pickup spot of your campus.",
+    "TOO_MANY_PHOTOS": "Too many photos. A listing can have up to 8.",
+    "LISTING_INCOMPLETE": "Some information is missing.",
+    "PHOTO_NOT_FOUND": "This photo was already removed.",
+    "VERIFICATION_REQUIRED": "Verify that you are a student first."
   },
   "language": {
     "label": "Language"
@@ -105,7 +108,16 @@
     "universityRequired": "Choose your university",
     "passwordTooShort": "Password must be at least 8 characters",
     "passwordTooLong": "Password must be at most 128 characters",
-    "passwordsDontMatch": "The passwords don't match"
+    "passwordsDontMatch": "The passwords don't match",
+    "price": "Enter a price, for example 12 or 12.50",
+    "dateRequired": "Choose a date",
+    "dateOrder": "The end date must be after the start date",
+    "deposit": "Enter the deposit, for example 80",
+    "titleRequired": "Add a title (at least 3 characters)",
+    "categoryRequired": "Choose a category.",
+    "conditionRequired": "Choose the condition.",
+    "photoRequired": "Add at least one photo.",
+    "pickupRequired": "Choose a pickup spot."
   },
   "forgotPassword": {
     "title": "Reset password",
@@ -217,7 +229,8 @@
     "inReview": "ESNcard in review",
     "editCampus": "Campus",
     "adminReviews": "ESNcard reviews",
-    "logOut": "Log out"
+    "logOut": "Log out",
+    "myListings": "My listings"
   },
   "logout": {
     "title": "Log out?",
@@ -232,5 +245,149 @@
     "reject": "Reject",
     "reason": "Reason for the student",
     "reasonExample": "For example: The photo is blurry"
+  },
+  "listingTypes": {
+    "sell": {
+      "title": "Sell",
+      "description": "Textbooks, electronics, furniture",
+      "short": "Sell"
+    },
+    "rent": {
+      "title": "Rent out",
+      "description": "Lend things for a few days",
+      "short": "Rent"
+    },
+    "sublet": {
+      "title": "Sublet a room",
+      "description": "Set the dates you are away",
+      "short": "Sublet"
+    },
+    "giveaway": {
+      "title": "Give away",
+      "description": "Free items for other students",
+      "short": "Free"
+    }
+  },
+  "categories": {
+    "books": "Books & study",
+    "electronics": "Electronics",
+    "furniture": "Furniture",
+    "kitchen": "Kitchen",
+    "clothing": "Clothing",
+    "sports": "Sports",
+    "bikes": "Bikes",
+    "room": "Rooms",
+    "other": "Other"
+  },
+  "conditions": {
+    "new": "New",
+    "like_new": "Like new",
+    "good": "Good",
+    "used": "Used"
+  },
+  "roomFeatures": {
+    "furnished": "Furnished",
+    "wifi": "Wi-Fi",
+    "nearBus": "Near bus"
+  },
+  "fees": {
+    "serviceFee": "Service fee {{percent}}%, paid by buyer",
+    "buyerPays": "Buyer pays",
+    "youReceive": "You receive"
+  },
+  "photos": {
+    "add": "Add photos",
+    "remove": "Remove photo {{number}}",
+    "photoNumber": "Photo {{number}}",
+    "hint": "Add up to {{max}} photos. The first one is the cover."
+  },
+  "listing": {
+    "perDay": "{{price}} / day",
+    "perMonth": "{{price}} / month",
+    "free": "Free",
+    "untitled": "Untitled draft",
+    "status": {
+      "draft": "Draft",
+      "live": "Live",
+      "reserved": "Reserved",
+      "sold": "Sold",
+      "rented": "Rented",
+      "archived": "Archived"
+    },
+    "noPrice": "No price yet"
+  },
+  "newListing": {
+    "title": "New listing",
+    "whatToDo": "What do you want to do?"
+  },
+  "listingDetails": {
+    "titles": {
+      "sell": "New listing",
+      "rent": "Rent out",
+      "sublet": "Sublet a room"
+    },
+    "price": "Price (€)",
+    "pricePerDay": "Price per day (€)",
+    "rentPerMonth": "Rent per month (€)",
+    "from": "From",
+    "until": "Until",
+    "askDeposit": "Ask for a deposit",
+    "deposit": "Deposit (€)",
+    "depositHint": "The app holds the deposit, not you. It is returned after the move-out check.",
+    "room": "Room",
+    "roomPlaceholder": "Single room, shared flat, 3 people",
+    "roomFeatures": "The room has"
+  },
+  "listingPhotos": {
+    "title": "Title",
+    "titlePlaceholder": "Calculus textbook, 2nd edition",
+    "category": "Category",
+    "chooseCategory": "Choose a category",
+    "condition": "Condition",
+    "description": "Description (optional)",
+    "descriptionHint": "Anything a student should know before reserving."
+  },
+  "pickup": {
+    "title": "Pickup spot",
+    "intro": "Choose a safe public place on campus. You meet the other student there."
+  },
+  "preview": {
+    "title": "Preview",
+    "details": "{{condition}} · Pickup: {{spot}}",
+    "missing": "Missing: {{fields}}",
+    "edit": "Edit",
+    "complete": "Complete it",
+    "remove": "Remove",
+    "addAnother": "+ Add another item",
+    "publish_one": "Publish",
+    "publish_other": "Publish {{count}} listings",
+    "completeFirst": "Complete the listings marked above before publishing."
+  },
+  "fields": {
+    "photos": "a photo",
+    "title": "title",
+    "category": "category",
+    "condition": "condition",
+    "pickupSpotId": "pickup spot",
+    "priceCents": "price",
+    "pricePerDayCents": "price per day",
+    "rentPerMonthCents": "rent",
+    "availableFrom": "start date",
+    "availableTo": "end date"
+  },
+  "published": {
+    "title_one": "Your listing is live",
+    "title_other": "{{count}} listings are live",
+    "text": "Only verified students can see and reserve them.",
+    "myListings": "Go to my listings",
+    "home": "Back to Home"
+  },
+  "myListings": {
+    "title": "My listings",
+    "drafts": "Drafts",
+    "live": "Live",
+    "empty": "You have no listings yet.",
+    "create": "Create a listing",
+    "continue": "Continue editing"
   }
 }

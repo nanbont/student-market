@@ -80,7 +80,7 @@ In development, Vite forwards every `/api` request to `http://localhost:4000`, s
 | `JWT_SECRET`          | yes      |                         | Random string of at least 32 characters that signs sessions        |
 | `JWT_EXPIRES_IN_DAYS` | no       | `7`                     | How long a login lasts                                             |
 | `APP_URL`             | no       | `http://localhost:5173` | Client URL, used in password reset links                           |
-| `UPLOAD_DIR`          | no       | `uploads`               | Where uploaded images (ESNcards) are stored                        |
+| `UPLOAD_DIR`          | no       | `uploads`               | Where uploaded images (ESNcards, listing photos) are stored        |
 | `TRUST_PROXY`         | no       | `0`                     | Number of proxies in front of the API (`2` behind Vercel + Render) |
 | `PORT`                | no       | `4000`                  | Port the API listens on                                            |
 | `NODE_ENV`            | no       | `development`           | `development`, `test` or `production`                              |
@@ -111,6 +111,15 @@ The first `npm test` downloads a MongoDB binary for the in-memory test database 
 - Emails are not sent yet: codes and reset links are **printed in the server console** (in the Render logs in production).
 - To review ESNcards, make yourself admin with `npm run create-admin -- you@example.com`, then open Profile → ESNcard reviews.
 - ESNcard photos are deleted as soon as they are approved or rejected. Until cloud storage is added, Render's free plan loses uploaded files when the server restarts.
+
+## Listings
+
+- Four types: **sell** (price), **rent out** (price per day, dates, optional deposit), **sublet** (rent per month, dates, room details) and **give away** (free).
+- Every listing needs at least one photo, a title, a category, a condition and a pickup spot from the seller's campus. The API lists exactly what is missing.
+- Listings start as **drafts** saved on the server. "Add another item" lets a student prepare several and publish them together.
+- Money is stored in whole cents. The 2% service fee is paid by the buyer and shown to the seller before publishing.
+- Only verified students can create listings. Listings and their photos are visible only to signed-in users.
+- Photos are stored in `UPLOAD_DIR/listings` for now (up to 8 per listing, 5 MB each). Cloud storage comes with deployment.
 
 ## Languages
 
@@ -172,7 +181,7 @@ The free Render plan sleeps after about 15 minutes without traffic, so the first
 
 1. Foundation ✓
 2. Accounts and verification ✓
-3. Listings
+3. Listings ✓
 4. Browsing and map
 5. Buying safely (reservations, payments, pickup outcomes)
 6. Messaging

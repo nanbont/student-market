@@ -44,6 +44,9 @@ export default function ProfilePage() {
 
       <section className={styles.list}>
         <LanguagePicker />
+        <Link to="/listings/mine" className={styles.row}>
+          {t('profile.myListings')}
+        </Link>
         {user.isVerified && (
           <Link to="/profile/setup" className={styles.row}>
             {t('profile.editCampus')}
