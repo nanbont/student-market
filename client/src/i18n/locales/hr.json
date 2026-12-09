@@ -15,10 +15,6 @@
     "title": "Karta oko kampusa",
     "comingSoon": "Ovdje će se prikazati oglasi i sigurna mjesta za preuzimanje."
   },
-  "sell": {
-    "title": "Prodaj, iznajmi ili pokloni",
-    "comingSoon": "Izrada oglasa uskoro stiže."
-  },
   "messages": {
     "title": "Poruke",
     "comingSoon": "Ovdje će se prikazati tvoji razgovori."
@@ -114,7 +110,6 @@
     "passwordTooLong": "Lozinka može imati najviše 128 znakova",
     "passwordsDontMatch": "Lozinke se ne podudaraju",
     "price": "Unesi cijenu, na primjer 12 ili 12,50",
-    "priceZero": "Cijena mora biti veća od 0",
     "dateRequired": "Odaberi datum",
     "dateOrder": "Završni datum mora biti nakon početnog",
     "deposit": "Unesi polog, na primjer 80",

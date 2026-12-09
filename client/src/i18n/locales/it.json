@@ -15,10 +15,6 @@
     "title": "Mappa del campus",
     "comingSoon": "Qui compariranno gli annunci e i punti di ritiro sicuri."
   },
-  "sell": {
-    "title": "Vendi, affitta o regala",
-    "comingSoon": "La creazione di annunci arriva presto."
-  },
   "messages": {
     "title": "Messaggi",
     "comingSoon": "Qui compariranno le tue conversazioni."
@@ -114,7 +110,6 @@
     "passwordTooLong": "La password può avere al massimo 128 caratteri",
     "passwordsDontMatch": "Le password non coincidono",
     "price": "Inserisci un prezzo, per esempio 12 o 12,50",
-    "priceZero": "Il prezzo deve essere maggiore di 0",
     "dateRequired": "Scegli una data",
     "dateOrder": "La data di fine deve essere dopo quella di inizio",
     "deposit": "Inserisci la cauzione, per esempio 80",
