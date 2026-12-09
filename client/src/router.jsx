@@ -1,6 +1,6 @@
 import { createBrowserRouter } from 'react-router';
 import RootLayout from './routes/RootLayout.jsx';
-import { GuestOnly, RequireAdmin, RequireAuth } from './routes/guards.jsx';
+import { GuestOnly, RequireAdmin, RequireAuth, RequireVerified } from './routes/guards.jsx';
 import AppLayout from './layouts/AppLayout.jsx';
 import WelcomePage from './pages/auth/WelcomePage.jsx';
 import LoginPage from './pages/auth/LoginPage.jsx';
@@ -15,7 +15,13 @@ import VerifiedPage from './pages/verify/VerifiedPage.jsx';
 import ProfileSetupPage from './pages/verify/ProfileSetupPage.jsx';
 import HomePage from './pages/HomePage.jsx';
 import MapPage from './pages/MapPage.jsx';
-import SellPage from './pages/SellPage.jsx';
+import SellPage from './pages/sell/SellPage.jsx';
+import DetailsStep from './pages/sell/DetailsStep.jsx';
+import PhotosStep from './pages/sell/PhotosStep.jsx';
+import PickupStep from './pages/sell/PickupStep.jsx';
+import PreviewPage from './pages/sell/PreviewPage.jsx';
+import PublishedPage from './pages/sell/PublishedPage.jsx';
+import MyListingsPage from './pages/listings/MyListingsPage.jsx';
 import MessagesPage from './pages/MessagesPage.jsx';
 import ProfilePage from './pages/profile/ProfilePage.jsx';
 import AdminVerificationsPage from './pages/admin/AdminVerificationsPage.jsx';
@@ -43,6 +49,17 @@ export const router = createBrowserRouter([
           { path: 'verify/esncard', element: <EsnCardPage /> },
           { path: 'verify/done', element: <VerifiedPage /> },
           { path: 'profile/setup', element: <ProfileSetupPage /> },
+          { path: 'sell', element: <SellPage /> },
+          {
+            element: <RequireVerified />,
+            children: [
+              { path: 'sell/:id/details', element: <DetailsStep /> },
+              { path: 'sell/:id/photos', element: <PhotosStep /> },
+              { path: 'sell/:id/pickup', element: <PickupStep /> },
+              { path: 'sell/preview', element: <PreviewPage /> },
+              { path: 'sell/published', element: <PublishedPage /> },
+            ],
+          },
           {
             element: <RequireAdmin />,
             children: [{ path: 'admin/verifications', element: <AdminVerificationsPage /> }],
@@ -52,8 +69,8 @@ export const router = createBrowserRouter([
             children: [
               { index: true, element: <HomePage /> },
               { path: 'map', element: <MapPage /> },
-              { path: 'sell', element: <SellPage /> },
               { path: 'messages', element: <MessagesPage /> },
+              { path: 'listings/mine', element: <MyListingsPage /> },
               { path: 'profile', element: <ProfilePage /> },
             ],
           },

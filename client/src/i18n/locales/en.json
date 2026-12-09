@@ -15,10 +15,6 @@
     "title": "Map around campus",
     "comingSoon": "Listings and safe pickup spots will appear here."
   },
-  "sell": {
-    "title": "Sell, rent or give away",
-    "comingSoon": "Creating listings is coming soon."
-  },
   "messages": {
     "title": "Messages",
     "comingSoon": "Your conversations will appear here."
@@ -114,7 +110,6 @@
     "passwordTooLong": "Password must be at most 128 characters",
     "passwordsDontMatch": "The passwords don't match",
     "price": "Enter a price, for example 12 or 12.50",
-    "priceZero": "The price must be more than 0",
     "dateRequired": "Choose a date",
     "dateOrder": "The end date must be after the start date",
     "deposit": "Enter the deposit, for example 80",
