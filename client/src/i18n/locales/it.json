@@ -313,7 +313,8 @@
       "sold": "Venduto",
       "rented": "Noleggiato",
       "archived": "Archiviato"
-    }
+    },
+    "noPrice": "Prezzo non ancora inserito"
   },
   "newListing": {
     "title": "Nuovo annuncio",

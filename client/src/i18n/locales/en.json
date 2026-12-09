@@ -313,7 +313,8 @@
       "sold": "Sold",
       "rented": "Rented",
       "archived": "Archived"
-    }
+    },
+    "noPrice": "No price yet"
   },
   "newListing": {
     "title": "New listing",

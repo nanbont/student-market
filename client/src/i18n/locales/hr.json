@@ -313,7 +313,8 @@
       "sold": "Prodano",
       "rented": "Iznajmljeno",
       "archived": "Arhivirano"
-    }
+    },
+    "noPrice": "Cijena još nije unesena"
   },
   "newListing": {
     "title": "Novi oglas",
