@@ -12,6 +12,9 @@ function toAppError(err) {
   if (err.code === 'ENOENT') {
     return new AppError(404, 'FILE_NOT_FOUND', 'File not found');
   }
+  if (err.expose && err.status < 500) {
+    return new AppError(err.status, err.status === 404 ? 'NOT_FOUND' : 'BAD_REQUEST', err.message);
+  }
   if (err.code === 11000) {
     return new AppError(409, 'ALREADY_EXISTS', 'This value is already in use');
   }
