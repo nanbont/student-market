@@ -17,3 +17,8 @@ export function RequireAdmin() {
   const { data: user } = useCurrentUser();
   return user?.role === 'admin' ? <Outlet /> : <Navigate to="/" replace />;
 }
+
+export function RequireVerified() {
+  const { data: user } = useCurrentUser();
+  return user?.isVerified ? <Outlet /> : <Navigate to="/sell" replace />;
+}
