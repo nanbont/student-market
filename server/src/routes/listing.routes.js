@@ -1,0 +1,40 @@
+import { Router } from 'express';
+import {
+  create,
+  update,
+  uploadPhotos,
+  deletePhoto,
+  publish,
+  mine,
+  show,
+  remove,
+} from '../controllers/listing.controller.js';
+import { requireAuth, requireVerified } from '../middleware/auth.js';
+import { validate } from '../middleware/validate.js';
+import { multipleImages } from '../middleware/upload.js';
+import { LISTING_PHOTO_FOLDER, MAX_PHOTOS } from '../models/Listing.js';
+import {
+  createListingSchema,
+  updateListingSchema,
+  publishListingsSchema,
+} from '../schemas/listing.schemas.js';
+
+const router = Router();
+
+router.use(requireAuth);
+router.get('/mine', mine);
+router.get('/:id', show);
+
+router.use(requireVerified);
+router.post('/', validate(createListingSchema), create);
+router.post('/publish', validate(publishListingsSchema), publish);
+router.patch('/:id', validate(updateListingSchema), update);
+router.delete('/:id', remove);
+router.post(
+  '/:id/photos',
+  multipleImages(LISTING_PHOTO_FOLDER, 'photos', MAX_PHOTOS),
+  uploadPhotos,
+);
+router.delete('/:id/photos/:photoId', deletePhoto);
+
+export default router;
