@@ -15,10 +15,6 @@
     "title": "Mappa del campus",
     "comingSoon": "Qui compariranno gli annunci e i punti di ritiro sicuri."
   },
-  "sell": {
-    "title": "Vendi, affitta o regala",
-    "comingSoon": "La creazione di annunci arriva presto."
-  },
   "messages": {
     "title": "Messaggi",
     "comingSoon": "Qui compariranno le tue conversazioni."
@@ -67,7 +63,14 @@
     "CAMPUS_NOT_FOUND": "Scegli un campus della tua università.",
     "NOT_PENDING": "Questa ESNcard è già stata verificata.",
     "FORBIDDEN": "Solo gli amministratori possono farlo.",
-    "FILE_NOT_FOUND": "La foto non è più disponibile. Chiedi allo studente di caricarla di nuovo."
+    "FILE_NOT_FOUND": "La foto non è più disponibile. Chiedi allo studente di caricarla di nuovo.",
+    "LISTING_NOT_FOUND": "Questo annuncio non esiste o è stato rimosso.",
+    "LISTING_NOT_EDITABLE": "Gli annunci pubblicati non si possono ancora modificare.",
+    "PICKUP_SPOT_NOT_FOUND": "Scegli un punto di ritiro del tuo campus.",
+    "TOO_MANY_PHOTOS": "Troppe foto. Un annuncio può averne al massimo 8.",
+    "LISTING_INCOMPLETE": "Mancano alcune informazioni.",
+    "PHOTO_NOT_FOUND": "Questa foto è già stata rimossa.",
+    "VERIFICATION_REQUIRED": "Prima verifica di essere uno studente."
   },
   "language": {
     "label": "Lingua"
@@ -105,7 +108,16 @@
     "universityRequired": "Scegli la tua università",
     "passwordTooShort": "La password deve avere almeno 8 caratteri",
     "passwordTooLong": "La password può avere al massimo 128 caratteri",
-    "passwordsDontMatch": "Le password non coincidono"
+    "passwordsDontMatch": "Le password non coincidono",
+    "price": "Inserisci un prezzo, per esempio 12 o 12,50",
+    "dateRequired": "Scegli una data",
+    "dateOrder": "La data di fine deve essere dopo quella di inizio",
+    "deposit": "Inserisci la cauzione, per esempio 80",
+    "titleRequired": "Aggiungi un titolo (almeno 3 caratteri)",
+    "categoryRequired": "Scegli una categoria.",
+    "conditionRequired": "Scegli la condizione.",
+    "photoRequired": "Aggiungi almeno una foto.",
+    "pickupRequired": "Scegli un punto di ritiro."
   },
   "forgotPassword": {
     "title": "Reimposta la password",
@@ -217,7 +229,8 @@
     "inReview": "ESNcard in verifica",
     "editCampus": "Campus",
     "adminReviews": "Verifica delle ESNcard",
-    "logOut": "Esci"
+    "logOut": "Esci",
+    "myListings": "I miei annunci"
   },
   "logout": {
     "title": "Uscire?",
@@ -232,5 +245,149 @@
     "reject": "Rifiuta",
     "reason": "Motivo per lo studente",
     "reasonExample": "Per esempio: La foto è sfocata"
+  },
+  "listingTypes": {
+    "sell": {
+      "title": "Vendi",
+      "description": "Libri, elettronica, mobili",
+      "short": "Vendita"
+    },
+    "rent": {
+      "title": "Noleggia",
+      "description": "Presta oggetti per qualche giorno",
+      "short": "Noleggio"
+    },
+    "sublet": {
+      "title": "Subaffitta una stanza",
+      "description": "Indica le date in cui sei via",
+      "short": "Subaffitto"
+    },
+    "giveaway": {
+      "title": "Regala",
+      "description": "Oggetti gratis per altri studenti",
+      "short": "Gratis"
+    }
+  },
+  "categories": {
+    "books": "Libri e studio",
+    "electronics": "Elettronica",
+    "furniture": "Mobili",
+    "kitchen": "Cucina",
+    "clothing": "Abbigliamento",
+    "sports": "Sport",
+    "bikes": "Bici",
+    "room": "Stanze",
+    "other": "Altro"
+  },
+  "conditions": {
+    "new": "Nuovo",
+    "like_new": "Come nuovo",
+    "good": "Buono",
+    "used": "Usato"
+  },
+  "roomFeatures": {
+    "furnished": "Arredata",
+    "wifi": "Wi-Fi",
+    "nearBus": "Vicino al bus"
+  },
+  "fees": {
+    "serviceFee": "Commissione {{percent}}%, a carico dell'acquirente",
+    "buyerPays": "L'acquirente paga",
+    "youReceive": "Tu ricevi"
+  },
+  "photos": {
+    "add": "Aggiungi foto",
+    "remove": "Rimuovi la foto {{number}}",
+    "photoNumber": "Foto {{number}}",
+    "hint": "Aggiungi fino a {{max}} foto. La prima è la copertina."
+  },
+  "listing": {
+    "perDay": "{{price}} / giorno",
+    "perMonth": "{{price}} / mese",
+    "free": "Gratis",
+    "untitled": "Bozza senza titolo",
+    "status": {
+      "draft": "Bozza",
+      "live": "Pubblicato",
+      "reserved": "Prenotato",
+      "sold": "Venduto",
+      "rented": "Noleggiato",
+      "archived": "Archiviato"
+    },
+    "noPrice": "Prezzo non ancora inserito"
+  },
+  "newListing": {
+    "title": "Nuovo annuncio",
+    "whatToDo": "Cosa vuoi fare?"
+  },
+  "listingDetails": {
+    "titles": {
+      "sell": "Nuovo annuncio",
+      "rent": "Noleggia",
+      "sublet": "Subaffitta una stanza"
+    },
+    "price": "Prezzo (€)",
+    "pricePerDay": "Prezzo al giorno (€)",
+    "rentPerMonth": "Affitto al mese (€)",
+    "from": "Dal",
+    "until": "Al",
+    "askDeposit": "Chiedi una cauzione",
+    "deposit": "Cauzione (€)",
+    "depositHint": "La cauzione la tiene l'app, non tu. Viene restituita dopo il controllo all'uscita.",
+    "room": "Stanza",
+    "roomPlaceholder": "Stanza singola, appartamento condiviso, 3 persone",
+    "roomFeatures": "La stanza ha"
+  },
+  "listingPhotos": {
+    "title": "Titolo",
+    "titlePlaceholder": "Libro di analisi, 2ª edizione",
+    "category": "Categoria",
+    "chooseCategory": "Scegli una categoria",
+    "condition": "Condizione",
+    "description": "Descrizione (facoltativa)",
+    "descriptionHint": "Tutto quello che uno studente deve sapere prima di prenotare."
+  },
+  "pickup": {
+    "title": "Punto di ritiro",
+    "intro": "Scegli un luogo pubblico e sicuro nel campus. Lì incontri l'altro studente."
+  },
+  "preview": {
+    "title": "Anteprima",
+    "details": "{{condition}} · Ritiro: {{spot}}",
+    "missing": "Manca: {{fields}}",
+    "edit": "Modifica",
+    "complete": "Completa",
+    "remove": "Rimuovi",
+    "addAnother": "+ Aggiungi un altro oggetto",
+    "publish_one": "Pubblica",
+    "publish_other": "Pubblica {{count}} annunci",
+    "completeFirst": "Completa gli annunci segnalati prima di pubblicare."
+  },
+  "fields": {
+    "photos": "una foto",
+    "title": "titolo",
+    "category": "categoria",
+    "condition": "condizione",
+    "pickupSpotId": "punto di ritiro",
+    "priceCents": "prezzo",
+    "pricePerDayCents": "prezzo al giorno",
+    "rentPerMonthCents": "affitto",
+    "availableFrom": "data di inizio",
+    "availableTo": "data di fine"
+  },
+  "published": {
+    "title_one": "Il tuo annuncio è pubblicato",
+    "title_other": "{{count}} annunci sono pubblicati",
+    "text": "Solo gli studenti verificati possono vederli e prenotarli.",
+    "myListings": "Vai ai miei annunci",
+    "home": "Torna alla home"
+  },
+  "myListings": {
+    "title": "I miei annunci",
+    "drafts": "Bozze",
+    "live": "Pubblicati",
+    "empty": "Non hai ancora annunci.",
+    "create": "Crea un annuncio",
+    "continue": "Continua a modificare"
   }
 }
