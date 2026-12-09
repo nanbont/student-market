@@ -67,7 +67,14 @@
     "CAMPUS_NOT_FOUND": "Odaberi kampus svog sveučilišta.",
     "NOT_PENDING": "Ova ESNcard je već provjerena.",
     "FORBIDDEN": "Ovo mogu samo administratori.",
-    "FILE_NOT_FOUND": "Fotografija više nije dostupna. Zamoli studenta da je ponovno učita."
+    "FILE_NOT_FOUND": "Fotografija više nije dostupna. Zamoli studenta da je ponovno učita.",
+    "LISTING_NOT_FOUND": "Ovaj oglas ne postoji ili je uklonjen.",
+    "LISTING_NOT_EDITABLE": "Objavljeni oglasi se još ne mogu uređivati.",
+    "PICKUP_SPOT_NOT_FOUND": "Odaberi mjesto preuzimanja na svom kampusu.",
+    "TOO_MANY_PHOTOS": "Previše fotografija. Oglas može imati najviše 8.",
+    "LISTING_INCOMPLETE": "Neki podaci nedostaju.",
+    "PHOTO_NOT_FOUND": "Ova fotografija je već uklonjena.",
+    "VERIFICATION_REQUIRED": "Najprije potvrdi da si student."
   },
   "language": {
     "label": "Jezik"
@@ -105,7 +112,17 @@
     "universityRequired": "Odaberi svoje sveučilište",
     "passwordTooShort": "Lozinka mora imati najmanje 8 znakova",
     "passwordTooLong": "Lozinka može imati najviše 128 znakova",
-    "passwordsDontMatch": "Lozinke se ne podudaraju"
+    "passwordsDontMatch": "Lozinke se ne podudaraju",
+    "price": "Unesi cijenu, na primjer 12 ili 12,50",
+    "priceZero": "Cijena mora biti veća od 0",
+    "dateRequired": "Odaberi datum",
+    "dateOrder": "Završni datum mora biti nakon početnog",
+    "deposit": "Unesi polog, na primjer 80",
+    "titleRequired": "Dodaj naslov (najmanje 3 znaka)",
+    "categoryRequired": "Odaberi kategoriju.",
+    "conditionRequired": "Odaberi stanje.",
+    "photoRequired": "Dodaj barem jednu fotografiju.",
+    "pickupRequired": "Odaberi mjesto preuzimanja."
   },
   "forgotPassword": {
     "title": "Nova lozinka",
@@ -217,7 +234,8 @@
     "inReview": "ESNcard na provjeri",
     "editCampus": "Kampus",
     "adminReviews": "Provjera ESNcard kartica",
-    "logOut": "Odjava"
+    "logOut": "Odjava",
+    "myListings": "Moji oglasi"
   },
   "logout": {
     "title": "Odjaviti se?",
@@ -232,5 +250,150 @@
     "reject": "Odbij",
     "reason": "Razlog za studenta",
     "reasonExample": "Na primjer: Fotografija je mutna"
+  },
+  "listingTypes": {
+    "sell": {
+      "title": "Prodaj",
+      "description": "Udžbenici, elektronika, namještaj",
+      "short": "Prodaja"
+    },
+    "rent": {
+      "title": "Iznajmi",
+      "description": "Posudi stvari na nekoliko dana",
+      "short": "Najam"
+    },
+    "sublet": {
+      "title": "Podnajmi sobu",
+      "description": "Odaberi datume kad te nema",
+      "short": "Podnajam"
+    },
+    "giveaway": {
+      "title": "Pokloni",
+      "description": "Besplatne stvari za druge studente",
+      "short": "Besplatno"
+    }
+  },
+  "categories": {
+    "books": "Knjige i studij",
+    "electronics": "Elektronika",
+    "furniture": "Namještaj",
+    "kitchen": "Kuhinja",
+    "clothing": "Odjeća",
+    "sports": "Sport",
+    "bikes": "Bicikli",
+    "room": "Sobe",
+    "other": "Ostalo"
+  },
+  "conditions": {
+    "new": "Novo",
+    "like_new": "Kao novo",
+    "good": "Dobro",
+    "used": "Korišteno"
+  },
+  "roomFeatures": {
+    "furnished": "Namješteno",
+    "wifi": "Wi-Fi",
+    "nearBus": "Blizu autobusa"
+  },
+  "fees": {
+    "serviceFee": "Naknada {{percent}} %, plaća kupac",
+    "buyerPays": "Kupac plaća",
+    "youReceive": "Ti dobivaš"
+  },
+  "photos": {
+    "add": "Dodaj fotografije",
+    "remove": "Ukloni fotografiju {{number}}",
+    "photoNumber": "Fotografija {{number}}",
+    "hint": "Dodaj do {{max}} fotografija. Prva je naslovna."
+  },
+  "listing": {
+    "perDay": "{{price}} / dan",
+    "perMonth": "{{price}} / mjesec",
+    "free": "Besplatno",
+    "untitled": "Nedovršen oglas",
+    "status": {
+      "draft": "Skica",
+      "live": "Objavljeno",
+      "reserved": "Rezervirano",
+      "sold": "Prodano",
+      "rented": "Iznajmljeno",
+      "archived": "Arhivirano"
+    }
+  },
+  "newListing": {
+    "title": "Novi oglas",
+    "whatToDo": "Što želiš učiniti?"
+  },
+  "listingDetails": {
+    "titles": {
+      "sell": "Novi oglas",
+      "rent": "Iznajmi",
+      "sublet": "Podnajmi sobu"
+    },
+    "price": "Cijena (€)",
+    "pricePerDay": "Cijena po danu (€)",
+    "rentPerMonth": "Najamnina po mjesecu (€)",
+    "from": "Od",
+    "until": "Do",
+    "askDeposit": "Traži polog",
+    "deposit": "Polog (€)",
+    "depositHint": "Polog drži aplikacija, ne ti. Vraća se nakon provjere pri iseljenju.",
+    "room": "Soba",
+    "roomPlaceholder": "Jednokrevetna soba, zajednički stan, 3 osobe",
+    "roomFeatures": "Soba ima"
+  },
+  "listingPhotos": {
+    "title": "Naslov",
+    "titlePlaceholder": "Udžbenik iz analize, 2. izdanje",
+    "category": "Kategorija",
+    "chooseCategory": "Odaberi kategoriju",
+    "condition": "Stanje",
+    "description": "Opis (nije obavezno)",
+    "descriptionHint": "Sve što student treba znati prije rezervacije."
+  },
+  "pickup": {
+    "title": "Mjesto preuzimanja",
+    "intro": "Odaberi sigurno javno mjesto na kampusu. Tamo se nalaziš s drugim studentom."
+  },
+  "preview": {
+    "title": "Pregled",
+    "details": "{{condition}} · Preuzimanje: {{spot}}",
+    "missing": "Nedostaje: {{fields}}",
+    "edit": "Uredi",
+    "complete": "Dovrši",
+    "remove": "Ukloni",
+    "addAnother": "+ Dodaj još jedan predmet",
+    "publish_one": "Objavi",
+    "publish_few": "Objavi {{count}} oglasa",
+    "publish_other": "Objavi {{count}} oglasa",
+    "completeFirst": "Dovrši označene oglase prije objave."
+  },
+  "fields": {
+    "photos": "fotografija",
+    "title": "naslov",
+    "category": "kategorija",
+    "condition": "stanje",
+    "pickupSpotId": "mjesto preuzimanja",
+    "priceCents": "cijena",
+    "pricePerDayCents": "cijena po danu",
+    "rentPerMonthCents": "najamnina",
+    "availableFrom": "početni datum",
+    "availableTo": "završni datum"
+  },
+  "published": {
+    "title_one": "Tvoj oglas je objavljen",
+    "title_few": "{{count}} oglasa je objavljeno",
+    "title_other": "{{count}} oglasa je objavljeno",
+    "text": "Samo ih provjereni studenti mogu vidjeti i rezervirati.",
+    "myListings": "Moji oglasi",
+    "home": "Natrag na početnu"
+  },
+  "myListings": {
+    "title": "Moji oglasi",
+    "drafts": "Skice",
+    "live": "Objavljeno",
+    "empty": "Još nemaš oglasa.",
+    "create": "Izradi oglas",
+    "continue": "Nastavi uređivanje"
   }
 }
