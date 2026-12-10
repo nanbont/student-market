@@ -14,7 +14,8 @@ import EsnCardPage from './pages/verify/EsnCardPage.jsx';
 import VerifiedPage from './pages/verify/VerifiedPage.jsx';
 import ProfileSetupPage from './pages/verify/ProfileSetupPage.jsx';
 import HomePage from './pages/HomePage.jsx';
-import MapPage from './pages/MapPage.jsx';
+import SearchPage from './pages/browse/SearchPage.jsx';
+import ItemPage from './pages/browse/ItemPage.jsx';
 import SellPage from './pages/sell/SellPage.jsx';
 import DetailsStep from './pages/sell/DetailsStep.jsx';
 import PhotosStep from './pages/sell/PhotosStep.jsx';
@@ -50,6 +51,7 @@ export const router = createBrowserRouter([
           { path: 'verify/done', element: <VerifiedPage /> },
           { path: 'profile/setup', element: <ProfileSetupPage /> },
           { path: 'sell', element: <SellPage /> },
+          { path: 'listings/:id', element: <ItemPage /> },
           {
             element: <RequireVerified />,
             children: [
@@ -68,7 +70,14 @@ export const router = createBrowserRouter([
             element: <AppLayout />,
             children: [
               { index: true, element: <HomePage /> },
-              { path: 'map', element: <MapPage /> },
+              { path: 'search', element: <SearchPage /> },
+              {
+                path: 'map',
+                lazy: () =>
+                  import('./pages/browse/MapPage.jsx').then((module) => ({
+                    Component: module.default,
+                  })),
+              },
               { path: 'messages', element: <MessagesPage /> },
               { path: 'listings/mine', element: <MyListingsPage /> },
               { path: 'profile', element: <ProfilePage /> },
