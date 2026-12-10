@@ -70,7 +70,9 @@
     "TOO_MANY_PHOTOS": "Previše fotografija. Oglas može imati najviše 8.",
     "LISTING_INCOMPLETE": "Neki podaci nedostaju.",
     "PHOTO_NOT_FOUND": "Ova fotografija je već uklonjena.",
-    "VERIFICATION_REQUIRED": "Najprije potvrdi da si student."
+    "VERIFICATION_REQUIRED": "Najprije potvrdi da si student.",
+    "TOO_MANY_SAVED_SEARCHES": "Imaš previše spremljenih pretraga. Najprije obriši jednu.",
+    "SAVED_SEARCH_NOT_FOUND": "Ova spremljena pretraga više ne postoji."
   },
   "language": {
     "label": "Jezik"
@@ -391,5 +393,80 @@
     "empty": "Još nemaš oglasa.",
     "create": "Izradi oglas",
     "continue": "Nastavi uređivanje"
+  },
+  "home": {
+    "greeting": "Bok, {{name}}",
+    "nearCampus": "Blizu kampusa · {{campus}}",
+    "searchPlaceholder": "Traži udžbenike, sobe, laptope…",
+    "nearYou": "U blizini",
+    "seeAll": "Prikaži sve",
+    "empty": "Još ništa nije objavljeno blizu tvog kampusa.",
+    "firstToList": "Budi prvi koji će nešto objaviti"
+  },
+  "browseTypes": {
+    "all": "Sve",
+    "sell": "Kupi i prodaj",
+    "rent": "Najam i posudba",
+    "sublet": "Sobe i podnajam",
+    "giveaway": "Pokloni"
+  },
+  "search": {
+    "title": "Rezultati",
+    "map": "Karta",
+    "label": "Pretraga",
+    "submit": "Traži",
+    "under": "Do {{price}}",
+    "nearCampus": "Blizu kampusa",
+    "sortLabel": "Poredaj",
+    "sort": {
+      "newest": "Najnovije",
+      "distance": "Najbliže",
+      "price": "Najniža cijena"
+    },
+    "count_one": "{{count}} rezultat",
+    "count_few": "{{count}} rezultata",
+    "count_other": "{{count}} rezultata",
+    "more": "Prikaži više",
+    "allVerified": "Svaki prodavač je provjereni student.",
+    "noResults": {
+      "title": "Nema rezultata blizu kampusa",
+      "text": "Pokušaj s višom cijenom, širim područjem ili manje filtara.",
+      "removeFilters": "Ukloni filtre",
+      "save": "Spremi pretragu i obavijesti me",
+      "note": "Javit ćemo ti kad se objavi odgovarajući predmet.",
+      "saved": "Pretraga je spremljena."
+    }
+  },
+  "item": {
+    "feeNote": "+ {{percent}} % naknade ({{fee}}), prikazano prije plaćanja",
+    "payNote": "Plati u aplikaciji. Novac se čuva do preuzimanja.",
+    "seller": "Prodavač",
+    "pickup": "Mjesto preuzimanja",
+    "dates": "Dostupno {{from}} – {{until}}",
+    "deposit": "Polog {{amount}}, čuva ga aplikacija",
+    "description": "Opis",
+    "message": "Poruka",
+    "reserve": "Rezerviraj",
+    "requestDates": "Zatraži datume",
+    "yours": "Ovo je tvoj oglas.",
+    "soonTitle": "Uskoro",
+    "soonText": "Rezervacije i poruke stižu u sljedećim verzijama aplikacije.",
+    "photoOf": "Fotografija {{number}} od {{total}}",
+    "condition": "Stanje: {{condition}}"
+  },
+  "mapPage": {
+    "title": "Karta oko kampusa",
+    "list": "Popis",
+    "filters": {
+      "all": "Sve",
+      "items": "Predmeti",
+      "rooms": "Sobe"
+    },
+    "campus": "Kampus",
+    "spotCount_one": "{{count}} oglas",
+    "spotCount_few": "{{count}} oglasa",
+    "spotCount_other": "{{count}} oglasa",
+    "choose": "Dodirni mjesto preuzimanja da vidiš što je tamo objavljeno.",
+    "safeNote": "Oglasi su prikazani na sigurnom mjestu preuzimanja, nikad kod nekoga doma."
   }
 }

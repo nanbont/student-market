@@ -70,7 +70,9 @@
     "TOO_MANY_PHOTOS": "Too many photos. A listing can have up to 8.",
     "LISTING_INCOMPLETE": "Some information is missing.",
     "PHOTO_NOT_FOUND": "This photo was already removed.",
-    "VERIFICATION_REQUIRED": "Verify that you are a student first."
+    "VERIFICATION_REQUIRED": "Verify that you are a student first.",
+    "TOO_MANY_SAVED_SEARCHES": "You have too many saved searches. Delete one first.",
+    "SAVED_SEARCH_NOT_FOUND": "This saved search no longer exists."
   },
   "language": {
     "label": "Language"
@@ -389,5 +391,78 @@
     "empty": "You have no listings yet.",
     "create": "Create a listing",
     "continue": "Continue editing"
+  },
+  "home": {
+    "greeting": "Hi, {{name}}",
+    "nearCampus": "Near campus · {{campus}}",
+    "searchPlaceholder": "Search textbooks, rooms, laptops…",
+    "nearYou": "Near you",
+    "seeAll": "See all",
+    "empty": "Nothing is listed near your campus yet.",
+    "firstToList": "Be the first to list something"
+  },
+  "browseTypes": {
+    "all": "All",
+    "sell": "Buy & sell",
+    "rent": "Rent & borrow",
+    "sublet": "Rooms & sublets",
+    "giveaway": "Giveaways"
+  },
+  "search": {
+    "title": "Results",
+    "map": "Map",
+    "label": "Search",
+    "submit": "Search",
+    "under": "Under {{price}}",
+    "nearCampus": "Near campus",
+    "sortLabel": "Sort",
+    "sort": {
+      "newest": "Newest",
+      "distance": "Closest",
+      "price": "Lowest price"
+    },
+    "count_one": "{{count}} result",
+    "count_other": "{{count}} results",
+    "more": "Show more",
+    "allVerified": "Every seller is a verified student.",
+    "noResults": {
+      "title": "No results near campus",
+      "text": "Try a higher price, a wider area or fewer filters.",
+      "removeFilters": "Remove filters",
+      "save": "Save search and notify me",
+      "note": "We will tell you when a matching item is listed.",
+      "saved": "Search saved."
+    }
+  },
+  "item": {
+    "feeNote": "+ {{percent}}% service fee ({{fee}}), shown before you pay",
+    "payNote": "Pay in the app. Your money is held until pickup.",
+    "seller": "Seller",
+    "pickup": "Pickup spot",
+    "dates": "Available {{from}} – {{until}}",
+    "deposit": "Deposit {{amount}}, held by the app",
+    "description": "Description",
+    "message": "Message",
+    "reserve": "Reserve",
+    "requestDates": "Request dates",
+    "yours": "This is your listing.",
+    "soonTitle": "Coming soon",
+    "soonText": "Reserving and messaging arrive in the next updates of the app.",
+    "photoOf": "Photo {{number}} of {{total}}",
+    "condition": "{{condition}} condition"
+  },
+  "mapPage": {
+    "title": "Map around campus",
+    "list": "List",
+    "filters": {
+      "all": "All",
+      "items": "Items",
+      "rooms": "Rooms"
+    },
+    "campus": "Campus",
+    "spotCount_one": "{{count}} listing",
+    "spotCount_other": "{{count}} listings",
+    "choose": "Tap a pickup spot to see what is listed there.",
+    "safeNote": "Listings are shown at their safe pickup spot, never at anyone's home."
   }
 }
