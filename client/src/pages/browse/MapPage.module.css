@@ -1,0 +1,58 @@
+.map {
+  height: 320px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--color-background);
+}
+
+.map :global(.leaflet-container) {
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-family);
+}
+
+.campus {
+  fill: var(--color-text);
+  fill-opacity: 1;
+  stroke: var(--color-surface);
+  stroke-width: 2;
+}
+
+.spot,
+.spotActive {
+  fill-opacity: 1;
+  stroke: var(--color-surface);
+  stroke-width: 2;
+  cursor: pointer;
+}
+
+.spot {
+  fill: var(--color-text);
+}
+
+.spotActive {
+  fill: var(--color-primary);
+}
+
+.map :global(.leaflet-tooltip).label {
+  padding: 0;
+  border: none;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-on-primary);
+  background: transparent;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+.map :global(.leaflet-tooltip).label::before {
+  display: none;
+}
+
+.spots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+  padding: 0;
+  list-style: none;
+}

@@ -1,0 +1,27 @@
+import { Link } from 'react-router';
+import { useTranslation } from 'react-i18next';
+import { listingPrice } from '../../lib/listingPrice.js';
+import { formatDistance } from '../../lib/searchFilters.js';
+import styles from './ListingCard.module.css';
+
+export default function ListingCard({ listing }) {
+  const { t, i18n } = useTranslation();
+  const language = i18n.resolvedLanguage;
+  const photo = listing.photos[0];
+
+  return (
+    <li>
+      <Link to={`/listings/${listing.id}`} className={styles.card}>
+        {photo ? (
+          <img className={styles.photo} src={photo.url} alt="" />
+        ) : (
+          <span className={styles.photo} />
+        )}
+        <span className={styles.title}>{listing.title}</span>
+        <span className={styles.meta}>
+          {listingPrice(listing, t, language)} · {formatDistance(listing.distanceMeters, language)}
+        </span>
+      </Link>
+    </li>
+  );
+}

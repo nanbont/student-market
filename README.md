@@ -121,6 +121,12 @@ The first `npm test` downloads a MongoDB binary for the in-memory test database 
 - Only verified students can create listings. Listings and their photos are visible only to signed-in users.
 - Photos are stored in `UPLOAD_DIR/listings` for now (up to 8 per listing, 5 MB each). Cloud storage comes with deployment.
 
+## Browsing
+
+- `GET /api/listings` returns live listings of the student's university, with the distance from their campus (MongoDB `$geoNear`). Filters: search words, type, category, maximum price (free items always included), maximum distance. Sort: newest, closest or lowest price. 20 per page.
+- Students can save a search when nothing matches (`/api/saved-searches`). Sending the notification comes later, together with email.
+- The map (Leaflet + OpenStreetMap) shows listings at their **pickup spot**, never at anyone's home. It is loaded only when the Map page opens.
+
 ## Languages
 
 The app follows the browser's language and falls back to English. Logged-in users can pick a language on their profile; it is saved to their account.
@@ -182,7 +188,7 @@ The free Render plan sleeps after about 15 minutes without traffic, so the first
 1. Foundation ✓
 2. Accounts and verification ✓
 3. Listings ✓
-4. Browsing and map
+4. Browsing and map ✓
 5. Buying safely (reservations, payments, pickup outcomes)
 6. Messaging
 7. Renting and subletting
