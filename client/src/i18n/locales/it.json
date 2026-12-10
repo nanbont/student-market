@@ -11,10 +11,6 @@
     "messages": "Messaggi",
     "profile": "Profilo"
   },
-  "map": {
-    "title": "Mappa del campus",
-    "comingSoon": "Qui compariranno gli annunci e i punti di ritiro sicuri."
-  },
   "messages": {
     "title": "Messaggi",
     "comingSoon": "Qui compariranno le tue conversazioni."
@@ -23,11 +19,6 @@
     "title": "Pagina non trovata",
     "subtitle": "Questa pagina non esiste.",
     "back": "Torna alla home"
-  },
-  "apiStatus": {
-    "checking": "Verifica dell'API…",
-    "ok": "API {{status}}, database {{database}}",
-    "unreachable": "API non raggiungibile"
   },
   "common": {
     "back": "Indietro",
@@ -70,7 +61,9 @@
     "TOO_MANY_PHOTOS": "Troppe foto. Un annuncio può averne al massimo 8.",
     "LISTING_INCOMPLETE": "Mancano alcune informazioni.",
     "PHOTO_NOT_FOUND": "Questa foto è già stata rimossa.",
-    "VERIFICATION_REQUIRED": "Prima verifica di essere uno studente."
+    "VERIFICATION_REQUIRED": "Prima verifica di essere uno studente.",
+    "TOO_MANY_SAVED_SEARCHES": "Hai troppe ricerche salvate. Prima eliminane una.",
+    "SAVED_SEARCH_NOT_FOUND": "Questa ricerca salvata non esiste più."
   },
   "language": {
     "label": "Lingua"
@@ -389,5 +382,78 @@
     "empty": "Non hai ancora annunci.",
     "create": "Crea un annuncio",
     "continue": "Continua a modificare"
+  },
+  "home": {
+    "greeting": "Ciao, {{name}}",
+    "nearCampus": "Vicino al campus · {{campus}}",
+    "searchPlaceholder": "Cerca libri, stanze, portatili…",
+    "nearYou": "Vicino a te",
+    "seeAll": "Vedi tutto",
+    "empty": "Non c'è ancora niente vicino al tuo campus.",
+    "firstToList": "Sii il primo a pubblicare qualcosa"
+  },
+  "browseTypes": {
+    "all": "Tutto",
+    "sell": "Compra e vendi",
+    "rent": "Noleggio e prestito",
+    "sublet": "Stanze e subaffitti",
+    "giveaway": "Regali"
+  },
+  "search": {
+    "title": "Risultati",
+    "map": "Mappa",
+    "label": "Cerca",
+    "submit": "Cerca",
+    "under": "Sotto {{price}}",
+    "nearCampus": "Vicino al campus",
+    "sortLabel": "Ordina",
+    "sort": {
+      "newest": "Più recenti",
+      "distance": "Più vicini",
+      "price": "Prezzo più basso"
+    },
+    "count_one": "{{count}} risultato",
+    "count_other": "{{count}} risultati",
+    "more": "Mostra altri",
+    "allVerified": "Ogni venditore è uno studente verificato.",
+    "noResults": {
+      "title": "Nessun risultato vicino al campus",
+      "text": "Prova un prezzo più alto, una zona più ampia o meno filtri.",
+      "removeFilters": "Rimuovi i filtri",
+      "save": "Salva la ricerca e avvisami",
+      "note": "Ti avviseremo quando verrà pubblicato un oggetto adatto.",
+      "saved": "Ricerca salvata."
+    }
+  },
+  "item": {
+    "feeNote": "+ {{percent}}% di commissione ({{fee}}), mostrata prima di pagare",
+    "payNote": "Paga nell'app. I soldi restano bloccati fino al ritiro.",
+    "seller": "Venditore",
+    "pickup": "Punto di ritiro",
+    "dates": "Disponibile dal {{from}} al {{until}}",
+    "deposit": "Cauzione {{amount}}, tenuta dall'app",
+    "description": "Descrizione",
+    "message": "Messaggio",
+    "reserve": "Prenota",
+    "requestDates": "Richiedi le date",
+    "yours": "Questo è il tuo annuncio.",
+    "soonTitle": "In arrivo",
+    "soonText": "Prenotazioni e messaggi arrivano nei prossimi aggiornamenti dell'app.",
+    "photoOf": "Foto {{number}} di {{total}}",
+    "condition": "Condizione: {{condition}}"
+  },
+  "mapPage": {
+    "title": "Mappa del campus",
+    "list": "Elenco",
+    "filters": {
+      "all": "Tutto",
+      "items": "Oggetti",
+      "rooms": "Stanze"
+    },
+    "campus": "Campus",
+    "spotCount_one": "{{count}} annuncio",
+    "spotCount_other": "{{count}} annunci",
+    "choose": "Tocca un punto di ritiro per vedere cosa c'è.",
+    "safeNote": "Gli annunci sono mostrati nel punto di ritiro sicuro, mai a casa di qualcuno."
   }
 }
