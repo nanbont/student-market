@@ -11,10 +11,6 @@
     "messages": "Messaggi",
     "profile": "Profilo"
   },
-  "map": {
-    "title": "Mappa del campus",
-    "comingSoon": "Qui compariranno gli annunci e i punti di ritiro sicuri."
-  },
   "messages": {
     "title": "Messaggi",
     "comingSoon": "Qui compariranno le tue conversazioni."
@@ -23,11 +19,6 @@
     "title": "Pagina non trovata",
     "subtitle": "Questa pagina non esiste.",
     "back": "Torna alla home"
-  },
-  "apiStatus": {
-    "checking": "Verifica dell'API…",
-    "ok": "API {{status}}, database {{database}}",
-    "unreachable": "API non raggiungibile"
   },
   "common": {
     "back": "Indietro",

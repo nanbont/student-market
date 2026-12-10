@@ -11,10 +11,6 @@
     "messages": "Messages",
     "profile": "Profile"
   },
-  "map": {
-    "title": "Map around campus",
-    "comingSoon": "Listings and safe pickup spots will appear here."
-  },
   "messages": {
     "title": "Messages",
     "comingSoon": "Your conversations will appear here."
@@ -23,11 +19,6 @@
     "title": "Page not found",
     "subtitle": "This page does not exist.",
     "back": "Back to home"
-  },
-  "apiStatus": {
-    "checking": "Checking API…",
-    "ok": "API {{status}}, database {{database}}",
-    "unreachable": "API not reachable"
   },
   "common": {
     "back": "Back",

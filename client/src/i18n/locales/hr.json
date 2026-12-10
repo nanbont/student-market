@@ -11,10 +11,6 @@
     "messages": "Poruke",
     "profile": "Profil"
   },
-  "map": {
-    "title": "Karta oko kampusa",
-    "comingSoon": "Ovdje će se prikazati oglasi i sigurna mjesta za preuzimanje."
-  },
   "messages": {
     "title": "Poruke",
     "comingSoon": "Ovdje će se prikazati tvoji razgovori."
@@ -23,11 +19,6 @@
     "title": "Stranica nije pronađena",
     "subtitle": "Ova stranica ne postoji.",
     "back": "Natrag na početnu"
-  },
-  "apiStatus": {
-    "checking": "Provjera API-ja…",
-    "ok": "API {{status}}, baza {{database}}",
-    "unreachable": "API nije dostupan"
   },
   "common": {
     "back": "Natrag",

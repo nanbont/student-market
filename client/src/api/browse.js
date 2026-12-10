@@ -1,21 +1,16 @@
-import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { useInfiniteQuery, useMutation } from '@tanstack/react-query';
 import { apiRequest, post } from '../lib/api.js';
 import { paramsFromFilters } from '../lib/searchFilters.js';
 
 export function useSearchListings(filters) {
-  return useQuery({
+  return useInfiniteQuery({
     queryKey: ['search', filters],
-    queryFn: () => apiRequest(`/listings?${paramsFromFilters(filters)}`),
-    placeholderData: (previous) => previous,
+    queryFn: ({ pageParam }) =>
+      apiRequest(`/listings?${paramsFromFilters(filters)}&page=${pageParam}`),
+    initialPageParam: 1,
+    getNextPageParam: (lastPage, pages) => (lastPage.hasMore ? pages.length + 1 : undefined),
   });
 }
 
-const savedSearchesKey = ['savedSearches'];
-
-export function useSaveSearch() {
-  const queryClient = useQueryClient();
-  return useMutation({
-    mutationFn: (filters) => post('/saved-searches', filters),
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: savedSearchesKey }),
-  });
-}
+export const useSaveSearch = () =>
+  useMutation({ mutationFn: (filters) => post('/saved-searches', filters) });
