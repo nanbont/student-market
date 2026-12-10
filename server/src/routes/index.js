@@ -6,6 +6,7 @@ import verificationRoutes from './verification.routes.js';
 import adminRoutes from './admin.routes.js';
 import userRoutes from './user.routes.js';
 import listingRoutes from './listing.routes.js';
+import savedSearchRoutes from './savedSearch.routes.js';
 import { requireAuth } from '../middleware/auth.js';
 import { uploadFolder } from '../middleware/upload.js';
 import { LISTING_PHOTO_FOLDER } from '../models/Listing.js';
@@ -19,6 +20,7 @@ router.use('/verification', verificationRoutes);
 router.use('/admin', adminRoutes);
 router.use('/users', userRoutes);
 router.use('/listings', listingRoutes);
+router.use('/saved-searches', savedSearchRoutes);
 router.use(
   `/uploads/${LISTING_PHOTO_FOLDER}`,
   requireAuth,
