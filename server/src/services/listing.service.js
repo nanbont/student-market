@@ -37,7 +37,7 @@ export function missingFields(listing) {
   return missing;
 }
 
-async function campusOf(user) {
+export async function campusOf(user) {
   await user.populate('university');
   const campus = user.university.campuses.id(user.campusId) ?? user.university.campuses[0];
   if (!campus) throw new AppError(400, 'CAMPUS_NOT_FOUND', 'Set your campus in your profile');
@@ -129,7 +129,11 @@ export function listMyListings(user) {
 }
 
 export async function getListing(user, listingId) {
-  const listing = await Listing.findById(listingId).populate('owner', 'name verification.status');
+  const listing = await Listing.findById(listingId).populate({
+    path: 'owner',
+    select: 'name verification.status university',
+    populate: { path: 'university', select: 'name city' },
+  });
   if (!listing) throw notFound();
   if (listing.status === 'draft' && !isOwner(listing, user)) throw notFound();
   return listing;
