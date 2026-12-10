@@ -10,7 +10,9 @@ import {
   remove,
 } from '../controllers/listing.controller.js';
 import { requireAuth, requireVerified } from '../middleware/auth.js';
-import { validate } from '../middleware/validate.js';
+import { validate, validateQuery } from '../middleware/validate.js';
+import { search } from '../controllers/search.controller.js';
+import { searchListingsSchema } from '../schemas/search.schemas.js';
 import { multipleImages } from '../middleware/upload.js';
 import { LISTING_PHOTO_FOLDER, MAX_PHOTOS } from '../models/Listing.js';
 import {
@@ -22,6 +24,7 @@ import {
 const router = Router();
 
 router.use(requireAuth);
+router.get('/', validateQuery(searchListingsSchema), search);
 router.get('/mine', mine);
 router.get('/:id', show);
 
