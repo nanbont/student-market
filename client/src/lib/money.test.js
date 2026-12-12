@@ -15,6 +15,7 @@ describe('money', () => {
     expect(parseEuros('€ 220')).toBe(22000);
     expect(parseEuros('0.1')).toBe(10);
     expect(parseEuros('12.345')).toBeNull();
+    expect(parseEuros('1.234,50')).toBe(123450);
     expect(parseEuros('abc')).toBeNull();
     expect(parseEuros('')).toBeNull();
   });
