@@ -10,9 +10,10 @@ export function parseEuros(text) {
     .trim()
     .replace(/\s|€/g, '');
   // When both separators appear, the dot is a thousands separator (e.g. "1.234,50").
-  normalized = normalized.includes('.') && normalized.includes(',')
-    ? normalized.replace(/\./g, '').replace(',', '.')
-    : normalized.replace(',', '.');
+  normalized =
+    normalized.includes('.') && normalized.includes(',')
+      ? normalized.replace(/\./g, '').replace(',', '.')
+      : normalized.replace(',', '.');
   if (!/^\d+(\.\d{1,2})?$/.test(normalized)) return null;
   return Math.round(Number(normalized) * 100);
 }
