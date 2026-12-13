@@ -432,6 +432,7 @@
     "feeNote": "+ {{percent}} % naknade ({{fee}}), prikazano prije plaćanja",
     "payNote": "Plati u aplikaciji. Novac se čuva do preuzimanja.",
     "seller": "Prodavač",
+    "unknownSeller": "Prodavač",
     "pickup": "Mjesto preuzimanja",
     "dates": "Dostupno {{from}} – {{until}}",
     "deposit": "Polog {{amount}}, čuva ga aplikacija",

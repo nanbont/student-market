@@ -429,6 +429,7 @@
     "feeNote": "+ {{percent}}% di commissione ({{fee}}), mostrata prima di pagare",
     "payNote": "Paga nell'app. I soldi restano bloccati fino al ritiro.",
     "seller": "Venditore",
+    "unknownSeller": "Venditore",
     "pickup": "Punto di ritiro",
     "dates": "Disponibile dal {{from}} al {{until}}",
     "deposit": "Cauzione {{amount}}, tenuta dall'app",
