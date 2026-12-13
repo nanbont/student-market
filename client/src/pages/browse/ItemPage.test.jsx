@@ -1,0 +1,49 @@
+import { describe, it, expect } from 'vitest';
+import { screen } from '@testing-library/react';
+import { renderPage } from '../../test/render.jsx';
+import { mockApi } from '../../test/mockApi.js';
+import ItemPage from './ItemPage.jsx';
+
+const user = {
+  id: 'u1',
+  isVerified: true,
+  university: { campuses: [{ pickupSpots: [] }] },
+};
+
+const populatedListing = {
+  id: 'l1',
+  type: 'sell',
+  status: 'live',
+  title: 'ThinkPad T480',
+  priceCents: 22000,
+  condition: 'good',
+  photos: [],
+  owner: { id: 'u2', name: 'Henok', isVerified: true, university: { name: 'FIDIT' } },
+};
+
+describe('ItemPage', () => {
+  it('opens with the seller name right after the listing was created', async () => {
+    mockApi({ 'GET /api/listings/l1': { json: { listing: populatedListing } } });
+    renderPage(<ItemPage />, {
+      path: '/listings/:id',
+      at: '/listings/l1',
+      user,
+      // The sell flow caches the just-created draft (owner as a plain id, not populated)
+      // under its own key. The item page must not read that cache - it fetches its own,
+      // populated copy instead.
+      seed: (queryClient) =>
+        queryClient.setQueryData(['listings', 'draft', 'l1'], { ...populatedListing, owner: 'u2' }),
+    });
+
+    expect(await screen.findByText('Henok')).toBeInTheDocument();
+  });
+
+  it('does not crash when the owner is missing', async () => {
+    mockApi({
+      'GET /api/listings/l1': { json: { listing: { ...populatedListing, owner: null } } },
+    });
+    renderPage(<ItemPage />, { path: '/listings/:id', at: '/listings/l1', user });
+
+    expect(await screen.findByText('ThinkPad T480')).toBeInTheDocument();
+  });
+});

@@ -2,6 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { apiRequest, patch, post } from '../lib/api.js';
 
 const listingKey = (id) => ['listings', id];
+const draftListingKey = (id) => ['listings', 'draft', id];
 const myListingsKey = ['listings', 'mine'];
 
 export function useMyListings() {
@@ -11,9 +12,19 @@ export function useMyListings() {
   });
 }
 
+// For the item page: always fetched fresh from the server, so owner is populated.
 export function useListing(id) {
   return useQuery({
     queryKey: listingKey(id),
+    queryFn: async () => (await apiRequest(`/listings/${id}`)).listing,
+  });
+}
+
+// For the sell flow: the draft as returned by the mutation, with owner as an id.
+// Kept separate from useListing so the item page never renders this unpopulated shape.
+export function useDraftListing(id) {
+  return useQuery({
+    queryKey: draftListingKey(id),
     queryFn: async () => (await apiRequest(`/listings/${id}`)).listing,
   });
 }
@@ -23,7 +34,10 @@ function useListingMutation(mutationFn) {
   return useMutation({
     mutationFn,
     onSuccess: (data) => {
-      if (data?.listing) queryClient.setQueryData(listingKey(data.listing.id), data.listing);
+      if (data?.listing) {
+        queryClient.setQueryData(draftListingKey(data.listing.id), data.listing);
+        queryClient.invalidateQueries({ queryKey: listingKey(data.listing.id) });
+      }
       queryClient.invalidateQueries({ queryKey: myListingsKey });
     },
   });
