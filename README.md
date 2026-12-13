@@ -4,6 +4,23 @@ A mobile-first marketplace where verified students buy, sell, rent, sublet and g
 
 Student Market works for any university. Universities, campuses and safe pickup spots are data, not code. The repo ships with the University of Rijeka (Campus Trsat) as demo data, because that is where the idea and the user research came from.
 
+## Screenshots
+
+<table>
+<tr>
+<td><img src="docs/screenshots/home.png" width="220" alt="Home screen with a listing"></td>
+<td><img src="docs/screenshots/preview.png" width="220" alt="Listing preview before publishing"></td>
+<td><img src="docs/screenshots/published.png" width="220" alt="Listing published screen"></td>
+<td><img src="docs/screenshots/item-page.png" width="220" alt="Item page with seller and pickup spot"></td>
+</tr>
+<tr>
+<td>Home, with a listing nearby</td>
+<td>Preview before publishing</td>
+<td>Published</td>
+<td>Item page</td>
+</tr>
+</table>
+
 ## Live
 
 - Client: _coming with the first deployment_
