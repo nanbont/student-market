@@ -57,12 +57,12 @@ function Details({ listing, user }) {
 
       <section className={styles.seller} aria-label={t('item.seller')}>
         <span className={styles.avatar} aria-hidden="true">
-          {listing.owner.name.charAt(0).toUpperCase()}
+          {listing.owner?.name ? listing.owner.name.charAt(0).toUpperCase() : '?'}
         </span>
         <span className={styles.sellerText}>
-          <strong>{listing.owner.name}</strong>
-          <span className={styles.muted}>{listing.owner.university?.name}</span>
-          {listing.owner.isVerified && <VerifiedBadge />}
+          <strong>{listing.owner?.name ?? t('item.unknownSeller')}</strong>
+          <span className={styles.muted}>{listing.owner?.university?.name}</span>
+          {listing.owner?.isVerified && <VerifiedBadge />}
         </span>
       </section>
       <p className={styles.muted}>{t('item.payNote')}</p>
@@ -110,7 +110,7 @@ function Details({ listing, user }) {
 function ActionBar({ listing, user }) {
   const { t } = useTranslation();
   const [prompt, setPrompt] = useState(null);
-  const isOwn = listing.owner.id === user.id;
+  const isOwn = listing.owner?.id === user.id;
   const bookable = listing.type === 'rent' || listing.type === 'sublet';
 
   if (isOwn) return <p className={styles.bar}>{t('item.yours')}</p>;

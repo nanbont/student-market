@@ -7,16 +7,17 @@ function CurrentPath() {
   return <p data-testid="current-path">{useLocation().pathname}</p>;
 }
 
-export function renderPage(page, { path = '/', state, user = null } = {}) {
+export function renderPage(page, { path = '/', at = path, state, user = null, seed } = {}) {
   const queryClient = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   queryClient.setQueryData(currentUserKey, user);
+  seed?.(queryClient);
 
   const router = createMemoryRouter(
     [
       { path, element: page },
       { path: '*', element: <CurrentPath /> },
     ],
-    { initialEntries: [{ pathname: path, state }] },
+    { initialEntries: [{ pathname: at, state }] },
   );
 
   return render(

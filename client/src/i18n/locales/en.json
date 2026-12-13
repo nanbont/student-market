@@ -429,6 +429,7 @@
     "feeNote": "+ {{percent}}% service fee ({{fee}}), shown before you pay",
     "payNote": "Pay in the app. Your money is held until pickup.",
     "seller": "Seller",
+    "unknownSeller": "Seller",
     "pickup": "Pickup spot",
     "dates": "Available {{from}} – {{until}}",
     "deposit": "Deposit {{amount}}, held by the app",
