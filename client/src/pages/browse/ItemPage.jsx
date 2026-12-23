@@ -13,6 +13,8 @@ import Button from '../../components/Button/Button.jsx';
 import Dialog from '../../components/Dialog/Dialog.jsx';
 import VerifiedBadge from '../../components/VerifiedBadge/VerifiedBadge.jsx';
 import VerifyPrompt from '../../components/VerifyPrompt/VerifyPrompt.jsx';
+import BookingRequestDialog from '../../components/BookingRequestDialog/BookingRequestDialog.jsx';
+import ButtonLink from '../../components/ButtonLink/ButtonLink.jsx';
 import styles from './ItemPage.module.css';
 
 const PRICE_FIELD = { sell: 'priceCents', rent: 'pricePerDayCents', sublet: 'rentPerMonthCents' };
@@ -110,12 +112,17 @@ function Details({ listing, user }) {
 function ActionBar({ listing, user }) {
   const { t } = useTranslation();
   const [prompt, setPrompt] = useState(null);
+  const [booking, setBooking] = useState(null);
   const isOwn = listing.owner?.id === user.id;
   const bookable = listing.type === 'rent' || listing.type === 'sublet';
 
   if (isOwn) return <p className={styles.bar}>{t('item.yours')}</p>;
 
-  const ask = (action) => setPrompt(user.isVerified ? 'soon' : action);
+  const ask = (action) => {
+    if (!user.isVerified) return setPrompt(action);
+    if (action === 'reserve' && bookable) return setPrompt('booking-dialog');
+    setPrompt('soon');
+  };
 
   return (
     <>
@@ -138,6 +145,34 @@ function ActionBar({ listing, user }) {
       )}
       {(prompt === 'message' || prompt === 'reserve') && (
         <VerifyPrompt action={prompt} onClose={() => setPrompt(null)} />
+      )}
+      {prompt === 'booking-dialog' && (
+        <BookingRequestDialog
+          listingId={listing.id}
+          onClose={() => setPrompt(null)}
+          onRequested={(created) => {
+            setPrompt(null);
+            setBooking(created);
+          }}
+        />
+      )}
+      {booking && (
+        <Dialog
+          title={t('booking.sentTitle')}
+          onClose={() => setBooking(null)}
+          actions={
+            <>
+              <Button variant="secondary" onClick={() => setBooking(null)}>
+                {t('booking.close')}
+              </Button>
+              <ButtonLink to="/bookings" onClick={() => setBooking(null)}>
+                {t('booking.viewMine')}
+              </ButtonLink>
+            </>
+          }
+        >
+          {t('booking.sentText')}
+        </Dialog>
       )}
     </>
   );

@@ -63,7 +63,16 @@
     "PHOTO_NOT_FOUND": "Questa foto è già stata rimossa.",
     "VERIFICATION_REQUIRED": "Prima verifica di essere uno studente.",
     "TOO_MANY_SAVED_SEARCHES": "Hai troppe ricerche salvate. Prima eliminane una.",
-    "SAVED_SEARCH_NOT_FOUND": "Questa ricerca salvata non esiste più."
+    "SAVED_SEARCH_NOT_FOUND": "Questa ricerca salvata non esiste più.",
+    "BOOKING_NOT_FOUND": "Questa richiesta non esiste.",
+    "LISTING_NOT_AVAILABLE": "Questo annuncio non è più disponibile.",
+    "NOT_BOOKABLE": "Questo annuncio non può essere prenotato in questo modo.",
+    "OWN_LISTING": "Non puoi prenotare il tuo stesso annuncio.",
+    "INVALID_DATES": "Scegli un intervallo di date futuro valido.",
+    "DATES_UNAVAILABLE": "Quelle date sono già prenotate.",
+    "BOOKING_NOT_PENDING": "Questa richiesta non è più in attesa.",
+    "BOOKING_NOT_ACCEPTED": "Questa richiesta non è ancora stata accettata.",
+    "BOOKING_NOT_ACTIVE": "Questa prenotazione non è attiva."
   },
   "language": {
     "label": "Lingua"
@@ -456,5 +465,40 @@
     "spotCount_other": "{{count}} annunci",
     "choose": "Tocca un punto di ritiro per vedere cosa c'è.",
     "safeNote": "Gli annunci sono mostrati nel punto di ritiro sicuro, mai a casa di qualcuno."
+  },
+  "booking": {
+    "requestTitle": "Richiedi queste date",
+    "startDate": "Data di ingresso",
+    "endDate": "Data di uscita",
+    "messageLabel": "Messaggio al proprietario (facoltativo)",
+    "sendRequest": "Invia richiesta",
+    "sentTitle": "Richiesta inviata",
+    "sentText": "Il proprietario ha 24 ore per rispondere. Verrai avvisato in ogni caso.",
+    "viewMine": "Le mie richieste di stanza",
+    "status": {
+      "pending_owner": "In attesa del proprietario",
+      "accepted": "Accettata, paga per confermare",
+      "declined": "Rifiutata",
+      "expired": "Scaduta",
+      "active": "Confermata",
+      "completed": "Completata"
+    },
+    "acceptAction": "Accetta richiesta",
+    "declineAction": "Rifiuta",
+    "payAction": "Paga affitto e deposito",
+    "moveOutTitle": "Controllo al trasloco",
+    "moveOutOk": "Tutto a posto, restituisci l’intero deposito",
+    "moveOutProblem": "Trattieni parte del deposito",
+    "depositKeptLabel": "Importo da trattenere",
+    "moveOutNote": "Nota per lo studente",
+    "submitCheck": "Invia controllo",
+    "depositReturned": "Deposito restituito per intero.",
+    "depositKept": "Trattenuto {{amount}} dal deposito: {{note}}",
+    "close": "Chiudi"
+  },
+  "myBookings": {
+    "buying": "Richieste",
+    "selling": "In affitto",
+    "empty": "Ancora nessuna richiesta di stanza."
   }
 }

@@ -63,7 +63,16 @@
     "PHOTO_NOT_FOUND": "Ova fotografija je već uklonjena.",
     "VERIFICATION_REQUIRED": "Najprije potvrdi da si student.",
     "TOO_MANY_SAVED_SEARCHES": "Imaš previše spremljenih pretraga. Najprije obriši jednu.",
-    "SAVED_SEARCH_NOT_FOUND": "Ova spremljena pretraga više ne postoji."
+    "SAVED_SEARCH_NOT_FOUND": "Ova spremljena pretraga više ne postoji.",
+    "BOOKING_NOT_FOUND": "Ovaj zahtjev ne postoji.",
+    "LISTING_NOT_AVAILABLE": "Ovaj oglas više nije dostupan.",
+    "NOT_BOOKABLE": "Ovaj se oglas ne može rezervirati na ovaj način.",
+    "OWN_LISTING": "Ne možeš rezervirati vlastiti oglas.",
+    "INVALID_DATES": "Odaberi valjani raspon datuma u budućnosti.",
+    "DATES_UNAVAILABLE": "Ti su datumi već rezervirani.",
+    "BOOKING_NOT_PENDING": "Ovaj zahtjev više nije na čekanju.",
+    "BOOKING_NOT_ACCEPTED": "Ovaj zahtjev još nije prihvaćen.",
+    "BOOKING_NOT_ACTIVE": "Ova rezervacija nije aktivna."
   },
   "language": {
     "label": "Jezik"
@@ -460,5 +469,40 @@
     "spotCount_other": "{{count}} oglasa",
     "choose": "Dodirni mjesto preuzimanja da vidiš što je tamo objavljeno.",
     "safeNote": "Oglasi su prikazani na sigurnom mjestu preuzimanja, nikad kod nekoga doma."
+  },
+  "booking": {
+    "requestTitle": "Zatraži ove datume",
+    "startDate": "Datum useljenja",
+    "endDate": "Datum iseljenja",
+    "messageLabel": "Poruka vlasniku (nije obavezno)",
+    "sendRequest": "Pošalji zahtjev",
+    "sentTitle": "Zahtjev poslan",
+    "sentText": "Vlasnik ima 24 sata za odgovor. Bit ćete obaviješteni u svakom slučaju.",
+    "viewMine": "Moji zahtjevi za sobu",
+    "status": {
+      "pending_owner": "Čeka se vlasnik",
+      "accepted": "Prihvaćeno, plati za potvrdu",
+      "declined": "Odbijeno",
+      "expired": "Isteklo",
+      "active": "Potvrđeno",
+      "completed": "Završeno"
+    },
+    "acceptAction": "Prihvati zahtjev",
+    "declineAction": "Odbij",
+    "payAction": "Plati najam i polog",
+    "moveOutTitle": "Provjera pri iseljenju",
+    "moveOutOk": "Sve je u redu, vrati cijeli polog",
+    "moveOutProblem": "Zadrži dio pologa",
+    "depositKeptLabel": "Iznos za zadržati",
+    "moveOutNote": "Poruka studentu",
+    "submitCheck": "Pošalji provjeru",
+    "depositReturned": "Polog je vraćen u cijelosti.",
+    "depositKept": "Zadržano {{amount}} od pologa: {{note}}",
+    "close": "Zatvori"
+  },
+  "myBookings": {
+    "buying": "Zahtjevi",
+    "selling": "Iznajmljivanje",
+    "empty": "Još nema zahtjeva za sobu."
   }
 }
