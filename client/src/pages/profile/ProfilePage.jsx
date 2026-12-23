@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { useCurrentUser, useLogout } from '../../api/auth.js';
 import VerifiedBadge from '../../components/VerifiedBadge/VerifiedBadge.jsx';
 import LanguagePicker from '../../components/LanguagePicker/LanguagePicker.jsx';
+import ThemeToggle from '../../components/ThemeToggle/ThemeToggle.jsx';
 import Dialog from '../../components/Dialog/Dialog.jsx';
 import Button from '../../components/Button/Button.jsx';
 import styles from './ProfilePage.module.css';
@@ -44,6 +45,7 @@ export default function ProfilePage() {
 
       <section className={styles.list}>
         <LanguagePicker />
+        <ThemeToggle />
         <Link to="/listings/mine" className={styles.row}>
           {t('profile.myListings')}
         </Link>
