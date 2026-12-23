@@ -17,16 +17,21 @@
 
 .back {
   position: absolute;
-  left: var(--space-2);
+  left: var(--space-3);
   display: flex;
-  padding: var(--space-2);
-  border: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap-target-min);
+  height: var(--tap-target-min);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
   color: var(--color-text);
-  background: none;
+  background: var(--color-surface);
   cursor: pointer;
 }
 
 .title {
+  font-family: var(--font-family-display);
   font-size: var(--font-size-md);
   font-weight: var(--font-weight-bold);
 }
