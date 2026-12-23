@@ -63,7 +63,16 @@
     "PHOTO_NOT_FOUND": "This photo was already removed.",
     "VERIFICATION_REQUIRED": "Verify that you are a student first.",
     "TOO_MANY_SAVED_SEARCHES": "You have too many saved searches. Delete one first.",
-    "SAVED_SEARCH_NOT_FOUND": "This saved search no longer exists."
+    "SAVED_SEARCH_NOT_FOUND": "This saved search no longer exists.",
+    "BOOKING_NOT_FOUND": "This request does not exist.",
+    "LISTING_NOT_AVAILABLE": "This listing is no longer available.",
+    "NOT_BOOKABLE": "This listing cannot be booked this way.",
+    "OWN_LISTING": "You cannot book your own listing.",
+    "INVALID_DATES": "Choose a valid date range in the future.",
+    "DATES_UNAVAILABLE": "Those dates are already booked.",
+    "BOOKING_NOT_PENDING": "This request is no longer pending.",
+    "BOOKING_NOT_ACCEPTED": "This request has not been accepted yet.",
+    "BOOKING_NOT_ACTIVE": "This booking is not active."
   },
   "language": {
     "label": "Language"
@@ -456,5 +465,40 @@
     "spotCount_other": "{{count}} listings",
     "choose": "Tap a pickup spot to see what is listed there.",
     "safeNote": "Listings are shown at their safe pickup spot, never at anyone's home."
+  },
+  "booking": {
+    "requestTitle": "Request these dates",
+    "startDate": "Move-in date",
+    "endDate": "Move-out date",
+    "messageLabel": "Message to the owner (optional)",
+    "sendRequest": "Send request",
+    "sentTitle": "Request sent",
+    "sentText": "The owner has 24 hours to respond. You will be notified either way.",
+    "viewMine": "My room requests",
+    "status": {
+      "pending_owner": "Waiting for owner",
+      "accepted": "Accepted, pay to confirm",
+      "declined": "Declined",
+      "expired": "Expired",
+      "active": "Confirmed",
+      "completed": "Completed"
+    },
+    "acceptAction": "Accept request",
+    "declineAction": "Decline",
+    "payAction": "Pay rent and deposit",
+    "moveOutTitle": "Move-out check",
+    "moveOutOk": "Everything is fine, return the full deposit",
+    "moveOutProblem": "Keep part of the deposit",
+    "depositKeptLabel": "Amount to keep",
+    "moveOutNote": "Note for the student",
+    "submitCheck": "Submit check",
+    "depositReturned": "Deposit returned in full.",
+    "depositKept": "Kept {{amount}} of the deposit: {{note}}",
+    "close": "Close"
+  },
+  "myBookings": {
+    "buying": "Requesting",
+    "selling": "Hosting",
+    "empty": "No room requests yet."
   }
 }
