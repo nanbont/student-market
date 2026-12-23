@@ -70,7 +70,7 @@
   },
   "welcome": {
     "createAccount": "Create account",
-    "logIn": "Log in"
+    "logIn": "I already have an account"
   },
   "login": {
     "title": "Log in",
