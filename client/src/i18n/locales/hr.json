@@ -460,5 +460,13 @@
     "spotCount_other": "{{count}} oglasa",
     "choose": "Dodirni mjesto preuzimanja da vidiš što je tamo objavljeno.",
     "safeNote": "Oglasi su prikazani na sigurnom mjestu preuzimanja, nikad kod nekoga doma."
+  },
+  "settings": {
+    "theme": {
+      "label": "Izgled",
+      "system": "Prema sustavu",
+      "light": "Svijetlo",
+      "dark": "Tamno"
+    }
   }
 }
