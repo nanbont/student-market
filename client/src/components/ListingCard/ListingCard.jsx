@@ -19,7 +19,10 @@ export default function ListingCard({ listing }) {
         )}
         <span className={styles.title}>{listing.title}</span>
         <span className={styles.meta}>
-          {listingPrice(listing, t, language)} · {formatDistance(listing.distanceMeters, language)}
+          <span className={styles.price}>{listingPrice(listing, t, language)}</span>
+          <span className={styles.distance}>
+            {formatDistance(listing.distanceMeters, language)}
+          </span>
         </span>
       </Link>
     </li>
