@@ -456,5 +456,13 @@
     "spotCount_other": "{{count}} annunci",
     "choose": "Tocca un punto di ritiro per vedere cosa c'è.",
     "safeNote": "Gli annunci sono mostrati nel punto di ritiro sicuro, mai a casa di qualcuno."
+  },
+  "settings": {
+    "theme": {
+      "label": "Aspetto",
+      "system": "Segui il sistema",
+      "light": "Chiaro",
+      "dark": "Scuro"
+    }
   }
 }
