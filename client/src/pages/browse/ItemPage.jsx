@@ -13,6 +13,8 @@ import Button from '../../components/Button/Button.jsx';
 import Dialog from '../../components/Dialog/Dialog.jsx';
 import VerifiedBadge from '../../components/VerifiedBadge/VerifiedBadge.jsx';
 import VerifyPrompt from '../../components/VerifyPrompt/VerifyPrompt.jsx';
+import ReserveDialog from '../../components/ReserveDialog/ReserveDialog.jsx';
+import ReservationStatusDialog from '../../components/ReservationStatusDialog/ReservationStatusDialog.jsx';
 import styles from './ItemPage.module.css';
 
 const PRICE_FIELD = { sell: 'priceCents', rent: 'pricePerDayCents', sublet: 'rentPerMonthCents' };
@@ -110,12 +112,21 @@ function Details({ listing, user }) {
 function ActionBar({ listing, user }) {
   const { t } = useTranslation();
   const [prompt, setPrompt] = useState(null);
+  const [reservation, setReservation] = useState(null);
   const isOwn = listing.owner?.id === user.id;
   const bookable = listing.type === 'rent' || listing.type === 'sublet';
 
   if (isOwn) return <p className={styles.bar}>{t('item.yours')}</p>;
 
-  const ask = (action) => setPrompt(user.isVerified ? 'soon' : action);
+  const ask = (action) => {
+    if (!user.isVerified) return setPrompt(action);
+    if (action === 'reserve' && !bookable) return setPrompt('reserve-dialog');
+    setPrompt('soon');
+  };
+
+  const spot = user.university.campuses
+    .flatMap((campus) => campus.pickupSpots)
+    .find((item) => item.id === listing.pickupSpotId);
 
   return (
     <>
@@ -138,6 +149,20 @@ function ActionBar({ listing, user }) {
       )}
       {(prompt === 'message' || prompt === 'reserve') && (
         <VerifyPrompt action={prompt} onClose={() => setPrompt(null)} />
+      )}
+      {prompt === 'reserve-dialog' && (
+        <ReserveDialog
+          listingId={listing.id}
+          pickupSpotName={spot?.name}
+          onClose={() => setPrompt(null)}
+          onReserved={(created) => {
+            setPrompt(null);
+            setReservation(created);
+          }}
+        />
+      )}
+      {reservation && (
+        <ReservationStatusDialog reservation={reservation} onClose={() => setReservation(null)} />
       )}
     </>
   );
