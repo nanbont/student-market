@@ -37,9 +37,14 @@ export default function HomePage() {
 
       <SearchBar onSearch={(q) => navigate(`/search?q=${encodeURIComponent(q)}`)} />
 
-      <nav className={styles.chips} aria-label={t('search.title')}>
+      <nav className={styles.categoryGrid} aria-label={t('search.title')}>
         {LISTING_TYPES.map((type) => (
-          <Link key={type} to={`/search?type=${type}`} className={styles.chip}>
+          <Link
+            key={type}
+            to={`/search?type=${type}`}
+            className={styles.categoryTile}
+            data-type={type}
+          >
             {t(`browseTypes.${type}`)}
           </Link>
         ))}

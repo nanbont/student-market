@@ -12,6 +12,7 @@
 }
 
 .title {
+  font-family: var(--font-family-display);
   font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
 }
@@ -38,7 +39,7 @@
 }
 
 .chip {
-  min-height: 34px;
+  min-height: var(--tap-target-min);
   padding: var(--space-1) var(--space-3);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-full);
@@ -50,9 +51,51 @@
 }
 
 .chip[aria-pressed='true'] {
-  border-color: var(--color-primary);
-  color: var(--color-on-primary);
-  background: var(--color-primary);
+  border-color: var(--color-text);
+  color: var(--color-background);
+  background: var(--color-text);
+}
+
+.categoryGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-2);
+  margin: var(--space-4) 0;
+}
+
+.categoryTile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: 72px;
+  padding: var(--space-2);
+  border: none;
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+  color: var(--color-text);
+  background: var(--color-muted);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.categoryTile[data-type='sell'] {
+  background: var(--color-primary-soft);
+}
+
+.categoryTile[data-type='rent'] {
+  background: var(--color-success-soft);
+}
+
+.categoryTile[data-type='sublet'] {
+  background: var(--color-info-soft);
+}
+
+.categoryTile[data-type='giveaway'] {
+  background: var(--color-warning-soft);
 }
 
 .sectionHeader {
@@ -63,7 +106,8 @@
 }
 
 .sectionTitle {
-  font-size: var(--font-size-md);
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-lg);
   font-weight: var(--font-weight-bold);
 }
 
