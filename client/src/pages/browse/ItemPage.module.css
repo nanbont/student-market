@@ -17,17 +17,19 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  background: var(--color-background);
+  background: var(--color-muted);
 }
 
 .title {
+  font-family: var(--font-family-display);
   font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
 }
 
 .price {
-  font-size: var(--font-size-xl);
-  font-weight: var(--font-weight-bold);
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-price);
+  font-weight: var(--font-weight-extrabold);
 }
 
 .muted {
@@ -89,7 +91,8 @@
 
 .subheading {
   margin-bottom: var(--space-2);
-  font-size: var(--font-size-md);
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-lg);
   font-weight: var(--font-weight-bold);
 }
 
