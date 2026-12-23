@@ -71,10 +71,13 @@ export async function createReservation(buyer, listingId, { pickupAt }) {
   return reservation;
 }
 
+const populateParties = (query) =>
+  query.populate('listing', 'title photos type').populate('buyer seller', 'name');
+
 export async function listMyReservations(user) {
   const [asBuyer, asSeller] = await Promise.all([
-    Reservation.find({ buyer: user._id }).sort({ createdAt: -1 }),
-    Reservation.find({ seller: user._id }).sort({ createdAt: -1 }),
+    populateParties(Reservation.find({ buyer: user._id })).sort({ createdAt: -1 }),
+    populateParties(Reservation.find({ seller: user._id })).sort({ createdAt: -1 }),
   ]);
   for (const reservation of [...asBuyer, ...asSeller]) expireIfStale(reservation);
   return { asBuyer, asSeller };
