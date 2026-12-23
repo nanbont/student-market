@@ -1,13 +1,14 @@
 .nav {
   position: fixed;
-  bottom: 0;
+  bottom: var(--space-3);
   left: 50%;
-  width: 100%;
-  max-width: var(--app-max-width);
+  width: calc(100% - var(--space-5));
+  max-width: calc(var(--app-max-width) - var(--space-5));
   transform: translateX(-50%);
-  padding-bottom: env(safe-area-inset-bottom);
-  background: var(--color-surface);
-  border-top: 1px solid var(--color-border);
+  margin-bottom: env(safe-area-inset-bottom);
+  background: var(--color-nav-bg);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
 }
 
 .list {
@@ -15,7 +16,7 @@
   grid-template-columns: repeat(5, 1fr);
   height: var(--bottom-nav-height);
   margin: 0;
-  padding: 0;
+  padding: 0 var(--space-1);
   list-style: none;
 }
 
@@ -27,12 +28,12 @@
   gap: var(--space-1);
   height: 100%;
   font-size: var(--font-size-xs);
-  color: var(--color-text-muted);
+  color: var(--color-nav-muted);
   text-decoration: none;
 }
 
 .active {
-  color: var(--color-primary);
+  color: var(--color-nav-active);
   font-weight: var(--font-weight-medium);
 }
 
@@ -41,7 +42,7 @@
 }
 
 .primary .icon {
-  padding: var(--space-1);
+  padding: var(--space-2);
   border-radius: var(--radius-full);
   color: var(--color-on-primary);
   background: var(--color-primary);
