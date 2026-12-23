@@ -456,5 +456,13 @@
     "spotCount_other": "{{count}} listings",
     "choose": "Tap a pickup spot to see what is listed there.",
     "safeNote": "Listings are shown at their safe pickup spot, never at anyone's home."
+  },
+  "settings": {
+    "theme": {
+      "label": "Appearance",
+      "system": "Match system",
+      "light": "Light",
+      "dark": "Dark"
+    }
   }
 }
