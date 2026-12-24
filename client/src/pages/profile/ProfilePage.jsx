@@ -49,6 +49,9 @@ export default function ProfilePage() {
         <Link to="/listings/mine" className={styles.row}>
           {t('profile.myListings')}
         </Link>
+        <Link to="/bookings" className={styles.row}>
+          {t('booking.viewMine')}
+        </Link>
         <Link to="/reservations" className={styles.row}>
           {t('myReservations.title')}
         </Link>

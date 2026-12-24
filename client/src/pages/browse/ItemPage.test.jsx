@@ -47,6 +47,28 @@ describe('ItemPage', () => {
     expect(await screen.findByText('ThinkPad T480')).toBeInTheDocument();
   });
 
+  it('lets a verified student request a room and shows the sent dialog', async () => {
+    const room = {
+      ...populatedListing,
+      type: 'sublet',
+      rentPerMonthCents: 30000,
+      depositCents: 20000,
+    };
+    mockApi({
+      'GET /api/listings/l1': { json: { listing: room } },
+      'POST /api/listings/l1/bookings': {
+        status: 201,
+        json: { booking: { id: 'b1', status: 'pending_owner' } },
+      },
+    });
+    renderPage(<ItemPage />, { path: '/listings/:id', at: '/listings/l1', user });
+
+    fireEvent.click(await screen.findByRole('button', { name: 'Request dates' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Send request' }));
+
+    await waitFor(() => expect(screen.getByText('Request sent')).toBeInTheDocument());
+  });
+
   it('lets a verified buyer reserve the item and see the confirmation code', async () => {
     mockApi({
       'GET /api/listings/l1': { json: { listing: populatedListing } },

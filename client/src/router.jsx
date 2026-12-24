@@ -23,6 +23,7 @@ import PickupStep from './pages/sell/PickupStep.jsx';
 import PreviewPage from './pages/sell/PreviewPage.jsx';
 import PublishedPage from './pages/sell/PublishedPage.jsx';
 import MyListingsPage from './pages/listings/MyListingsPage.jsx';
+import MyBookingsPage from './pages/bookings/MyBookingsPage.jsx';
 import MyReservationsPage from './pages/reservations/MyReservationsPage.jsx';
 import MessagesPage from './pages/MessagesPage.jsx';
 import ProfilePage from './pages/profile/ProfilePage.jsx';
@@ -81,6 +82,7 @@ export const router = createBrowserRouter([
               },
               { path: 'messages', element: <MessagesPage /> },
               { path: 'listings/mine', element: <MyListingsPage /> },
+              { path: 'bookings', element: <MyBookingsPage /> },
               { path: 'reservations', element: <MyReservationsPage /> },
               { path: 'profile', element: <ProfilePage /> },
             ],
