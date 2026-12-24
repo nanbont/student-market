@@ -64,15 +64,23 @@
     "VERIFICATION_REQUIRED": "Verify that you are a student first.",
     "TOO_MANY_SAVED_SEARCHES": "You have too many saved searches. Delete one first.",
     "SAVED_SEARCH_NOT_FOUND": "This saved search no longer exists.",
-    "BOOKING_NOT_FOUND": "This request does not exist.",
     "LISTING_NOT_AVAILABLE": "This listing is no longer available.",
+    "OWN_LISTING": "You cannot do this on your own listing.",
+    "BOOKING_NOT_FOUND": "This request does not exist.",
     "NOT_BOOKABLE": "This listing cannot be booked this way.",
-    "OWN_LISTING": "You cannot book your own listing.",
     "INVALID_DATES": "Choose a valid date range in the future.",
     "DATES_UNAVAILABLE": "Those dates are already booked.",
     "BOOKING_NOT_PENDING": "This request is no longer pending.",
     "BOOKING_NOT_ACCEPTED": "This request has not been accepted yet.",
-    "BOOKING_NOT_ACTIVE": "This booking is not active."
+    "BOOKING_NOT_ACTIVE": "This booking is not active.",
+    "RESERVATION_NOT_FOUND": "This reservation does not exist.",
+    "INVALID_PICKUP_TIME": "Choose a pickup time in the future.",
+    "NO_PICKUP_SPOT": "This listing has no pickup spot set.",
+    "RESERVATION_NOT_PENDING": "This reservation is no longer pending.",
+    "RESERVATION_NOT_CANCELABLE": "This reservation can no longer be canceled.",
+    "CANCEL_WINDOW_PASSED": "Cancellation is only free until 2 hours before the pickup.",
+    "RESERVATION_NOT_READY": "This reservation is not ready for pickup yet.",
+    "WRONG_CODE": "That code does not match."
   },
   "language": {
     "label": "Language"
@@ -500,6 +508,44 @@
     "buying": "Requesting",
     "selling": "Hosting",
     "empty": "No room requests yet."
+  },
+  "reserve": {
+    "title": "Reserve",
+    "pickupTime": "Pickup time",
+    "pickupSpot": "Pickup spot: {{spot}}",
+    "confirm": "Send reservation request",
+    "cancelAction": "Cancel reservation",
+    "cancelConfirm": "Cancel this reservation? You will get a full refund.",
+    "cancelWindowNote": "Free to cancel until 2 hours before pickup."
+  },
+  "reservation": {
+    "pendingTitle": "Reservation sent",
+    "pendingText": "Waiting for the seller to confirm. You will hear back within 24 hours.",
+    "confirmedTitle": "Reservation confirmed",
+    "confirmedText": "Show this code at pickup, or read it out: {{code}}",
+    "viewMine": "My reservations",
+    "close": "Close",
+    "status": {
+      "pending_seller": "Waiting for seller",
+      "confirmed": "Confirmed",
+      "picked_up": "Picked up",
+      "canceled": "Canceled",
+      "expired": "Expired",
+      "buyer_no_show": "Buyer did not show up",
+      "seller_no_show": "Seller did not show up"
+    },
+    "confirmSellerAction": "Confirm reservation",
+    "enterCode": "Enter the buyer’s code",
+    "confirmPickupAction": "Yes, confirm pickup",
+    "sellerNoShowAction": "The seller did not show up",
+    "buyerNoShowAction": "The buyer did not show up"
+  },
+  "myReservations": {
+    "title": "My reservations",
+    "buying": "Buying",
+    "selling": "Selling",
+    "empty": "No reservations yet.",
+    "pickupAt": "Pickup {{date}}"
   },
   "settings": {
     "theme": {

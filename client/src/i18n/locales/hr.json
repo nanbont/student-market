@@ -64,15 +64,23 @@
     "VERIFICATION_REQUIRED": "Najprije potvrdi da si student.",
     "TOO_MANY_SAVED_SEARCHES": "Imaš previše spremljenih pretraga. Najprije obriši jednu.",
     "SAVED_SEARCH_NOT_FOUND": "Ova spremljena pretraga više ne postoji.",
-    "BOOKING_NOT_FOUND": "Ovaj zahtjev ne postoji.",
     "LISTING_NOT_AVAILABLE": "Ovaj oglas više nije dostupan.",
+    "OWN_LISTING": "To ne možete učiniti na vlastitom oglasu.",
+    "BOOKING_NOT_FOUND": "Ovaj zahtjev ne postoji.",
     "NOT_BOOKABLE": "Ovaj se oglas ne može rezervirati na ovaj način.",
-    "OWN_LISTING": "Ne možeš rezervirati vlastiti oglas.",
     "INVALID_DATES": "Odaberi valjani raspon datuma u budućnosti.",
     "DATES_UNAVAILABLE": "Ti su datumi već rezervirani.",
     "BOOKING_NOT_PENDING": "Ovaj zahtjev više nije na čekanju.",
     "BOOKING_NOT_ACCEPTED": "Ovaj zahtjev još nije prihvaćen.",
-    "BOOKING_NOT_ACTIVE": "Ova rezervacija nije aktivna."
+    "BOOKING_NOT_ACTIVE": "Ova rezervacija nije aktivna.",
+    "RESERVATION_NOT_FOUND": "Ova rezervacija ne postoji.",
+    "INVALID_PICKUP_TIME": "Odaberi vrijeme preuzimanja u budućnosti.",
+    "NO_PICKUP_SPOT": "Ovaj oglas nema postavljeno mjesto preuzimanja.",
+    "RESERVATION_NOT_PENDING": "Ova rezervacija više nije na čekanju.",
+    "RESERVATION_NOT_CANCELABLE": "Ova se rezervacija više ne može otkazati.",
+    "CANCEL_WINDOW_PASSED": "Besplatno otkazivanje moguće je samo do 2 sata prije preuzimanja.",
+    "RESERVATION_NOT_READY": "Ova rezervacija još nije spremna za preuzimanje.",
+    "WRONG_CODE": "Taj se kod ne podudara."
   },
   "language": {
     "label": "Jezik"
@@ -504,6 +512,44 @@
     "buying": "Zahtjevi",
     "selling": "Iznajmljivanje",
     "empty": "Još nema zahtjeva za sobu."
+  },
+  "reserve": {
+    "title": "Rezerviraj",
+    "pickupTime": "Vrijeme preuzimanja",
+    "pickupSpot": "Mjesto preuzimanja: {{spot}}",
+    "confirm": "Pošalji zahtjev za rezervaciju",
+    "cancelAction": "Otkaži rezervaciju",
+    "cancelConfirm": "Otkazati ovu rezervaciju? Dobit ćete puni povrat novca.",
+    "cancelWindowNote": "Besplatno otkazivanje do 2 sata prije preuzimanja."
+  },
+  "reservation": {
+    "pendingTitle": "Rezervacija poslana",
+    "pendingText": "Čeka se potvrda prodavatelja. Odgovor stiže u roku od 24 sata.",
+    "confirmedTitle": "Rezervacija potvrđena",
+    "confirmedText": "Pokaži ovaj kod pri preuzimanju ili ga izgovori: {{code}}",
+    "viewMine": "Moje rezervacije",
+    "close": "Zatvori",
+    "status": {
+      "pending_seller": "Čeka se prodavatelj",
+      "confirmed": "Potvrđeno",
+      "picked_up": "Preuzeto",
+      "canceled": "Otkazano",
+      "expired": "Isteklo",
+      "buyer_no_show": "Kupac se nije pojavio",
+      "seller_no_show": "Prodavatelj se nije pojavio"
+    },
+    "confirmSellerAction": "Potvrdi rezervaciju",
+    "enterCode": "Unesi kupcev kod",
+    "confirmPickupAction": "Da, potvrdi preuzimanje",
+    "sellerNoShowAction": "Prodavatelj se nije pojavio",
+    "buyerNoShowAction": "Kupac se nije pojavio"
+  },
+  "myReservations": {
+    "title": "Moje rezervacije",
+    "buying": "Kupnja",
+    "selling": "Prodaja",
+    "empty": "Još nema rezervacija.",
+    "pickupAt": "Preuzimanje {{date}}"
   },
   "settings": {
     "theme": {
