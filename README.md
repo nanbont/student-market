@@ -91,16 +91,17 @@ In development, Vite forwards every `/api` request to `http://localhost:4000`, s
 
 ### Environment variables (server)
 
-| Variable              | Required | Default                 | Description                                                        |
-| --------------------- | -------- | ----------------------- | ------------------------------------------------------------------ |
-| `MONGODB_URI`         | yes      |                         | MongoDB connection string, including the database name             |
-| `JWT_SECRET`          | yes      |                         | Random string of at least 32 characters that signs sessions        |
-| `JWT_EXPIRES_IN_DAYS` | no       | `7`                     | How long a login lasts                                             |
-| `APP_URL`             | no       | `http://localhost:5173` | Client URL, used in password reset links                           |
-| `UPLOAD_DIR`          | no       | `uploads`               | Where uploaded images (ESNcards, listing photos) are stored        |
-| `TRUST_PROXY`         | no       | `0`                     | Number of proxies in front of the API (`2` behind Vercel + Render) |
-| `PORT`                | no       | `4000`                  | Port the API listens on                                            |
-| `NODE_ENV`            | no       | `development`           | `development`, `test` or `production`                              |
+| Variable              | Required | Default                 | Description                                                                                         |
+| --------------------- | -------- | ----------------------- | --------------------------------------------------------------------------------------------------- |
+| `MONGODB_URI`         | yes      |                         | MongoDB connection string, including the database name                                              |
+| `JWT_SECRET`          | yes      |                         | Random string of at least 32 characters that signs sessions                                         |
+| `JWT_EXPIRES_IN_DAYS` | no       | `7`                     | How long a login lasts                                                                              |
+| `APP_URL`             | no       | `http://localhost:5173` | Client URL, used in password reset links                                                            |
+| `UPLOAD_DIR`          | no       | `uploads`               | Where uploaded images (ESNcards, listing photos) are stored                                         |
+| `TRUST_PROXY`         | no       | `0`                     | Number of proxies in front of the API (`2` behind Vercel + Render)                                  |
+| `PORT`                | no       | `4000`                  | Port the API listens on                                                                             |
+| `NODE_ENV`            | no       | `development`           | `development`, `test` or `production`                                                               |
+| `STRIPE_SECRET_KEY`   | no       |                         | Stripe test-mode secret key. Without it, payments are held and released by a simulated flow instead |
 
 Generate a secret with `node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"`.
 
@@ -143,6 +144,12 @@ The first `npm test` downloads a MongoDB binary for the in-memory test database 
 - `GET /api/listings` returns live listings of the student's university, with the distance from their campus (MongoDB `$geoNear`). Filters: search words, type, category, maximum price (free items always included), maximum distance. Sort: newest, closest or lowest price. 20 per page.
 - Students can save a search when nothing matches (`/api/saved-searches`). Sending the notification comes later, together with email.
 - The map (Leaflet + OpenStreetMap) shows listings at their **pickup spot**, never at anyone's home. It is loaded only when the Map page opens.
+
+## Buying, renting and rooms
+
+- **Buying (sell and give-away listings)**: the buyer picks a pickup time and the price plus a 2% fee is held by the app (Stripe test mode if `STRIPE_SECRET_KEY` is set, otherwise a simulated hold — no card data stored either way). The seller has 24 hours to confirm, which generates a 4-digit pickup code. Either side confirms the pickup with the code; the buyer can cancel free until 2 hours before, and a no-show on either side is handled (refund, or a warning on the seller's account).
+- **Rooms and rentals (sublet and rent-out listings)**: the student requests dates, the owner has 24 hours to accept or decline, and accepted dates block the same range for everyone else. Once accepted, the student pays the first month's rent plus the fee (released to the owner) and a deposit (held separately). At move-out, the owner marks it clean (full deposit returned) or keeps part of it with a note.
+- Both flows live under **Profile → My reservations / My room requests**.
 
 ## Languages
 
@@ -206,8 +213,8 @@ The free Render plan sleeps after about 15 minutes without traffic, so the first
 2. Accounts and verification ✓
 3. Listings ✓
 4. Browsing and map ✓
-5. Buying safely (reservations, payments, pickup outcomes)
+5. Buying safely (reservations, payments, pickup outcomes) ✓
 6. Messaging
-7. Renting and subletting
+7. Renting and subletting ✓
 8. Ratings, reports and support
 9. Polish and launch
