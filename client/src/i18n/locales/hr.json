@@ -79,7 +79,7 @@
   },
   "welcome": {
     "createAccount": "Izradi račun",
-    "logIn": "Prijava"
+    "logIn": "Već imam račun"
   },
   "login": {
     "title": "Prijava",
@@ -504,5 +504,13 @@
     "buying": "Zahtjevi",
     "selling": "Iznajmljivanje",
     "empty": "Još nema zahtjeva za sobu."
+  },
+  "settings": {
+    "theme": {
+      "label": "Izgled",
+      "system": "Prema sustavu",
+      "light": "Svijetlo",
+      "dark": "Tamno"
+    }
   }
 }
