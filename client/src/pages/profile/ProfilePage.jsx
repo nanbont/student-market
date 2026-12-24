@@ -52,6 +52,9 @@ export default function ProfilePage() {
         <Link to="/bookings" className={styles.row}>
           {t('booking.viewMine')}
         </Link>
+        <Link to="/reservations" className={styles.row}>
+          {t('myReservations.title')}
+        </Link>
         {user.isVerified && (
           <Link to="/profile/setup" className={styles.row}>
             {t('profile.editCampus')}

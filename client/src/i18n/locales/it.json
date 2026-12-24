@@ -64,15 +64,23 @@
     "VERIFICATION_REQUIRED": "Prima verifica di essere uno studente.",
     "TOO_MANY_SAVED_SEARCHES": "Hai troppe ricerche salvate. Prima eliminane una.",
     "SAVED_SEARCH_NOT_FOUND": "Questa ricerca salvata non esiste più.",
-    "BOOKING_NOT_FOUND": "Questa richiesta non esiste.",
     "LISTING_NOT_AVAILABLE": "Questo annuncio non è più disponibile.",
+    "OWN_LISTING": "Non puoi farlo sul tuo stesso annuncio.",
+    "BOOKING_NOT_FOUND": "Questa richiesta non esiste.",
     "NOT_BOOKABLE": "Questo annuncio non può essere prenotato in questo modo.",
-    "OWN_LISTING": "Non puoi prenotare il tuo stesso annuncio.",
     "INVALID_DATES": "Scegli un intervallo di date futuro valido.",
     "DATES_UNAVAILABLE": "Quelle date sono già prenotate.",
     "BOOKING_NOT_PENDING": "Questa richiesta non è più in attesa.",
     "BOOKING_NOT_ACCEPTED": "Questa richiesta non è ancora stata accettata.",
-    "BOOKING_NOT_ACTIVE": "Questa prenotazione non è attiva."
+    "BOOKING_NOT_ACTIVE": "Questa prenotazione non è attiva.",
+    "RESERVATION_NOT_FOUND": "Questa prenotazione non esiste.",
+    "INVALID_PICKUP_TIME": "Scegli un orario di ritiro futuro.",
+    "NO_PICKUP_SPOT": "Questo annuncio non ha un punto di ritiro impostato.",
+    "RESERVATION_NOT_PENDING": "Questa prenotazione non è più in attesa.",
+    "RESERVATION_NOT_CANCELABLE": "Questa prenotazione non può più essere annullata.",
+    "CANCEL_WINDOW_PASSED": "L'annullamento è gratuito solo fino a 2 ore prima del ritiro.",
+    "RESERVATION_NOT_READY": "Questa prenotazione non è ancora pronta per il ritiro.",
+    "WRONG_CODE": "Il codice non corrisponde."
   },
   "language": {
     "label": "Lingua"
@@ -500,6 +508,44 @@
     "buying": "Richieste",
     "selling": "In affitto",
     "empty": "Ancora nessuna richiesta di stanza."
+  },
+  "reserve": {
+    "title": "Prenota",
+    "pickupTime": "Orario di ritiro",
+    "pickupSpot": "Punto di ritiro: {{spot}}",
+    "confirm": "Invia richiesta di prenotazione",
+    "cancelAction": "Annulla prenotazione",
+    "cancelConfirm": "Annullare questa prenotazione? Riceverai un rimborso completo.",
+    "cancelWindowNote": "Annullamento gratuito fino a 2 ore prima del ritiro."
+  },
+  "reservation": {
+    "pendingTitle": "Prenotazione inviata",
+    "pendingText": "In attesa della conferma del venditore. Riceverai una risposta entro 24 ore.",
+    "confirmedTitle": "Prenotazione confermata",
+    "confirmedText": "Mostra questo codice al ritiro, oppure leggilo ad alta voce: {{code}}",
+    "viewMine": "Le mie prenotazioni",
+    "close": "Chiudi",
+    "status": {
+      "pending_seller": "In attesa del venditore",
+      "confirmed": "Confermata",
+      "picked_up": "Ritirato",
+      "canceled": "Annullata",
+      "expired": "Scaduta",
+      "buyer_no_show": "L’acquirente non si è presentato",
+      "seller_no_show": "Il venditore non si è presentato"
+    },
+    "confirmSellerAction": "Conferma prenotazione",
+    "enterCode": "Inserisci il codice dell’acquirente",
+    "confirmPickupAction": "Sì, conferma il ritiro",
+    "sellerNoShowAction": "Il venditore non si è presentato",
+    "buyerNoShowAction": "L’acquirente non si è presentato"
+  },
+  "myReservations": {
+    "title": "Le mie prenotazioni",
+    "buying": "Acquisti",
+    "selling": "Vendite",
+    "empty": "Ancora nessuna prenotazione.",
+    "pickupAt": "Ritiro {{date}}"
   },
   "settings": {
     "theme": {

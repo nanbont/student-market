@@ -68,4 +68,26 @@ describe('ItemPage', () => {
 
     await waitFor(() => expect(screen.getByText('Request sent')).toBeInTheDocument());
   });
+
+  it('lets a verified buyer reserve the item and see the confirmation code', async () => {
+    mockApi({
+      'GET /api/listings/l1': { json: { listing: populatedListing } },
+      'POST /api/listings/l1/reservations': {
+        status: 201,
+        json: {
+          reservation: {
+            id: 'r1',
+            status: 'confirmed',
+            pickupCode: '4821',
+          },
+        },
+      },
+    });
+    renderPage(<ItemPage />, { path: '/listings/:id', at: '/listings/l1', user });
+
+    fireEvent.click(await screen.findByRole('button', { name: 'Reserve' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Send reservation request' }));
+
+    await waitFor(() => expect(screen.getByText(/4821/)).toBeInTheDocument());
+  });
 });
