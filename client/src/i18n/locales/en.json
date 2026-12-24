@@ -79,7 +79,7 @@
   },
   "welcome": {
     "createAccount": "Create account",
-    "logIn": "Log in"
+    "logIn": "I already have an account"
   },
   "login": {
     "title": "Log in",
@@ -500,5 +500,13 @@
     "buying": "Requesting",
     "selling": "Hosting",
     "empty": "No room requests yet."
+  },
+  "settings": {
+    "theme": {
+      "label": "Appearance",
+      "system": "Match system",
+      "light": "Light",
+      "dark": "Dark"
+    }
   }
 }

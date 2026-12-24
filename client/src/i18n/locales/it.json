@@ -79,7 +79,7 @@
   },
   "welcome": {
     "createAccount": "Crea un account",
-    "logIn": "Accedi"
+    "logIn": "Ho già un account"
   },
   "login": {
     "title": "Accedi",
@@ -500,5 +500,13 @@
     "buying": "Richieste",
     "selling": "In affitto",
     "empty": "Ancora nessuna richiesta di stanza."
+  },
+  "settings": {
+    "theme": {
+      "label": "Aspetto",
+      "system": "Segui il sistema",
+      "light": "Chiaro",
+      "dark": "Scuro"
+    }
   }
 }
