@@ -7,6 +7,7 @@ import adminRoutes from './admin.routes.js';
 import userRoutes from './user.routes.js';
 import listingRoutes from './listing.routes.js';
 import savedSearchRoutes from './savedSearch.routes.js';
+import bookingRoutes from './booking.routes.js';
 import reservationRoutes from './reservation.routes.js';
 import { requireAuth } from '../middleware/auth.js';
 import { uploadFolder } from '../middleware/upload.js';
@@ -22,6 +23,7 @@ router.use('/admin', adminRoutes);
 router.use('/users', userRoutes);
 router.use('/listings', listingRoutes);
 router.use('/saved-searches', savedSearchRoutes);
+router.use('/bookings', bookingRoutes);
 router.use('/reservations', reservationRoutes);
 router.use(
   `/uploads/${LISTING_PHOTO_FOLDER}`,

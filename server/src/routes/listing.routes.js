@@ -9,6 +9,7 @@ import {
   show,
   remove,
 } from '../controllers/listing.controller.js';
+import { create as createBooking } from '../controllers/booking.controller.js';
 import { create as createReservation } from '../controllers/reservation.controller.js';
 import { requireAuth, requireVerified } from '../middleware/auth.js';
 import { validate, validateQuery } from '../middleware/validate.js';
@@ -21,6 +22,7 @@ import {
   updateListingSchema,
   publishListingsSchema,
 } from '../schemas/listing.schemas.js';
+import { createBookingSchema } from '../schemas/booking.schemas.js';
 import { createReservationSchema } from '../schemas/reservation.schemas.js';
 
 const router = Router();
@@ -41,6 +43,7 @@ router.post(
   uploadPhotos,
 );
 router.delete('/:id/photos/:photoId', deletePhoto);
+router.post('/:id/bookings', validate(createBookingSchema), createBooking);
 router.post('/:id/reservations', validate(createReservationSchema), createReservation);
 
 export default router;
