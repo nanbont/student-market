@@ -32,6 +32,9 @@ const userSchema = new mongoose.Schema(
     profile: {
       language: { type: String, match: LANGUAGE_CODE },
     },
+    trust: {
+      warnings: { type: Number, default: 0 },
+    },
   },
   {
     timestamps: true,
