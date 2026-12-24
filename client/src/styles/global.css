@@ -29,7 +29,40 @@ textarea {
 }
 
 a {
-  color: var(--color-primary);
+  color: var(--color-accent-text);
+}
+
+.text-display {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-extrabold);
+  font-size: var(--font-size-2xl);
+  line-height: 1.125;
+}
+
+.text-h1 {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-xl);
+  line-height: 1.15;
+}
+
+.text-h2 {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.text-price {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-extrabold);
+  font-size: var(--font-size-price);
+  line-height: 1.15;
+}
+
+.text-caption {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
 }
 
 :focus-visible {

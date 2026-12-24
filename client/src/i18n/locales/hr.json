@@ -80,7 +80,7 @@
   },
   "welcome": {
     "createAccount": "Izradi račun",
-    "logIn": "Prijava"
+    "logIn": "Već imam račun"
   },
   "login": {
     "title": "Prijava",
@@ -508,5 +508,13 @@
     "selling": "Prodaja",
     "empty": "Još nema rezervacija.",
     "pickupAt": "Preuzimanje {{date}}"
+  },
+  "settings": {
+    "theme": {
+      "label": "Izgled",
+      "system": "Prema sustavu",
+      "light": "Svijetlo",
+      "dark": "Tamno"
+    }
   }
 }

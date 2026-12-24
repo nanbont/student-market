@@ -80,7 +80,7 @@
   },
   "welcome": {
     "createAccount": "Crea un account",
-    "logIn": "Accedi"
+    "logIn": "Ho già un account"
   },
   "login": {
     "title": "Accedi",
@@ -504,5 +504,13 @@
     "selling": "Vendite",
     "empty": "Ancora nessuna prenotazione.",
     "pickupAt": "Ritiro {{date}}"
+  },
+  "settings": {
+    "theme": {
+      "label": "Aspetto",
+      "system": "Segui il sistema",
+      "light": "Chiaro",
+      "dark": "Scuro"
+    }
   }
 }
