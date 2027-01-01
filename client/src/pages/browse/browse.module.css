@@ -7,14 +7,21 @@
 }
 
 .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
   font-size: var(--font-size-sm);
   color: var(--color-text-muted);
+}
+
+.eyebrow svg {
+  color: var(--color-primary);
 }
 
 .title {
   font-family: var(--font-family-display);
   font-size: var(--font-size-xl);
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-extrabold);
 }
 
 .avatar {
@@ -68,9 +75,9 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: var(--space-1);
-  min-height: 72px;
-  padding: var(--space-2);
+  gap: var(--space-2);
+  min-height: 92px;
+  padding: var(--space-3) var(--space-1);
   border: none;
   border-radius: var(--radius-lg);
   font-size: var(--font-size-xs);
@@ -80,6 +87,37 @@
   background: var(--color-muted);
   text-decoration: none;
   cursor: pointer;
+}
+
+.categoryIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+}
+
+.categoryIcon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.categoryTile[data-type='sell'] .categoryIcon {
+  color: var(--color-primary);
+}
+
+.categoryTile[data-type='rent'] .categoryIcon {
+  color: var(--color-success);
+}
+
+.categoryTile[data-type='sublet'] .categoryIcon {
+  color: var(--color-info);
+}
+
+.categoryTile[data-type='giveaway'] .categoryIcon {
+  color: var(--color-warning);
 }
 
 .categoryTile[data-type='sell'] {
@@ -111,10 +149,16 @@
   font-weight: var(--font-weight-bold);
 }
 
+.sectionHeader a {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  text-decoration: none;
+}
+
 .grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-4) var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
   margin: 0;
   padding: 0;
   list-style: none;

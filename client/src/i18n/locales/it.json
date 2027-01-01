@@ -411,7 +411,11 @@
     "nearYou": "Vicino a te",
     "seeAll": "Vedi tutto",
     "empty": "Non c'è ancora niente vicino al tuo campus.",
-    "firstToList": "Sii il primo a pubblicare qualcosa"
+    "firstToList": "Sii il primo a pubblicare qualcosa",
+    "nextPickup": "Prossimo ritiro",
+    "showCode": "Mostra codice",
+    "today": "Oggi",
+    "tomorrow": "Domani"
   },
   "browseTypes": {
     "all": "Tutto",
@@ -444,7 +448,8 @@
       "save": "Salva la ricerca e avvisami",
       "note": "Ti avviseremo quando verrà pubblicato un oggetto adatto.",
       "saved": "Ricerca salvata."
-    }
+    },
+    "filters": "Filtri"
   },
   "item": {
     "feeNote": "+ {{percent}}% di commissione ({{fee}}), mostrata prima di pagare",
@@ -462,7 +467,9 @@
     "soonTitle": "In arrivo",
     "soonText": "Prenotazioni e messaggi arrivano nei prossimi aggiornamenti dell'app.",
     "photoOf": "Foto {{number}} di {{total}}",
-    "condition": "Condizione: {{condition}}"
+    "condition": "Condizione: {{condition}}",
+    "share": "Condividi",
+    "linkCopied": "Link copiato"
   },
   "mapPage": {
     "title": "Mappa del campus",

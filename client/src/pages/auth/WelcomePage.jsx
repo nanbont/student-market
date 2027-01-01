@@ -12,7 +12,7 @@ export default function WelcomePage() {
     <main className={styles.page}>
       {/* The photo collage from the prototype (S1.1): example items, decoration only */}
       <div className={styles.collage}>
-        <img src="/images/welcome-collage.webp" alt="" width="725" height="730" />
+        <img src="/images/welcome-collage.webp" alt="" width="725" height="790" />
       </div>
 
       <div className={styles.content}>

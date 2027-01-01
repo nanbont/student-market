@@ -1,7 +1,8 @@
+import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import styles from './SearchBar.module.css';
 
-export default function SearchBar({ defaultValue = '', onSearch }) {
+export default function SearchBar({ defaultValue = '', onSearch, filtersTo }) {
   const { t } = useTranslation();
 
   const submit = (event) => {
@@ -18,7 +19,7 @@ export default function SearchBar({ defaultValue = '', onSearch }) {
       <input
         name="q"
         type="search"
-        className={styles.input}
+        className={`${styles.input} ${filtersTo ? styles.withFilters : ''}`}
         defaultValue={defaultValue}
         placeholder={t('home.searchPlaceholder')}
         aria-label={t('search.label')}
@@ -26,6 +27,15 @@ export default function SearchBar({ defaultValue = '', onSearch }) {
       <button type="submit" className="visually-hidden">
         {t('search.submit')}
       </button>
+      {filtersTo && (
+        <Link to={filtersTo} className={styles.filters} aria-label={t('search.filters')}>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+            <circle cx="15" cy="7" r="2" />
+            <circle cx="9" cy="17" r="2" />
+          </svg>
+        </Link>
+      )}
     </form>
   );
 }

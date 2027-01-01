@@ -411,7 +411,11 @@
     "nearYou": "Near you",
     "seeAll": "See all",
     "empty": "Nothing is listed near your campus yet.",
-    "firstToList": "Be the first to list something"
+    "firstToList": "Be the first to list something",
+    "nextPickup": "Next pickup",
+    "showCode": "Show code",
+    "today": "Today",
+    "tomorrow": "Tomorrow"
   },
   "browseTypes": {
     "all": "All",
@@ -444,7 +448,8 @@
       "save": "Save search and notify me",
       "note": "We will tell you when a matching item is listed.",
       "saved": "Search saved."
-    }
+    },
+    "filters": "Filters"
   },
   "item": {
     "feeNote": "+ {{percent}}% service fee ({{fee}}), shown before you pay",
@@ -462,7 +467,9 @@
     "soonTitle": "Coming soon",
     "soonText": "Reserving and messaging arrive in the next updates of the app.",
     "photoOf": "Photo {{number}} of {{total}}",
-    "condition": "{{condition}} condition"
+    "condition": "{{condition}} condition",
+    "share": "Share",
+    "linkCopied": "Link copied"
   },
   "mapPage": {
     "title": "Map around campus",
