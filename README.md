@@ -208,17 +208,18 @@ The server checks these at startup and stops with a clear message if one is miss
 
 ### Scripts
 
-| Where  | Script                                             | What it does                       |
-| ------ | -------------------------------------------------- | ---------------------------------- |
-| both   | `npm run dev`                                      | start in watch mode                |
-| both   | `npm run lint`                                     | ESLint                             |
-| both   | `npm run format`                                   | Prettier (write)                   |
-| server | `npm test`                                         | API tests (in-memory MongoDB)      |
-| server | `npm run seed`                                     | create or update seed universities |
-| server | `npm run create-admin -- <email>`                  | make an existing account admin     |
-| server | `npm run create-demo -- <email> <password> [name]` | create a verified demo account     |
-| client | `npm test`                                         | component tests                    |
-| client | `npm run build`                                    | production build into `dist/`      |
+| Where  | Script                                              | What it does                                       |
+| ------ | --------------------------------------------------- | -------------------------------------------------- |
+| both   | `npm run dev`                                       | start in watch mode                                |
+| both   | `npm run lint`                                      | ESLint                                             |
+| both   | `npm run format`                                    | Prettier (write)                                   |
+| server | `npm test`                                          | API tests (in-memory MongoDB)                      |
+| server | `npm run seed`                                      | create or update seed universities                 |
+| server | `npm run create-admin -- <email>`                   | make an existing account admin                     |
+| server | `npm run create-demo -- <email> <password> [name]`  | create a verified demo account                     |
+| server | `npm run seed-demo -- [--password <pw>] [--remove]` | add or remove 15 demo listings from 3 demo sellers |
+| client | `npm test`                                          | component tests                                    |
+| client | `npm run build`                                     | production build into `dist/`                      |
 
 The first `npm test` downloads a MongoDB binary for the in-memory test database (about 100 MB, cached afterwards).
 
@@ -228,6 +229,7 @@ The first `npm test` downloads a MongoDB binary for the in-memory test database 
 - Students verify with a **university email** (6-digit code, valid 10 minutes, 3 tries, new code after 60 s; the email's domain must belong to their university, subdomains included) or an **ESNcard** photo that an admin reviews.
 - Emails are not sent yet: codes and reset links are **printed in the server console** (in the Render logs in production).
 - For a quick demo without email, `npm run create-demo -- demo@example.com <password> "Demo Student"` creates a verified account. Run it with the production `MONGODB_URI` to use it on the live app.
+- `npm run seed-demo` fills the marketplace with 15 demo listings (items, rentals, giveaways and rooms) from three demo sellers. Their photos live in `client/public/demo`, so they never disappear. Add `--password <pw>` to be able to log in as a seller and confirm reservations, or `--remove` to delete the demo listings.
 - To review ESNcards, make yourself admin with `npm run create-admin -- you@example.com`, then open Profile → ESNcard reviews.
 - ESNcard photos are deleted as soon as they are approved or rejected. Until cloud storage is added, Render's free plan loses uploaded files when the server restarts.
 

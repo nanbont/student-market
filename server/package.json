@@ -11,7 +11,8 @@
     "test:watch": "vitest",
     "seed": "node --env-file-if-exists=.env scripts/seed.js",
     "create-admin": "node --env-file-if-exists=.env scripts/create-admin.js",
-    "create-demo": "node --env-file-if-exists=.env scripts/create-demo.js"
+    "create-demo": "node --env-file-if-exists=.env scripts/create-demo.js",
+    "seed-demo": "node --env-file-if-exists=.env scripts/seed-demo.js"
   },
   "keywords": [],
   "author": "",
