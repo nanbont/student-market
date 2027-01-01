@@ -80,7 +80,8 @@
     "RESERVATION_NOT_CANCELABLE": "Questa prenotazione non può più essere annullata.",
     "CANCEL_WINDOW_PASSED": "L'annullamento è gratuito solo fino a 2 ore prima del ritiro.",
     "RESERVATION_NOT_READY": "Questa prenotazione non è ancora pronta per il ritiro.",
-    "WRONG_CODE": "Il codice non corrisponde."
+    "WRONG_CODE": "Il codice non corrisponde.",
+    "EMAIL_FAILED": "Non siamo riusciti a inviare l'email. Riprova tra un minuto."
   },
   "language": {
     "label": "Lingua"

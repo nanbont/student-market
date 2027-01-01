@@ -80,7 +80,8 @@
     "RESERVATION_NOT_CANCELABLE": "This reservation can no longer be canceled.",
     "CANCEL_WINDOW_PASSED": "Cancellation is only free until 2 hours before the pickup.",
     "RESERVATION_NOT_READY": "This reservation is not ready for pickup yet.",
-    "WRONG_CODE": "That code does not match."
+    "WRONG_CODE": "That code does not match.",
+    "EMAIL_FAILED": "We could not send the email. Try again in a minute."
   },
   "language": {
     "label": "Language"

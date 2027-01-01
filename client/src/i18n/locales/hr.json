@@ -80,7 +80,8 @@
     "RESERVATION_NOT_CANCELABLE": "Ova se rezervacija više ne može otkazati.",
     "CANCEL_WINDOW_PASSED": "Besplatno otkazivanje moguće je samo do 2 sata prije preuzimanja.",
     "RESERVATION_NOT_READY": "Ova rezervacija još nije spremna za preuzimanje.",
-    "WRONG_CODE": "Taj se kod ne podudara."
+    "WRONG_CODE": "Taj se kod ne podudara.",
+    "EMAIL_FAILED": "E-mail nije poslan. Pokušaj ponovno za minutu."
   },
   "language": {
     "label": "Jezik"
