@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import styles from './SearchBar.module.css';
 
-export default function SearchBar({ defaultValue = '', onSearch, filtersTo }) {
+export default function SearchBar({ defaultValue = '', onSearch, filtersTo, onFocus }) {
   const { t } = useTranslation();
 
   const submit = (event) => {
@@ -21,6 +21,7 @@ export default function SearchBar({ defaultValue = '', onSearch, filtersTo }) {
         type="search"
         className={`${styles.input} ${filtersTo ? styles.withFilters : ''}`}
         defaultValue={defaultValue}
+        onFocus={onFocus}
         placeholder={t('home.searchPlaceholder')}
         aria-label={t('search.label')}
       />

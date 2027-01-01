@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { listingPrice } from '../../lib/listingPrice.js';
 import { formatDistance } from '../../lib/searchFilters.js';
-import VerifiedBadge from '../VerifiedBadge/VerifiedBadge.jsx';
+import { VerifiedIcon } from '../VerifiedBadge/VerifiedBadge.jsx';
 import styles from './ResultRow.module.css';
 
 export default function ResultRow({ listing }) {
@@ -23,9 +23,11 @@ export default function ResultRow({ listing }) {
           <span className={styles.thumb} />
         )}
         <span className={styles.text}>
-          <span className={styles.title}>{listing.title}</span>
+          <span className={styles.titleLine}>
+            <span className={styles.title}>{listing.title}</span>
+            {listing.owner?.isVerified && <VerifiedIcon label={t('verification.badge')} />}
+          </span>
           <span className={styles.meta}>{details.join(' · ')}</span>
-          {listing.owner?.isVerified && <VerifiedBadge />}
         </span>
       </Link>
     </li>

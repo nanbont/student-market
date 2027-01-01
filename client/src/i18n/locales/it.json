@@ -449,7 +449,8 @@
       "note": "Ti avviseremo quando verrà pubblicato un oggetto adatto.",
       "saved": "Ricerca salvata."
     },
-    "filters": "Filtri"
+    "filters": "Filtri",
+    "resultsNearCampus": "{{count}} risultati vicino al campus"
   },
   "item": {
     "feeNote": "+ {{percent}}% di commissione ({{fee}}), mostrata prima di pagare",
@@ -472,7 +473,7 @@
     "linkCopied": "Link copiato"
   },
   "mapPage": {
-    "title": "Mappa del campus",
+    "title": "Mappa",
     "list": "Elenco",
     "filters": {
       "all": "Tutto",
@@ -565,5 +566,22 @@
       "light": "Chiaro",
       "dark": "Scuro"
     }
+  },
+  "filters": {
+    "price": "Prezzo",
+    "anyPrice": "Qualsiasi prezzo",
+    "distance": "Distanza dal campus",
+    "km": "{{km}} km",
+    "any": "Qualsiasi",
+    "withinKm": "Entro {{km}} km",
+    "category": "Categoria",
+    "freeOnly": "Solo oggetti gratuiti",
+    "show": "Mostra {{count}} risultati",
+    "remove": "Rimuovi filtro: {{filter}}"
+  },
+  "searchStart": {
+    "suggestions": "Suggerimenti",
+    "recent": "Ricerche recenti",
+    "popular": "Popolari vicino al campus"
   }
 }

@@ -23,7 +23,8 @@ describe('SearchPage', () => {
 
     expect(await screen.findByText('ThinkPad T480')).toBeInTheDocument();
     expect(screen.getByText('€220 · 1.1 km')).toBeInTheDocument();
-    expect(screen.getByText('Verified')).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Verified' })).toBeInTheDocument();
+    expect(screen.getByText('1 results near campus')).toBeInTheDocument();
   });
 
   it('offers to remove filters and save the search when nothing matches', async () => {
@@ -31,10 +32,10 @@ describe('SearchPage', () => {
       'GET /api/listings': { json: { listings: [], hasMore: false, campus } },
       'POST /api/saved-searches': { status: 201, json: { savedSearch: { id: 's1' } } },
     });
-    renderPage(<SearchPage />, { path: '/search' });
+    renderPage(<SearchPage />, { path: '/search', at: '/search?maxPriceCents=2000' });
     const user = userEvent.setup();
 
-    await user.click(await screen.findByRole('button', { name: 'Under €20' }));
+    expect(screen.getByRole('button', { name: 'Remove filter: Under €20' })).toBeInTheDocument();
     expect(await screen.findByText('No results near campus')).toBeInTheDocument();
 
     await user.click(screen.getByRole('button', { name: 'Save search and notify me' }));

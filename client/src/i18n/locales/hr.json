@@ -452,7 +452,8 @@
       "note": "Javit ćemo ti kad se objavi odgovarajući predmet.",
       "saved": "Pretraga je spremljena."
     },
-    "filters": "Filtri"
+    "filters": "Filtri",
+    "resultsNearCampus": "{{count}} rezultata blizu kampusa"
   },
   "item": {
     "feeNote": "+ {{percent}} % naknade ({{fee}}), prikazano prije plaćanja",
@@ -475,7 +476,7 @@
     "linkCopied": "Poveznica kopirana"
   },
   "mapPage": {
-    "title": "Karta oko kampusa",
+    "title": "Karta",
     "list": "Popis",
     "filters": {
       "all": "Sve",
@@ -569,5 +570,22 @@
       "light": "Svijetlo",
       "dark": "Tamno"
     }
+  },
+  "filters": {
+    "price": "Cijena",
+    "anyPrice": "Bilo koja cijena",
+    "distance": "Udaljenost od kampusa",
+    "km": "{{km}} km",
+    "any": "Bilo koja",
+    "withinKm": "Do {{km}} km",
+    "category": "Kategorija",
+    "freeOnly": "Samo besplatno",
+    "show": "Prikaži rezultate ({{count}})",
+    "remove": "Ukloni filtar: {{filter}}"
+  },
+  "searchStart": {
+    "suggestions": "Prijedlozi",
+    "recent": "Nedavne pretrage",
+    "popular": "Popularno blizu kampusa"
   }
 }

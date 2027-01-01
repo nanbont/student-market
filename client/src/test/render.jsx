@@ -17,7 +17,15 @@ export function renderPage(page, { path = '/', at = path, state, user = null, se
       { path, element: page },
       { path: '*', element: <CurrentPath /> },
     ],
-    { initialEntries: [{ pathname: at, state }] },
+    {
+      initialEntries: [
+        {
+          pathname: at.split('?')[0],
+          search: at.includes('?') ? `?${at.split('?')[1]}` : '',
+          state,
+        },
+      ],
+    },
   );
 
   return render(

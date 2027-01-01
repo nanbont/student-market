@@ -449,7 +449,8 @@
       "note": "We will tell you when a matching item is listed.",
       "saved": "Search saved."
     },
-    "filters": "Filters"
+    "filters": "Filters",
+    "resultsNearCampus": "{{count}} results near campus"
   },
   "item": {
     "feeNote": "+ {{percent}}% service fee ({{fee}}), shown before you pay",
@@ -472,7 +473,7 @@
     "linkCopied": "Link copied"
   },
   "mapPage": {
-    "title": "Map around campus",
+    "title": "Map",
     "list": "List",
     "filters": {
       "all": "All",
@@ -565,5 +566,22 @@
       "light": "Light",
       "dark": "Dark"
     }
+  },
+  "filters": {
+    "price": "Price",
+    "anyPrice": "Any price",
+    "distance": "Distance from campus",
+    "km": "{{km}} km",
+    "any": "Any",
+    "withinKm": "Within {{km}} km",
+    "category": "Category",
+    "freeOnly": "Free items only",
+    "show": "Show {{count}} results",
+    "remove": "Remove filter: {{filter}}"
+  },
+  "searchStart": {
+    "suggestions": "Suggestions",
+    "recent": "Recent searches",
+    "popular": "Popular near campus"
   }
 }

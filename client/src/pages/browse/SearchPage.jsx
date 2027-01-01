@@ -1,9 +1,9 @@
-import { Link, useSearchParams } from 'react-router';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { useSaveSearch, useSearchListings } from '../../api/browse.js';
 import { useErrorMessage } from '../../lib/errors.js';
 import { formatMoney } from '../../lib/money.js';
-import { LISTING_TYPES } from '../../lib/listingOptions.js';
+import { addRecentSearch } from '../../lib/recentSearches.js';
 import {
   filtersFromParams,
   hasNarrowingFilters,
@@ -13,19 +13,8 @@ import SearchBar from '../../components/SearchBar/SearchBar.jsx';
 import ResultRow from '../../components/ResultRow/ResultRow.jsx';
 import Button from '../../components/Button/Button.jsx';
 import Alert from '../../components/Alert/Alert.jsx';
+import { CheckIcon, MapPillIcon } from '../../components/Icons/Icons.jsx';
 import styles from './browse.module.css';
-
-const PRICE_LIMITS_CENTS = [2000, 5000, 10000, 30000];
-const NEAR_CAMPUS_KM = 1;
-const SORTS = ['newest', 'distance', 'price'];
-
-function Chip({ pressed, onClick, children }) {
-  return (
-    <button type="button" className={styles.chip} aria-pressed={pressed} onClick={onClick}>
-      {children}
-    </button>
-  );
-}
 
 function NoResults({ filters, onRemoveFilters }) {
   const { t } = useTranslation();
@@ -62,6 +51,7 @@ function NoResults({ filters, onRemoveFilters }) {
 
 export default function SearchPage() {
   const { t, i18n } = useTranslation();
+  const navigate = useNavigate();
   const errorMessage = useErrorMessage();
   const [params, setParams] = useSearchParams();
   const filters = filtersFromParams(params);
@@ -69,62 +59,80 @@ export default function SearchPage() {
     useSearchListings(filters);
 
   const update = (changes) => setParams(paramsFromFilters({ ...filters, ...changes }));
-  const toggle = (key, value) => update({ [key]: filters[key] === value ? undefined : value });
-
   const listings = data?.pages.flatMap((page) => page.listings) ?? [];
+  const language = i18n.resolvedLanguage;
+
+  const active = [];
+  if (filters.type) active.push({ key: 'type', label: t(`browseTypes.${filters.type}`) });
+  if (filters.maxPriceCents !== undefined) {
+    active.push({
+      key: 'maxPriceCents',
+      label: t('search.under', { price: formatMoney(filters.maxPriceCents, language) }),
+    });
+  }
+  if (filters.maxDistanceKm) {
+    active.push({
+      key: 'maxDistanceKm',
+      label: t('filters.withinKm', { km: filters.maxDistanceKm }),
+    });
+  }
+  if (filters.sort && filters.sort !== 'newest') {
+    active.push({ key: 'sort', label: t(`search.sort.${filters.sort}`) });
+  }
+
+  const count = hasNextPage ? `${listings.length}+` : listings.length;
 
   return (
     <>
-      <header className={styles.header}>
-        <h1 className={styles.title}>{t('search.title')}</h1>
-        <Link to="/map">{t('search.map')}</Link>
+      <header className={styles.topBar}>
+        <button
+          type="button"
+          className={styles.roundBack}
+          onClick={() => navigate(-1)}
+          aria-label={t('common.back')}
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" strokeWidth="2" />
+          </svg>
+        </button>
+        <h1 className={styles.topBarTitle}>{t('search.title')}</h1>
+        <Link to="/map" className={styles.pill}>
+          <MapPillIcon />
+          {t('search.map')}
+        </Link>
       </header>
 
-      <SearchBar key={filters.q ?? ''} defaultValue={filters.q} onSearch={(q) => update({ q })} />
+      <SearchBar
+        key={filters.q ?? ''}
+        defaultValue={filters.q}
+        onSearch={(q) => {
+          addRecentSearch(q);
+          update({ q });
+        }}
+        filtersTo={`/search/filters?${params.toString()}`}
+      />
 
-      <div className={styles.chips}>
-        {LISTING_TYPES.map((type) => (
-          <Chip key={type} pressed={filters.type === type} onClick={() => toggle('type', type)}>
-            {t(`browseTypes.${type}`)}
-          </Chip>
-        ))}
-      </div>
-      <div className={styles.chips}>
-        {PRICE_LIMITS_CENTS.map((cents) => (
-          <Chip
-            key={cents}
-            pressed={filters.maxPriceCents === cents}
-            onClick={() => toggle('maxPriceCents', cents)}
-          >
-            {t('search.under', { price: formatMoney(cents, i18n.resolvedLanguage) })}
-          </Chip>
-        ))}
-        <Chip
-          pressed={filters.maxDistanceKm === NEAR_CAMPUS_KM}
-          onClick={() => toggle('maxDistanceKm', NEAR_CAMPUS_KM)}
-        >
-          {t('search.nearCampus')}
-        </Chip>
-      </div>
+      {active.length > 0 && (
+        <div className={styles.chips}>
+          {active.map(({ key, label }) => (
+            <button
+              key={key}
+              type="button"
+              className={styles.chip}
+              aria-pressed="true"
+              aria-label={t('filters.remove', { filter: label })}
+              onClick={() => update({ [key]: undefined })}
+            >
+              <CheckIcon />
+              {label}
+            </button>
+          ))}
+        </div>
+      )}
 
-      <div className={styles.toolbar}>
-        <span>{t('search.allVerified')}</span>
-        <label>
-          <span className="visually-hidden">{t('search.sortLabel')}</span>
-          <select
-            className={styles.sort}
-            value={filters.sort ?? 'newest'}
-            onChange={(event) => update({ sort: event.target.value })}
-          >
-            {SORTS.map((sort) => (
-              <option key={sort} value={sort}>
-                {t(`search.sort.${sort}`)}
-              </option>
-            ))}
-          </select>
-        </label>
-      </div>
-
+      {data && listings.length > 0 && (
+        <p className={styles.count}>{t('search.resultsNearCampus', { count })}</p>
+      )}
       {isPending && <p className={styles.muted}>{t('common.loading')}</p>}
       {error && <Alert>{errorMessage(error)}</Alert>}
       {data && listings.length === 0 && (
