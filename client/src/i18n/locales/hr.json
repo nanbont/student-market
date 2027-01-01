@@ -413,7 +413,11 @@
     "nearYou": "U blizini",
     "seeAll": "Prikaži sve",
     "empty": "Još ništa nije objavljeno blizu tvog kampusa.",
-    "firstToList": "Budi prvi koji će nešto objaviti"
+    "firstToList": "Budi prvi koji će nešto objaviti",
+    "nextPickup": "Sljedeće preuzimanje",
+    "showCode": "Prikaži kod",
+    "today": "Danas",
+    "tomorrow": "Sutra"
   },
   "browseTypes": {
     "all": "Sve",
@@ -447,7 +451,8 @@
       "save": "Spremi pretragu i obavijesti me",
       "note": "Javit ćemo ti kad se objavi odgovarajući predmet.",
       "saved": "Pretraga je spremljena."
-    }
+    },
+    "filters": "Filtri"
   },
   "item": {
     "feeNote": "+ {{percent}} % naknade ({{fee}}), prikazano prije plaćanja",
@@ -465,7 +470,9 @@
     "soonTitle": "Uskoro",
     "soonText": "Rezervacije i poruke stižu u sljedećim verzijama aplikacije.",
     "photoOf": "Fotografija {{number}} od {{total}}",
-    "condition": "Stanje: {{condition}}"
+    "condition": "Stanje: {{condition}}",
+    "share": "Podijeli",
+    "linkCopied": "Poveznica kopirana"
   },
   "mapPage": {
     "title": "Karta oko kampusa",

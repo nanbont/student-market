@@ -2,13 +2,21 @@ import { useNavigate } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import styles from './Screen.module.css';
 
-export default function Screen({ title, step, totalSteps = 3, backTo, children }) {
+export default function Screen({
+  title,
+  step,
+  totalSteps = 3,
+  backTo,
+  overlay = false,
+  actions,
+  children,
+}) {
   const { t } = useTranslation();
   const navigate = useNavigate();
 
   return (
     <div className={styles.screen}>
-      <header className={styles.topBar}>
+      <header className={`${styles.topBar} ${overlay ? styles.overlay : ''}`}>
         {backTo !== false && (
           <button
             type="button"
@@ -22,6 +30,7 @@ export default function Screen({ title, step, totalSteps = 3, backTo, children }
           </button>
         )}
         {title && <h1 className={styles.title}>{title}</h1>}
+        {actions && <div className={styles.actions}>{actions}</div>}
       </header>
       {step && (
         <div className={styles.progress}>
@@ -37,7 +46,7 @@ export default function Screen({ title, step, totalSteps = 3, backTo, children }
           </div>
         </div>
       )}
-      <main className={styles.content}>{children}</main>
+      <main className={`${styles.content} ${overlay ? styles.flush : ''}`}>{children}</main>
     </div>
   );
 }

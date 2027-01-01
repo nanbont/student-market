@@ -9,3 +9,12 @@
   color: var(--color-verified);
   background: var(--color-success-soft);
 }
+
+.overlay {
+  box-shadow: var(--shadow-sm);
+}
+
+.icon {
+  flex: none;
+  color: var(--color-verified);
+}

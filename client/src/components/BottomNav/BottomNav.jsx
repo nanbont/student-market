@@ -26,7 +26,7 @@ export default function BottomNav() {
           <li key={to}>
             <NavLink to={to} end={end} className={linkClassName(primary)}>
               <span className={styles.icon}>{icon}</span>
-              <span className={styles.label}>{t(labelKey)}</span>
+              <span className={primary ? 'visually-hidden' : styles.label}>{t(labelKey)}</span>
             </NavLink>
           </li>
         ))}

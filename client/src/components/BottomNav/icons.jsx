@@ -18,8 +18,8 @@ export const HomeIcon = () => (
 
 export const MapIcon = () => (
   <svg {...iconProps}>
-    <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" />
-    <circle cx="12" cy="9.5" r="2.5" />
+    <path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z" />
+    <path d="M9 4v14M15 6v14" />
   </svg>
 );
 

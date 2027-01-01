@@ -1,11 +1,16 @@
+.hero {
+  position: relative;
+  margin: 0 calc(-1 * var(--screen-padding));
+}
+
 .gallery {
   display: flex;
-  gap: var(--space-2);
-  margin: calc(-1 * var(--space-5)) calc(-1 * var(--space-4)) 0;
+  margin: 0;
   padding: 0;
   overflow-x: auto;
   list-style: none;
   scroll-snap-type: x mandatory;
+  scrollbar-width: none;
 }
 
 .slide {
@@ -14,22 +19,124 @@
 }
 
 .slide img {
+  display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 0.82;
   object-fit: cover;
   background: var(--color-muted);
+}
+
+.noPhoto {
+  height: 96px;
+}
+
+.counter {
+  position: absolute;
+  right: var(--space-4);
+  bottom: 44px;
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  color: #fff;
+  background: rgb(0 0 0 / 0.55);
+}
+
+.sheet {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin: -28px calc(-1 * var(--screen-padding)) 0;
+  padding: var(--space-5) var(--screen-padding) 0;
+  border-radius: 28px 28px 0 0;
+  background: var(--color-background);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.tag {
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  background: var(--color-surface);
 }
 
 .title {
   font-family: var(--font-family-display);
   font-size: var(--font-size-xl);
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-extrabold);
+  line-height: 1.2;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: calc(-1 * var(--space-2));
 }
 
 .price {
+  flex: none;
   font-family: var(--font-family-display);
   font-size: var(--font-size-price);
   font-weight: var(--font-weight-extrabold);
+}
+
+.fee {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.payNote {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-sm);
+  color: var(--color-success);
+  background: var(--color-success-soft);
+}
+
+.payNote svg {
+  flex: none;
+}
+
+.roundButton {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap-target-min);
+  height: var(--tap-target-min);
+  border: none;
+  border-radius: var(--radius-full);
+  color: var(--color-text);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+}
+
+.copied {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  right: 0;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  white-space: nowrap;
+  color: var(--color-background);
+  background: var(--color-text);
+}
+
+.status {
+  padding-top: 72px;
 }
 
 .muted {
@@ -41,9 +148,16 @@
   display: flex;
   align-items: center;
   gap: var(--space-3);
-  padding: var(--space-3) 0;
-  border-top: 1px solid var(--color-border);
-  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.sellerName {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
 }
 
 .avatar {
@@ -106,10 +220,15 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--space-3);
-  margin: 0 calc(-1 * var(--space-4)) calc(-1 * var(--space-5));
-  padding: var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom));
+  margin: 0 calc(-1 * var(--screen-padding)) calc(-1 * var(--space-5));
+  padding: var(--space-3) var(--screen-padding) calc(var(--space-3) + env(safe-area-inset-bottom));
   border-top: 1px solid var(--color-border);
-  background: var(--color-surface);
+  background: var(--color-background);
+}
+
+.bar > button:first-child {
+  border-color: transparent;
+  background: var(--color-muted);
 }
 
 p.bar {
