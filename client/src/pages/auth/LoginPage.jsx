@@ -41,6 +41,7 @@ export default function LoginPage() {
           label={t('login.email')}
           type="email"
           autoComplete="email"
+          placeholder={t('login.emailPlaceholder')}
           error={formState.errors.email}
           {...register('email')}
         />
@@ -48,6 +49,7 @@ export default function LoginPage() {
           label={t('login.password')}
           type="password"
           autoComplete="current-password"
+          placeholder={t('login.passwordPlaceholder')}
           error={formState.errors.password}
           {...register('password')}
         />

@@ -2,7 +2,6 @@ import { useTranslation } from 'react-i18next';
 import { LANGUAGES } from '../../i18n/languages.js';
 import { useLanguage } from '../../i18n/useLanguage.js';
 import ButtonLink from '../../components/ButtonLink/ButtonLink.jsx';
-import VerifiedBadge from '../../components/VerifiedBadge/VerifiedBadge.jsx';
 import styles from './WelcomePage.module.css';
 
 export default function WelcomePage() {
@@ -11,26 +10,9 @@ export default function WelcomePage() {
 
   return (
     <main className={styles.page}>
-      {/* Example items a student could find: decoration only, so screen readers skip it */}
-      <div className={styles.collage} aria-hidden="true">
-        <img className={`${styles.photo} ${styles.room}`} src="/images/welcome-room.jpg" alt="" />
-        <img className={`${styles.photo} ${styles.notes}`} src="/images/welcome-notes.jpg" alt="" />
-        <img className={`${styles.photo} ${styles.lamp}`} src="/images/welcome-lamp.jpg" alt="" />
-        <span className={styles.badge}>
-          <VerifiedBadge />
-        </span>
-        <span className={styles.chip}>
-          <svg width="14" height="14" viewBox="0 0 24 24">
-            <path
-              d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.2"
-            />
-            <circle cx="12" cy="9.5" r="2.5" fill="currentColor" />
-          </svg>
-          €330 · 0.6 km
-        </span>
+      {/* The photo collage from the prototype (S1.1): example items, decoration only */}
+      <div className={styles.collage}>
+        <img src="/images/welcome-collage.webp" alt="" width="725" height="730" />
       </div>
 
       <div className={styles.content}>

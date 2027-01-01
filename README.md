@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/banner.png" alt="Student Market: buy, sell, rent and share with verified students near your campus" width="100%">
+<img src="docs/assets/banner.png" alt="Student Marketplace: buy, sell, rent and share with verified students near your campus" width="100%">
 
 <br>
 
@@ -109,7 +109,7 @@ The design is built as a real web app. It is mobile-first and runs in any browse
 </tr>
 </table>
 
-Student Market works for any university. Universities, campuses and safe pickup spots are data, not code. The repo ships with the University of Rijeka (Campus Trsat) as demo data, because that is where the idea and the user research came from.
+Student Marketplace works for any university. Universities, campuses and safe pickup spots are data, not code. The repo ships with the University of Rijeka (Campus Trsat) as demo data, because that is where the idea and the user research came from.
 
 ### What works
 

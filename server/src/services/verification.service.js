@@ -71,7 +71,7 @@ export async function sendEmailCode(user, universityEmail) {
 
   await sendEmail({
     to: universityEmail,
-    subject: `Your Student Market code: ${code}`,
+    subject: `Your Student Marketplace code: ${code}`,
     text: `Your verification code is ${code}.\n\nIt is valid for 10 minutes. If you did not ask for it, ignore this email.`,
   });
 

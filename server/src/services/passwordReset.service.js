@@ -23,7 +23,7 @@ export async function requestPasswordReset(email) {
   const link = `${env.APP_URL}/reset-password?token=${token}`;
   await sendEmail({
     to: user.email,
-    subject: 'Reset your Student Market password',
+    subject: 'Reset your Student Marketplace password',
     text: `Hi ${user.name},\n\nOpen this link to choose a new password:\n${link}\n\nThe link works once and expires in 30 minutes. If you did not ask for this, ignore this email.`,
   });
 }

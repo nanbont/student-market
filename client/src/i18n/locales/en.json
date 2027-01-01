@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Student Market",
+    "name": "Student Marketplace",
     "tagline": "Buy, sell, rent and share with verified students near your campus."
   },
   "nav": {
@@ -29,7 +29,7 @@
     "tryAgain": "Try again"
   },
   "verification": {
-    "badge": "Verified student"
+    "badge": "Verified"
   },
   "errors": {
     "UNKNOWN_ERROR": "Something went wrong. Please try again.",
@@ -98,7 +98,9 @@
     "newHere": "New here?",
     "createAccount": "Create an account",
     "heading": "Welcome back",
-    "lead": "Log in with your university or personal email."
+    "lead": "Log in with your university or personal email.",
+    "emailPlaceholder": "name@student.uniri.hr",
+    "passwordPlaceholder": "Enter your password"
   },
   "signUp": {
     "title": "Create account",
@@ -109,10 +111,7 @@
     "password": "Password",
     "passwordHint": "At least 8 characters",
     "terms": "By continuing you accept the terms and privacy policy.",
-    "haveAccount": "Already have an account?",
-    "logIn": "Log in",
-    "heading": "Join students near you",
-    "lead": "Use your university email to get verified faster."
+    "heading": "Create your account"
   },
   "validation": {
     "email": "Enter a valid email address",

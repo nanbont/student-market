@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Student Market",
+    "name": "Student Marketplace",
     "tagline": "Kupuj, prodaj, iznajmi i dijeli s provjerenim studentima blizu svog kampusa."
   },
   "nav": {
@@ -29,7 +29,7 @@
     "tryAgain": "Pokušaj ponovno"
   },
   "verification": {
-    "badge": "Provjereni student"
+    "badge": "Provjereno"
   },
   "errors": {
     "UNKNOWN_ERROR": "Nešto je pošlo po zlu. Pokušaj ponovno.",
@@ -98,7 +98,9 @@
     "newHere": "Prvi put ovdje?",
     "createAccount": "Izradi račun",
     "heading": "Dobro došli natrag",
-    "lead": "Prijavi se sveučilišnim ili osobnim e-mailom."
+    "lead": "Prijavi se sveučilišnim ili osobnim e-mailom.",
+    "emailPlaceholder": "ime@student.uniri.hr",
+    "passwordPlaceholder": "Upiši lozinku"
   },
   "signUp": {
     "title": "Izradi račun",
@@ -109,10 +111,7 @@
     "password": "Lozinka",
     "passwordHint": "Najmanje 8 znakova",
     "terms": "Nastavkom prihvaćaš uvjete korištenja i pravila privatnosti.",
-    "haveAccount": "Već imaš račun?",
-    "logIn": "Prijavi se",
-    "heading": "Pridruži se studentima u blizini",
-    "lead": "Sveučilišnim e-mailom brže ćeš se potvrditi."
+    "heading": "Izradi svoj račun"
   },
   "validation": {
     "email": "Unesi ispravnu e-mail adresu",
