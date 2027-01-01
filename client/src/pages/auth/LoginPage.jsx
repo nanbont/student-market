@@ -32,11 +32,16 @@ export default function LoginPage() {
   return (
     <Screen title={t('login.title')} backTo="/welcome">
       <form className={styles.form} onSubmit={handleSubmit(onSubmit)} noValidate>
+        <div className={styles.intro}>
+          <h2 className={styles.heading}>{t('login.heading')}</h2>
+          <p className={styles.lead}>{t('login.lead')}</p>
+        </div>
         {location.state?.passwordChanged && <Alert tone="success">{t('resetPassword.done')}</Alert>}
         <TextField
           label={t('login.email')}
           type="email"
           autoComplete="email"
+          placeholder={t('login.emailPlaceholder')}
           error={formState.errors.email}
           {...register('email')}
         />
@@ -44,6 +49,7 @@ export default function LoginPage() {
           label={t('login.password')}
           type="password"
           autoComplete="current-password"
+          placeholder={t('login.passwordPlaceholder')}
           error={formState.errors.password}
           {...register('password')}
         />

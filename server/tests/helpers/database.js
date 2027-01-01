@@ -6,6 +6,9 @@ let server;
 export async function startTestDatabase() {
   server = await MongoMemoryServer.create();
   await mongoose.connect(server.getUri());
+  // Wait until every index is built. Without this, the first search can run
+  // before the 2dsphere index exists, and $geoNear fails with a 500.
+  await Promise.all(Object.values(mongoose.models).map((model) => model.init()));
 }
 
 export async function clearTestDatabase() {

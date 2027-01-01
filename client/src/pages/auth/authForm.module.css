@@ -4,13 +4,63 @@
   gap: var(--space-4);
 }
 
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.heading {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-extrabold);
+  line-height: 1.2;
+}
+
+.lead {
+  color: var(--color-text-muted);
+}
+
+/* Centred variant with an icon on top (forgot password) */
+.centered {
+  align-items: center;
+  text-align: center;
+}
+
+.iconCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin-bottom: var(--space-3);
+  border-radius: var(--radius-full);
+  color: var(--color-info);
+  background: var(--color-info-soft);
+}
+
 .footer {
   font-size: var(--font-size-sm);
   color: var(--color-text-muted);
   text-align: center;
 }
 
+.footer a,
+.inlineLink {
+  font-weight: var(--font-weight-bold);
+  text-decoration: none;
+}
+
+.footer a:hover,
+.inlineLink:hover {
+  text-decoration: underline;
+}
+
 .inlineLink {
   align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-target-min);
   font-size: var(--font-size-sm);
 }

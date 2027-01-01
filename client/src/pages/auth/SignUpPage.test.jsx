@@ -6,10 +6,14 @@ import { mockApi } from '../../test/mockApi.js';
 import SignUpPage from './SignUpPage.jsx';
 
 const universities = [{ id: 'uni-1', name: 'University of Rijeka', city: 'Rijeka' }];
+const twoUniversities = [
+  ...universities,
+  { id: 'uni-2', name: 'University of Messina', city: 'Messina' },
+];
 
 describe('SignUpPage', () => {
-  it('lists universities and validates the password length', async () => {
-    mockApi({ 'GET /api/universities': { json: { universities } } });
+  it('lists universities when there are several and validates the password length', async () => {
+    mockApi({ 'GET /api/universities': { json: { universities: twoUniversities } } });
     renderPage(<SignUpPage />, { path: '/signup' });
     const user = userEvent.setup();
 
@@ -26,7 +30,7 @@ describe('SignUpPage', () => {
     );
   });
 
-  it('creates the account and continues to verification', async () => {
+  it('fills in the only university and continues to verification', async () => {
     const calls = mockApi({
       'GET /api/universities': { json: { universities } },
       'POST /api/auth/register': { status: 201, json: { user: { id: '1' } } },
@@ -36,10 +40,7 @@ describe('SignUpPage', () => {
 
     await user.type(screen.getByLabelText('Full name'), 'Javier Garcia');
     await user.type(screen.getByLabelText('Email'), 'javier@example.com');
-    await user.selectOptions(
-      screen.getByLabelText('University'),
-      await screen.findByRole('option', { name: /Rijeka/ }),
-    );
+    expect(screen.queryByLabelText('University')).not.toBeInTheDocument();
     await user.type(screen.getByLabelText('Password'), 'long-enough-password');
     await user.click(screen.getByRole('button', { name: 'Continue' }));
 

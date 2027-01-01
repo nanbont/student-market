@@ -23,7 +23,7 @@ describe('SearchPage', () => {
 
     expect(await screen.findByText('ThinkPad T480')).toBeInTheDocument();
     expect(screen.getByText('€220 · 1.1 km')).toBeInTheDocument();
-    expect(screen.getByText('Verified student')).toBeInTheDocument();
+    expect(screen.getByText('Verified')).toBeInTheDocument();
   });
 
   it('offers to remove filters and save the search when nothing matches', async () => {

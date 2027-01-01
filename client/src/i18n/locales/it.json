@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Student Market",
+    "name": "Student Marketplace",
     "tagline": "Compra, vendi, affitta e condividi con studenti verificati vicino al tuo campus."
   },
   "nav": {
@@ -29,7 +29,7 @@
     "tryAgain": "Riprova"
   },
   "verification": {
-    "badge": "Studente verificato"
+    "badge": "Verificato"
   },
   "errors": {
     "UNKNOWN_ERROR": "Qualcosa è andato storto. Riprova.",
@@ -96,7 +96,11 @@
     "forgotPassword": "Password dimenticata?",
     "submit": "Accedi",
     "newHere": "Sei nuovo?",
-    "createAccount": "Crea un account"
+    "createAccount": "Crea un account",
+    "heading": "Bentornato",
+    "lead": "Accedi con la tua email universitaria o personale.",
+    "emailPlaceholder": "nome@student.uniri.hr",
+    "passwordPlaceholder": "Inserisci la password"
   },
   "signUp": {
     "title": "Crea un account",
@@ -107,8 +111,7 @@
     "password": "Password",
     "passwordHint": "Almeno 8 caratteri",
     "terms": "Continuando accetti i termini e l'informativa sulla privacy.",
-    "haveAccount": "Hai già un account?",
-    "logIn": "Accedi"
+    "heading": "Crea il tuo account"
   },
   "validation": {
     "email": "Inserisci un indirizzo email valido",
@@ -135,7 +138,8 @@
     "email": "Email",
     "submit": "Invia il link",
     "validity": "Il link è valido per 30 minuti.",
-    "sent": "Se esiste un account con questa email, abbiamo inviato un link. Controlla la posta."
+    "sent": "Se esiste un account con questa email, abbiamo inviato un link. Controlla la posta.",
+    "heading": "Hai dimenticato la password?"
   },
   "resetPassword": {
     "title": "Scegli una nuova password",

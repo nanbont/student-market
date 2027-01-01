@@ -1,4 +1,5 @@
-import { Link, useNavigate } from 'react-router';
+import { useEffect } from 'react';
+import { useNavigate } from 'react-router';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -26,9 +27,16 @@ export default function SignUpPage() {
   const errorMessage = useErrorMessage();
   const signUp = useRegister();
   const { data: universities = [] } = useUniversities();
-  const { register, handleSubmit, formState, setError } = useForm({
+  const { register, handleSubmit, formState, setError, setValue } = useForm({
     resolver: zodResolver(signUpSchema),
   });
+
+  // With a single university there is nothing to choose, so the field is hidden
+  // and filled in, as in the design (S2.1). With more, the student picks one.
+  const onlyUniversity = universities.length === 1 ? universities[0] : null;
+  useEffect(() => {
+    if (onlyUniversity) setValue('universityId', onlyUniversity.id);
+  }, [onlyUniversity, setValue]);
 
   const universityOptions = universities.map((university) => ({
     value: university.id,
@@ -46,6 +54,9 @@ export default function SignUpPage() {
   return (
     <Screen title={t('signUp.title')} step={1} backTo="/welcome">
       <form className={styles.form} onSubmit={handleSubmit(onSubmit)} noValidate>
+        <div className={styles.intro}>
+          <h2 className={styles.heading}>{t('signUp.heading')}</h2>
+        </div>
         <TextField
           label={t('signUp.name')}
           autoComplete="name"
@@ -59,13 +70,17 @@ export default function SignUpPage() {
           error={formState.errors.email}
           {...register('email')}
         />
-        <SelectField
-          label={t('signUp.university')}
-          placeholder={t('signUp.chooseUniversity')}
-          options={universityOptions}
-          error={formState.errors.universityId}
-          {...register('universityId')}
-        />
+        {onlyUniversity ? (
+          <input type="hidden" {...register('universityId')} />
+        ) : (
+          <SelectField
+            label={t('signUp.university')}
+            placeholder={t('signUp.chooseUniversity')}
+            options={universityOptions}
+            error={formState.errors.universityId}
+            {...register('universityId')}
+          />
+        )}
         <TextField
           label={t('signUp.password')}
           type="password"
@@ -79,9 +94,6 @@ export default function SignUpPage() {
           {t('common.continue')}
         </Button>
         <p className={styles.footer}>{t('signUp.terms')}</p>
-        <p className={styles.footer}>
-          {t('signUp.haveAccount')} <Link to="/login">{t('signUp.logIn')}</Link>
-        </p>
       </form>
     </Screen>
   );
