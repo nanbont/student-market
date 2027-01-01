@@ -470,7 +470,8 @@
     "photoOf": "Photo {{number}} of {{total}}",
     "condition": "{{condition}} condition",
     "share": "Share",
-    "linkCopied": "Link copied"
+    "linkCopied": "Link copied",
+    "checkDates": "Check dates"
   },
   "mapPage": {
     "title": "Map",
@@ -583,5 +584,166 @@
     "suggestions": "Suggestions",
     "recent": "Recent searches",
     "popular": "Popular near campus"
+  },
+  "calendar": {
+    "previous": "Previous month",
+    "next": "Next month"
+  },
+  "flowList": {
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "upcomingCount_one": "{{count}} upcoming",
+    "upcomingCount_other": "{{count}} upcoming",
+    "pastCount_one": "{{count}} past",
+    "pastCount_other": "{{count}} past",
+    "youSell": "You sell",
+    "openHint": "Open a reservation to see the pickup code and the meeting point."
+  },
+  "reserveFlow": {
+    "title": "Reserve",
+    "day": "Pickup day",
+    "time": "Time",
+    "meetingPoint": "Meeting point",
+    "publicSpot": "Suggested public spot",
+    "sellerWindow": "The seller has 24 h to confirm, or the reservation expires.",
+    "toPayment": "Continue to payment"
+  },
+  "payment": {
+    "title": "Payment",
+    "confirmTitle": "Confirm",
+    "fee": "Service fee ({{percent}}%)",
+    "pickup": "Pickup",
+    "total": "Total",
+    "payWith": "Pay with",
+    "testCard": "Test payment",
+    "testCardText": "This demo holds the money without charging a real card.",
+    "feeNote": "The {{percent}}% fee pays for this: your money is held until you confirm the pickup.",
+    "pay": "Pay {{amount}}",
+    "reserveFree": "Reserve for free"
+  },
+  "reservationFlow": {
+    "notFound": "This reservation was not found.",
+    "pickup": "Pickup",
+    "where": "Where",
+    "seller": "Seller",
+    "buyer": "Buyer",
+    "refund": "Refund",
+    "home": "Back to Home",
+    "waitingTitle": "Waiting for the seller",
+    "waitingText": "{{seller}} has 24 h to confirm the pickup time. If not, you get a full refund.",
+    "heldNote": "Your {{total}} is held by the app until the pickup.",
+    "cancel": "Cancel reservation",
+    "keep": "Keep reservation",
+    "cancelTitle": "Cancel this reservation?",
+    "cancelText": "Free until 2 hours before the pickup. You get the full {{total}} back, and {{seller}} is told right away.",
+    "pickupTitle": "Pickup",
+    "question": "Did you get the item, and is it as described?",
+    "yesPickup": "Yes, confirm pickup",
+    "sellerNoShow": "The seller did not show up",
+    "noShowRefund": "If the seller doesn't come, you get a full refund.",
+    "reservedTitle": "Reserved",
+    "qrLabel": "Pickup code {{code}}",
+    "showCode": "Show this code at pickup, or read out {{code}}.",
+    "atPickup": "I'm at the pickup",
+    "addToCalendar": "Add to calendar",
+    "calendarTitle": "Pickup: {{item}}",
+    "newTitle": "New reservation",
+    "paidHeld": "{{price}} · paid, held by the app",
+    "confirmWindow": "Confirm within 24 h, or {{buyer}} gets a full refund.",
+    "confirmTime": "Confirm pickup time",
+    "decline": "Decline",
+    "codeTitle": "Pickup code",
+    "enterCode": "Enter {{buyer}}'s code",
+    "codeText": "This confirms that you met at the pickup spot and {{buyer}} received the {{item}}.",
+    "codeLabel": "Pickup code",
+    "confirmCode": "Confirm pickup",
+    "buyerNoShow": "The buyer didn't come",
+    "pickedUpTitle": "Pickup confirmed",
+    "sentTo": "{{price}} was sent to {{seller}}.",
+    "onItsWay": "{{price}} is on its way to you.",
+    "refundTitle": "Full refund on its way",
+    "refundText": {
+      "canceled": "The reservation was cancelled. We're refunding your {{total}}.",
+      "expired": "The seller didn't confirm in time. We're refunding your {{total}}.",
+      "seller_no_show": "The seller didn't come. We're refunding your {{total}}."
+    },
+    "sellerWarned": "The seller got a warning. Repeated no-shows suspend an account.",
+    "similar": "Find a similar item",
+    "buyerNoShowTitle": {
+      "buyer": "You missed the pickup",
+      "seller": "Buyer didn't come"
+    },
+    "buyerNoShowText": {
+      "buyer": "The seller reported that you didn't come to the pickup.",
+      "seller": "{{buyer}} didn't come to the pickup. Your item is listed again."
+    },
+    "buyerWarned": "Repeated no-shows suspend an account.",
+    "seeListing": "See my listing",
+    "cancelledTitle": "Reservation cancelled",
+    "cancelledText": "The money was returned to {{buyer}}, and the item is listed again."
+  },
+  "bookFlow": {
+    "title": "Choose dates",
+    "from": "From",
+    "until": "Until",
+    "message": "Message to the owner (optional)",
+    "takenNote": "Dates that are already booked can't be requested.",
+    "send": "Send request"
+  },
+  "bookingFlow": {
+    "title": "Room request",
+    "notFound": "This request was not found.",
+    "sentTitle": "Request sent",
+    "sentText": "{{owner}} has 24 hours to answer. You pay only after the request is accepted.",
+    "waiting": "Waiting",
+    "firstMonth": "First month",
+    "rentTotal": "Rent",
+    "depositHeld": "Deposit (held)",
+    "fee": "Service fee ({{percent}}% of rent)",
+    "depositNote": "The app holds the deposit, not the owner, until move-out.",
+    "newTitle": "New request",
+    "student": "Student",
+    "room": "Room",
+    "dates": "Dates",
+    "messageFrom": "Message from {{student}}",
+    "answerWindow": "Answer within 24 h, or the request expires.",
+    "decline": "Decline",
+    "accept": "Accept",
+    "waitingPayTitle": "Waiting for payment",
+    "waitingPayText": "You accepted. {{student}} now pays the rent and the deposit in the app.",
+    "moveOutTitle": "Move-out check",
+    "moveOut": "Move out",
+    "moveIn": "Move in",
+    "moveOutQuestion": "Returned on time and undamaged?",
+    "allFine": "Yes, all fine",
+    "allFineText": "Deposit goes back to {{student}}",
+    "problem": "No, late or damaged",
+    "problemText": "Keep part of the deposit and say why",
+    "keptLabel": "Amount to keep (up to {{max}})",
+    "noteLabel": "What happened",
+    "confirm": "Confirm",
+    "confirmedTitle": "Booking confirmed",
+    "blocked": "These dates are now blocked for others.",
+    "calendarTitle": "Move in: {{room}}",
+    "returnedTitle": "Deposit returned",
+    "returnedText": {
+      "student": "Your {{amount}} deposit is on its way back.",
+      "owner": "The {{amount}} deposit went back to the student."
+    },
+    "problemTitle": "Problem confirmed",
+    "used": "Used for the damage",
+    "returnedTo": {
+      "student": "Returned to you",
+      "owner": "Returned to the student"
+    },
+    "notAcceptedTitle": {
+      "student": "Request not accepted",
+      "owner": "Request closed"
+    },
+    "notAcceptedText": {
+      "student": "{{owner}} declined or didn't answer in 24 h. No money was taken.",
+      "owner": "You declined the request from {{student}}, or it expired."
+    },
+    "similar": "See similar rooms"
   }
 }

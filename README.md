@@ -25,8 +25,8 @@ In Messina I tried to buy a used iPhone on Vinted. Most of the sellers who wrote
 
 My survey of 25 students from 9 countries showed I'm not alone:
 
-| 64% | 16% | 76% |
-|:---:|:---:|:---:|
+|                64%                |                   16%                   |                        76%                         |
+| :-------------------------------: | :-------------------------------------: | :------------------------------------------------: |
 | have faced scams or fake accounts | feel safe trading with strangers online | would use a marketplace for verified students only |
 
 So this project asks one question:
@@ -45,12 +45,12 @@ So this project asks one question:
 
 ## How it came together
 
-| | Step | What's inside |
-|---|---|---|
-| 1 | **[Research and personas](docs/assignments/Assignment_1_Research_and_Personas.pdf)** | Market analysis, a competitive audit of four platforms, a survey of 25 students from 9 countries, two follow-up interviews and four personas |
-| 2 | **[Process flows and wireframes](docs/assignments/Assignment_2_Process_Flows_and_Wireframes.pdf)** | Five process flows with every error path, 52 numbered wireframes and a first clickable prototype |
-| 3 | **[High-fidelity prototype and testing](docs/assignments/Assignment_3_Prototype_and_Evaluation.pdf)** | 73 frames from one design system, 253 prototype interactions, an expert review, a usability test with 7 students, and a version 3 that fixes what the test found |
-| 4 | **[The web app](#the-app)** | The design built as a real full-stack app: React, Express and MongoDB, with tests and continuous integration |
+|     | Step                                                                                                  | What's inside                                                                                                                                                    |
+| --- | ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | **[Research and personas](docs/assignments/Assignment_1_Research_and_Personas.pdf)**                  | Market analysis, a competitive audit of four platforms, a survey of 25 students from 9 countries, two follow-up interviews and four personas                     |
+| 2   | **[Process flows and wireframes](docs/assignments/Assignment_2_Process_Flows_and_Wireframes.pdf)**    | Five process flows with every error path, 52 numbered wireframes and a first clickable prototype                                                                 |
+| 3   | **[High-fidelity prototype and testing](docs/assignments/Assignment_3_Prototype_and_Evaluation.pdf)** | 73 frames from one design system, 253 prototype interactions, an expert review, a usability test with 7 students, and a version 3 that fixes what the test found |
+| 4   | **[The web app](#the-app)**                                                                           | The design built as a real full-stack app: React, Express and MongoDB, with tests and continuous integration                                                     |
 
 ---
 
@@ -119,6 +119,7 @@ Student Marketplace works for any university. Universities, campuses and safe pi
 - **Buying:** the price is held until pickup, confirmed with a 4-digit code, with cancellation and no-show rules.
 - **Rooms and rentals:** date requests, accept or decline within 24 hours, rent and a separate deposit, and a move-out check.
 - **Languages and themes:** English, Croatian and Italian, and a dark mode.
+- **Installable:** on a phone, "Add to Home Screen" opens it full screen with its own icon. On a laptop it uses a side menu and a wider layout.
 
 ### Stack
 
@@ -127,7 +128,7 @@ Student Marketplace works for any university. Universities, campuses and safe pi
 | Client   | React 19, Vite, React Router, TanStack Query, React Hook Form + Zod, i18next, CSS Modules |
 | Server   | Node.js 22, Express 5 (ESM), Zod, Mongoose, JWT in an httpOnly cookie, Multer             |
 | Database | MongoDB (Atlas in production)                                                             |
-| Tests    | Vitest, Supertest, mongodb-memory-server, Testing Library, GitHub Actions                |
+| Tests    | Vitest, Supertest, mongodb-memory-server, Testing Library, GitHub Actions                 |
 | Hosting  | Vercel (client), Render (API), MongoDB Atlas                                              |
 
 ### Project structure
@@ -207,16 +208,17 @@ The server checks these at startup and stops with a clear message if one is miss
 
 ### Scripts
 
-| Where  | Script                            | What it does                       |
-| ------ | --------------------------------- | ---------------------------------- |
-| both   | `npm run dev`                     | start in watch mode                |
-| both   | `npm run lint`                    | ESLint                             |
-| both   | `npm run format`                  | Prettier (write)                   |
-| server | `npm test`                        | API tests (in-memory MongoDB)      |
-| server | `npm run seed`                    | create or update seed universities |
-| server | `npm run create-admin -- <email>` | make an existing account admin     |
-| client | `npm test`                        | component tests                    |
-| client | `npm run build`                   | production build into `dist/`      |
+| Where  | Script                                             | What it does                       |
+| ------ | -------------------------------------------------- | ---------------------------------- |
+| both   | `npm run dev`                                      | start in watch mode                |
+| both   | `npm run lint`                                     | ESLint                             |
+| both   | `npm run format`                                   | Prettier (write)                   |
+| server | `npm test`                                         | API tests (in-memory MongoDB)      |
+| server | `npm run seed`                                     | create or update seed universities |
+| server | `npm run create-admin -- <email>`                  | make an existing account admin     |
+| server | `npm run create-demo -- <email> <password> [name]` | create a verified demo account     |
+| client | `npm test`                                         | component tests                    |
+| client | `npm run build`                                    | production build into `dist/`      |
 
 The first `npm test` downloads a MongoDB binary for the in-memory test database (about 100 MB, cached afterwards).
 
@@ -225,6 +227,7 @@ The first `npm test` downloads a MongoDB binary for the in-memory test database 
 - New accounts are in **browse-only mode**: they can look around, but not post, message or reserve.
 - Students verify with a **university email** (6-digit code, valid 10 minutes, 3 tries, new code after 60 s; the email's domain must belong to their university, subdomains included) or an **ESNcard** photo that an admin reviews.
 - Emails are not sent yet: codes and reset links are **printed in the server console** (in the Render logs in production).
+- For a quick demo without email, `npm run create-demo -- demo@example.com <password> "Demo Student"` creates a verified account. Run it with the production `MONGODB_URI` to use it on the live app.
 - To review ESNcards, make yourself admin with `npm run create-admin -- you@example.com`, then open Profile → ESNcard reviews.
 - ESNcard photos are deleted as soon as they are approved or rejected. Until cloud storage is added, Render's free plan loses uploaded files when the server restarts.
 

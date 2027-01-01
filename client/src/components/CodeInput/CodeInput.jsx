@@ -2,18 +2,18 @@ import styles from './CodeInput.module.css';
 
 const LENGTH = 6;
 
-export default function CodeInput({ value, onChange, label, invalid }) {
-  const digits = value.padEnd(LENGTH).split('');
+export default function CodeInput({ value, onChange, label, invalid, length = LENGTH }) {
+  const digits = value.padEnd(length).split('');
 
   return (
     <div className={styles.wrapper}>
       <input
         className={styles.input}
         value={value}
-        onChange={(event) => onChange(event.target.value.replace(/\D/g, '').slice(0, LENGTH))}
+        onChange={(event) => onChange(event.target.value.replace(/\D/g, '').slice(0, length))}
         inputMode="numeric"
         autoComplete="one-time-code"
-        maxLength={LENGTH}
+        maxLength={length}
         aria-label={label}
         aria-invalid={invalid}
         autoFocus

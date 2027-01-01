@@ -17,6 +17,11 @@ import HomePage from './pages/HomePage.jsx';
 import SearchPage from './pages/browse/SearchPage.jsx';
 import SearchStartPage from './pages/browse/SearchStartPage.jsx';
 import FiltersPage from './pages/browse/FiltersPage.jsx';
+import ReservePage from './pages/reservations/ReservePage.jsx';
+import PaymentPage from './pages/reservations/PaymentPage.jsx';
+import ReservationPage from './pages/reservations/ReservationPage.jsx';
+import BookDatesPage from './pages/bookings/BookDatesPage.jsx';
+import BookingPage from './pages/bookings/BookingPage.jsx';
 import ItemPage from './pages/browse/ItemPage.jsx';
 import SellPage from './pages/sell/SellPage.jsx';
 import DetailsStep from './pages/sell/DetailsStep.jsx';
@@ -58,6 +63,8 @@ export const router = createBrowserRouter([
           { path: 'listings/:id', element: <ItemPage /> },
           { path: 'search/start', element: <SearchStartPage /> },
           { path: 'search/filters', element: <FiltersPage /> },
+          { path: 'reservations/:id', element: <ReservationPage /> },
+          { path: 'bookings/:id', element: <BookingPage /> },
           {
             element: <RequireVerified />,
             children: [
@@ -66,6 +73,9 @@ export const router = createBrowserRouter([
               { path: 'sell/:id/pickup', element: <PickupStep /> },
               { path: 'sell/preview', element: <PreviewPage /> },
               { path: 'sell/published', element: <PublishedPage /> },
+              { path: 'listings/:id/reserve', element: <ReservePage /> },
+              { path: 'listings/:id/pay', element: <PaymentPage /> },
+              { path: 'listings/:id/book', element: <BookDatesPage /> },
             ],
           },
           {

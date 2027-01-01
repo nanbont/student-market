@@ -473,7 +473,8 @@
     "photoOf": "Fotografija {{number}} od {{total}}",
     "condition": "Stanje: {{condition}}",
     "share": "Podijeli",
-    "linkCopied": "Poveznica kopirana"
+    "linkCopied": "Poveznica kopirana",
+    "checkDates": "Provjeri datume"
   },
   "mapPage": {
     "title": "Karta",
@@ -587,5 +588,168 @@
     "suggestions": "Prijedlozi",
     "recent": "Nedavne pretrage",
     "popular": "Popularno blizu kampusa"
+  },
+  "calendar": {
+    "previous": "Prethodni mjesec",
+    "next": "Sljedeći mjesec"
+  },
+  "flowList": {
+    "upcoming": "Nadolazeće",
+    "past": "Prošlo",
+    "upcomingCount_one": "{{count}} nadolazeće",
+    "upcomingCount_few": "{{count}} nadolazeća",
+    "upcomingCount_other": "{{count}} nadolazećih",
+    "pastCount_one": "{{count}} prošlo",
+    "pastCount_few": "{{count}} prošla",
+    "pastCount_other": "{{count}} prošlih",
+    "youSell": "Ti prodaješ",
+    "openHint": "Otvori rezervaciju da vidiš kod za preuzimanje i mjesto susreta."
+  },
+  "reserveFlow": {
+    "title": "Rezerviraj",
+    "day": "Dan preuzimanja",
+    "time": "Vrijeme",
+    "meetingPoint": "Mjesto susreta",
+    "publicSpot": "Predloženo javno mjesto",
+    "sellerWindow": "Prodavač ima 24 h za potvrdu, inače rezervacija istječe.",
+    "toPayment": "Nastavi na plaćanje"
+  },
+  "payment": {
+    "title": "Plaćanje",
+    "confirmTitle": "Potvrda",
+    "fee": "Naknada za uslugu ({{percent}} %)",
+    "pickup": "Preuzimanje",
+    "total": "Ukupno",
+    "payWith": "Plati s",
+    "testCard": "Testno plaćanje",
+    "testCardText": "Ova demo verzija zadržava novac bez terećenja prave kartice.",
+    "feeNote": "Naknada od {{percent}} % služi za ovo: novac se zadržava dok ne potvrdiš preuzimanje.",
+    "pay": "Plati {{amount}}",
+    "reserveFree": "Rezerviraj besplatno"
+  },
+  "reservationFlow": {
+    "notFound": "Rezervacija nije pronađena.",
+    "pickup": "Preuzimanje",
+    "where": "Gdje",
+    "seller": "Prodavač",
+    "buyer": "Kupac",
+    "refund": "Povrat",
+    "home": "Natrag na početnu",
+    "waitingTitle": "Čeka se prodavač",
+    "waitingText": "{{seller}} ima 24 h da potvrdi vrijeme preuzimanja. Ako ne potvrdi, dobivaš puni povrat.",
+    "heldNote": "Aplikacija zadržava tvojih {{total}} do preuzimanja.",
+    "cancel": "Otkaži rezervaciju",
+    "keep": "Zadrži rezervaciju",
+    "cancelTitle": "Otkazati ovu rezervaciju?",
+    "cancelText": "Besplatno do 2 sata prije preuzimanja. Dobivaš natrag cijelih {{total}}, a {{seller}} odmah dobiva obavijest.",
+    "pickupTitle": "Preuzimanje",
+    "question": "Jesi li dobio predmet i odgovara li opisu?",
+    "yesPickup": "Da, potvrdi preuzimanje",
+    "sellerNoShow": "Prodavač nije došao",
+    "noShowRefund": "Ako prodavač ne dođe, dobivaš puni povrat.",
+    "reservedTitle": "Rezervirano",
+    "qrLabel": "Kod za preuzimanje {{code}}",
+    "showCode": "Pokaži ovaj kod pri preuzimanju ili izgovori {{code}}.",
+    "atPickup": "Na mjestu preuzimanja sam",
+    "addToCalendar": "Dodaj u kalendar",
+    "calendarTitle": "Preuzimanje: {{item}}",
+    "newTitle": "Nova rezervacija",
+    "paidHeld": "{{price}} · plaćeno, zadržava aplikacija",
+    "confirmWindow": "Potvrdi u roku od 24 h, inače {{buyer}} dobiva puni povrat.",
+    "confirmTime": "Potvrdi vrijeme preuzimanja",
+    "decline": "Odbij",
+    "codeTitle": "Kod za preuzimanje",
+    "enterCode": "Upiši kod ({{buyer}})",
+    "codeText": "Ovim potvrđuješ da ste se našli na mjestu preuzimanja i da je {{buyer}} preuzeo predmet: {{item}}.",
+    "codeLabel": "Kod za preuzimanje",
+    "confirmCode": "Potvrdi preuzimanje",
+    "buyerNoShow": "Kupac nije došao",
+    "pickedUpTitle": "Preuzimanje potvrđeno",
+    "sentTo": "{{price}} poslano je korisniku {{seller}}.",
+    "onItsWay": "{{price}} stiže ti.",
+    "refundTitle": "Puni povrat je na putu",
+    "refundText": {
+      "canceled": "Rezervacija je otkazana. Vraćamo ti {{total}}.",
+      "expired": "Prodavač nije potvrdio na vrijeme. Vraćamo ti {{total}}.",
+      "seller_no_show": "Prodavač nije došao. Vraćamo ti {{total}}."
+    },
+    "sellerWarned": "Prodavač je dobio upozorenje. Ponovljeni nedolasci blokiraju račun.",
+    "similar": "Pronađi sličan predmet",
+    "buyerNoShowTitle": {
+      "buyer": "Propustio si preuzimanje",
+      "seller": "Kupac nije došao"
+    },
+    "buyerNoShowText": {
+      "buyer": "Prodavač je prijavio da nisi došao na preuzimanje.",
+      "seller": "{{buyer}} nije došao na preuzimanje. Tvoj je predmet ponovno objavljen."
+    },
+    "buyerWarned": "Ponovljeni nedolasci blokiraju račun.",
+    "seeListing": "Pogledaj svoj oglas",
+    "cancelledTitle": "Rezervacija otkazana",
+    "cancelledText": "Novac je vraćen korisniku {{buyer}}, a predmet je ponovno objavljen."
+  },
+  "bookFlow": {
+    "title": "Odaberi datume",
+    "from": "Od",
+    "until": "Do",
+    "message": "Poruka vlasniku (neobavezno)",
+    "takenNote": "Već rezervirani datumi ne mogu se zatražiti.",
+    "send": "Pošalji zahtjev"
+  },
+  "bookingFlow": {
+    "title": "Zahtjev za sobu",
+    "notFound": "Zahtjev nije pronađen.",
+    "sentTitle": "Zahtjev poslan",
+    "sentText": "{{owner}} ima 24 sata za odgovor. Plaćaš tek kad zahtjev bude prihvaćen.",
+    "waiting": "Na čekanju",
+    "firstMonth": "Prvi mjesec",
+    "rentTotal": "Najam",
+    "depositHeld": "Polog (zadržan)",
+    "fee": "Naknada za uslugu ({{percent}} % najma)",
+    "depositNote": "Polog drži aplikacija, a ne vlasnik, do iseljenja.",
+    "newTitle": "Novi zahtjev",
+    "student": "Student",
+    "room": "Soba",
+    "dates": "Datumi",
+    "messageFrom": "Poruka od: {{student}}",
+    "answerWindow": "Odgovori u roku od 24 h, inače zahtjev istječe.",
+    "decline": "Odbij",
+    "accept": "Prihvati",
+    "waitingPayTitle": "Čeka se plaćanje",
+    "waitingPayText": "Prihvatio si. {{student}} sada plaća najam i polog u aplikaciji.",
+    "moveOutTitle": "Provjera iseljenja",
+    "moveOut": "Iseljenje",
+    "moveIn": "Useljenje",
+    "moveOutQuestion": "Vraćeno na vrijeme i neoštećeno?",
+    "allFine": "Da, sve je u redu",
+    "allFineText": "Polog se vraća korisniku {{student}}",
+    "problem": "Ne, kasno ili oštećeno",
+    "problemText": "Zadrži dio pologa i navedi razlog",
+    "keptLabel": "Iznos koji zadržavaš (do {{max}})",
+    "noteLabel": "Što se dogodilo",
+    "confirm": "Potvrdi",
+    "confirmedTitle": "Rezervacija potvrđena",
+    "blocked": "Ovi su datumi sada zauzeti za druge.",
+    "calendarTitle": "Useljenje: {{room}}",
+    "returnedTitle": "Polog vraćen",
+    "returnedText": {
+      "student": "Tvoj polog od {{amount}} vraća ti se.",
+      "owner": "Polog od {{amount}} vraćen je studentu."
+    },
+    "problemTitle": "Problem potvrđen",
+    "used": "Iskorišteno za štetu",
+    "returnedTo": {
+      "student": "Vraćeno tebi",
+      "owner": "Vraćeno studentu"
+    },
+    "notAcceptedTitle": {
+      "student": "Zahtjev nije prihvaćen",
+      "owner": "Zahtjev zatvoren"
+    },
+    "notAcceptedText": {
+      "student": "{{owner}} je odbio ili nije odgovorio u 24 h. Novac nije naplaćen.",
+      "owner": "Odbio si zahtjev od: {{student}}, ili je istekao."
+    },
+    "similar": "Pogledaj slične sobe"
   }
 }
