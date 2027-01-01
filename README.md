@@ -201,6 +201,9 @@ In development, Vite forwards every `/api` request to `http://localhost:4000`, s
 | `PORT`                | no       | `4000`                  | Port the API listens on                                                                             |
 | `NODE_ENV`            | no       | `development`           | `development`, `test` or `production`                                                               |
 | `STRIPE_SECRET_KEY`   | no       |                         | Stripe test-mode secret key. Without it, payments are held and released by a simulated flow instead |
+| `BREVO_API_KEY`       | no       |                         | Brevo API key for sending emails. Without it, emails are printed in the server console              |
+| `EMAIL_FROM`          | no       |                         | Sender address verified in Brevo (needed together with `BREVO_API_KEY`)                             |
+| `EMAIL_FROM_NAME`     | no       | Student Marketplace     | Sender name shown in the inbox                                                                      |
 
 Generate a secret with `node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"`.
 
@@ -227,7 +230,7 @@ The first `npm test` downloads a MongoDB binary for the in-memory test database 
 
 - New accounts are in **browse-only mode**: they can look around, but not post, message or reserve.
 - Students verify with a **university email** (6-digit code, valid 10 minutes, 3 tries, new code after 60 s; the email's domain must belong to their university, subdomains included) or an **ESNcard** photo that an admin reviews.
-- Emails are not sent yet: codes and reset links are **printed in the server console** (in the Render logs in production).
+- Verification codes and password reset links are sent by email through [Brevo](https://www.brevo.com) when `BREVO_API_KEY` and `EMAIL_FROM` are set. Without them (for example in development), they are printed in the server console.
 - For a quick demo without email, `npm run create-demo -- demo@example.com <password> "Demo Student"` creates a verified account. Run it with the production `MONGODB_URI` to use it on the live app.
 - `npm run seed-demo` fills the marketplace with 15 demo listings (items, rentals, giveaways and rooms) from three demo sellers. Their photos live in `client/public/demo`, so they never disappear. Add `--password <pw>` to be able to log in as a seller and confirm reservations, or `--remove` to delete the demo listings.
 - To review ESNcards, make yourself admin with `npm run create-admin -- you@example.com`, then open Profile → ESNcard reviews.
