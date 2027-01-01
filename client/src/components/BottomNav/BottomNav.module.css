@@ -51,3 +51,61 @@
 .primary.active .icon {
   background: var(--color-primary-hover);
 }
+
+@media (min-width: 900px) {
+  .nav {
+    top: var(--space-4);
+    bottom: var(--space-4);
+    left: var(--space-4);
+    width: 216px;
+    max-width: none;
+    margin: 0;
+    transform: none;
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    height: auto;
+    padding: var(--space-5) var(--space-3);
+  }
+
+  .link {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: var(--space-3);
+    height: 48px;
+    padding: 0 var(--space-3);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-md);
+  }
+
+  .active {
+    background: rgb(255 255 255 / 0.1);
+  }
+
+  .primary {
+    order: -1;
+    margin-bottom: var(--space-4);
+    color: var(--color-on-primary);
+    background: var(--color-primary);
+  }
+
+  .primary .icon {
+    padding: 0;
+    background: none;
+  }
+
+  .primary .label,
+  .primary :global(.visually-hidden) {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip-path: none;
+    white-space: nowrap;
+    font-weight: var(--font-weight-bold);
+  }
+}

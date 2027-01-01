@@ -47,47 +47,26 @@ describe('ItemPage', () => {
     expect(await screen.findByText('ThinkPad T480')).toBeInTheDocument();
   });
 
-  it('lets a verified student request a room and shows the sent dialog', async () => {
-    const room = {
-      ...populatedListing,
-      type: 'sublet',
-      rentPerMonthCents: 30000,
-      depositCents: 20000,
-    };
-    mockApi({
-      'GET /api/listings/l1': { json: { listing: room } },
-      'POST /api/listings/l1/bookings': {
-        status: 201,
-        json: { booking: { id: 'b1', status: 'pending_owner' } },
-      },
-    });
+  it('sends a verified student to choose dates for a room', async () => {
+    const room = { ...populatedListing, type: 'sublet', rentPerMonthCents: 30000 };
+    mockApi({ 'GET /api/listings/l1': { json: { listing: room } } });
     renderPage(<ItemPage />, { path: '/listings/:id', at: '/listings/l1', user });
 
-    fireEvent.click(await screen.findByRole('button', { name: 'Request dates' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Send request' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Check dates' }));
 
-    await waitFor(() => expect(screen.getByText('Request sent')).toBeInTheDocument());
+    await waitFor(() =>
+      expect(screen.getByTestId('current-path')).toHaveTextContent('/listings/l1/book'),
+    );
   });
 
-  it('lets a verified buyer reserve the item and see the confirmation code', async () => {
-    mockApi({
-      'GET /api/listings/l1': { json: { listing: populatedListing } },
-      'POST /api/listings/l1/reservations': {
-        status: 201,
-        json: {
-          reservation: {
-            id: 'r1',
-            status: 'confirmed',
-            pickupCode: '4821',
-          },
-        },
-      },
-    });
+  it('sends a verified buyer to the reserve screen', async () => {
+    mockApi({ 'GET /api/listings/l1': { json: { listing: populatedListing } } });
     renderPage(<ItemPage />, { path: '/listings/:id', at: '/listings/l1', user });
 
     fireEvent.click(await screen.findByRole('button', { name: 'Reserve' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Send reservation request' }));
 
-    await waitFor(() => expect(screen.getByText(/4821/)).toBeInTheDocument());
+    await waitFor(() =>
+      expect(screen.getByTestId('current-path')).toHaveTextContent('/listings/l1/reserve'),
+    );
   });
 });

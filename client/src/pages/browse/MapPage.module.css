@@ -76,3 +76,9 @@
 .selected {
   margin-top: var(--space-4);
 }
+
+@media (min-width: 900px) {
+  .map {
+    height: 520px;
+  }
+}

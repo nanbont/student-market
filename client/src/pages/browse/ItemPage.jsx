@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { useParams } from 'react-router';
+import { useNavigate, useParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { useCurrentUser } from '../../api/auth.js';
 import { useListing } from '../../api/listings.js';
@@ -13,10 +13,6 @@ import Button from '../../components/Button/Button.jsx';
 import Dialog from '../../components/Dialog/Dialog.jsx';
 import { VerifiedIcon } from '../../components/VerifiedBadge/VerifiedBadge.jsx';
 import VerifyPrompt from '../../components/VerifyPrompt/VerifyPrompt.jsx';
-import BookingRequestDialog from '../../components/BookingRequestDialog/BookingRequestDialog.jsx';
-import ButtonLink from '../../components/ButtonLink/ButtonLink.jsx';
-import ReserveDialog from '../../components/ReserveDialog/ReserveDialog.jsx';
-import ReservationStatusDialog from '../../components/ReservationStatusDialog/ReservationStatusDialog.jsx';
 import styles from './ItemPage.module.css';
 
 const PRICE_FIELD = { sell: 'priceCents', rent: 'pricePerDayCents', sublet: 'rentPerMonthCents' };
@@ -160,9 +156,8 @@ function Details({ listing, user }) {
 
 function ActionBar({ listing, user }) {
   const { t } = useTranslation();
+  const navigate = useNavigate();
   const [prompt, setPrompt] = useState(null);
-  const [booking, setBooking] = useState(null);
-  const [reservation, setReservation] = useState(null);
   const isOwn = listing.owner?.id === user.id;
   const bookable = listing.type === 'rent' || listing.type === 'sublet';
 
@@ -170,14 +165,10 @@ function ActionBar({ listing, user }) {
 
   const ask = (action) => {
     if (!user.isVerified) return setPrompt(action);
-    if (action === 'reserve' && bookable) return setPrompt('booking-dialog');
-    if (action === 'reserve' && !bookable) return setPrompt('reserve-dialog');
+    if (action === 'reserve')
+      return navigate(`/listings/${listing.id}/${bookable ? 'book' : 'reserve'}`);
     setPrompt('soon');
   };
-
-  const spot = user.university.campuses
-    .flatMap((campus) => campus.pickupSpots)
-    .find((item) => item.id === listing.pickupSpotId);
 
   return (
     <>
@@ -186,7 +177,7 @@ function ActionBar({ listing, user }) {
           {t('item.message')}
         </Button>
         <Button onClick={() => ask('reserve')}>
-          {bookable ? t('item.requestDates') : t('item.reserve')}
+          {bookable ? t('item.checkDates') : t('item.reserve')}
         </Button>
       </div>
       {prompt === 'soon' && (
@@ -200,48 +191,6 @@ function ActionBar({ listing, user }) {
       )}
       {(prompt === 'message' || prompt === 'reserve') && (
         <VerifyPrompt action={prompt} onClose={() => setPrompt(null)} />
-      )}
-      {prompt === 'booking-dialog' && (
-        <BookingRequestDialog
-          listingId={listing.id}
-          onClose={() => setPrompt(null)}
-          onRequested={(created) => {
-            setPrompt(null);
-            setBooking(created);
-          }}
-        />
-      )}
-      {booking && (
-        <Dialog
-          title={t('booking.sentTitle')}
-          onClose={() => setBooking(null)}
-          actions={
-            <>
-              <Button variant="secondary" onClick={() => setBooking(null)}>
-                {t('booking.close')}
-              </Button>
-              <ButtonLink to="/bookings" onClick={() => setBooking(null)}>
-                {t('booking.viewMine')}
-              </ButtonLink>
-            </>
-          }
-        >
-          {t('booking.sentText')}
-        </Dialog>
-      )}
-      {prompt === 'reserve-dialog' && (
-        <ReserveDialog
-          listingId={listing.id}
-          pickupSpotName={spot?.name}
-          onClose={() => setPrompt(null)}
-          onReserved={(created) => {
-            setPrompt(null);
-            setReservation(created);
-          }}
-        />
-      )}
-      {reservation && (
-        <ReservationStatusDialog reservation={reservation} onClose={() => setReservation(null)} />
       )}
     </>
   );

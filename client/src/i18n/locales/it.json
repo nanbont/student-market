@@ -470,7 +470,8 @@
     "photoOf": "Foto {{number}} di {{total}}",
     "condition": "Condizione: {{condition}}",
     "share": "Condividi",
-    "linkCopied": "Link copiato"
+    "linkCopied": "Link copiato",
+    "checkDates": "Verifica le date"
   },
   "mapPage": {
     "title": "Mappa",
@@ -583,5 +584,166 @@
     "suggestions": "Suggerimenti",
     "recent": "Ricerche recenti",
     "popular": "Popolari vicino al campus"
+  },
+  "calendar": {
+    "previous": "Mese precedente",
+    "next": "Mese successivo"
+  },
+  "flowList": {
+    "upcoming": "In arrivo",
+    "past": "Passati",
+    "upcomingCount_one": "{{count}} in arrivo",
+    "upcomingCount_other": "{{count}} in arrivo",
+    "pastCount_one": "{{count}} passato",
+    "pastCount_other": "{{count}} passati",
+    "youSell": "Vendi tu",
+    "openHint": "Apri una prenotazione per vedere il codice di ritiro e il punto d'incontro."
+  },
+  "reserveFlow": {
+    "title": "Prenota",
+    "day": "Giorno del ritiro",
+    "time": "Ora",
+    "meetingPoint": "Punto d'incontro",
+    "publicSpot": "Luogo pubblico consigliato",
+    "sellerWindow": "Il venditore ha 24 ore per confermare, altrimenti la prenotazione scade.",
+    "toPayment": "Continua al pagamento"
+  },
+  "payment": {
+    "title": "Pagamento",
+    "confirmTitle": "Conferma",
+    "fee": "Commissione di servizio ({{percent}}%)",
+    "pickup": "Ritiro",
+    "total": "Totale",
+    "payWith": "Paga con",
+    "testCard": "Pagamento di prova",
+    "testCardText": "Questa demo trattiene il denaro senza addebitare una carta reale.",
+    "feeNote": "La commissione del {{percent}}% serve a questo: il denaro resta trattenuto finché non confermi il ritiro.",
+    "pay": "Paga {{amount}}",
+    "reserveFree": "Prenota gratis"
+  },
+  "reservationFlow": {
+    "notFound": "Prenotazione non trovata.",
+    "pickup": "Ritiro",
+    "where": "Dove",
+    "seller": "Venditore",
+    "buyer": "Acquirente",
+    "refund": "Rimborso",
+    "home": "Torna alla Home",
+    "waitingTitle": "In attesa del venditore",
+    "waitingText": "{{seller}} ha 24 ore per confermare l'orario. Altrimenti ricevi un rimborso completo.",
+    "heldNote": "L'app trattiene i tuoi {{total}} fino al ritiro.",
+    "cancel": "Annulla prenotazione",
+    "keep": "Mantieni prenotazione",
+    "cancelTitle": "Annullare questa prenotazione?",
+    "cancelText": "Gratis fino a 2 ore prima del ritiro. Ricevi indietro tutti i {{total}} e {{seller}} viene avvisato subito.",
+    "pickupTitle": "Ritiro",
+    "question": "Hai ricevuto l'oggetto ed è come descritto?",
+    "yesPickup": "Sì, conferma il ritiro",
+    "sellerNoShow": "Il venditore non si è presentato",
+    "noShowRefund": "Se il venditore non viene, ricevi un rimborso completo.",
+    "reservedTitle": "Prenotato",
+    "qrLabel": "Codice di ritiro {{code}}",
+    "showCode": "Mostra questo codice al ritiro, oppure leggi {{code}}.",
+    "atPickup": "Sono al ritiro",
+    "addToCalendar": "Aggiungi al calendario",
+    "calendarTitle": "Ritiro: {{item}}",
+    "newTitle": "Nuova prenotazione",
+    "paidHeld": "{{price}} · pagato, trattenuto dall'app",
+    "confirmWindow": "Conferma entro 24 ore, altrimenti {{buyer}} riceve un rimborso completo.",
+    "confirmTime": "Conferma l'orario",
+    "decline": "Rifiuta",
+    "codeTitle": "Codice di ritiro",
+    "enterCode": "Inserisci il codice di {{buyer}}",
+    "codeText": "Così confermi che vi siete incontrati al punto di ritiro e che {{buyer}} ha ricevuto: {{item}}.",
+    "codeLabel": "Codice di ritiro",
+    "confirmCode": "Conferma il ritiro",
+    "buyerNoShow": "L'acquirente non è venuto",
+    "pickedUpTitle": "Ritiro confermato",
+    "sentTo": "{{price}} sono stati inviati a {{seller}}.",
+    "onItsWay": "{{price}} sono in arrivo per te.",
+    "refundTitle": "Rimborso completo in arrivo",
+    "refundText": {
+      "canceled": "La prenotazione è stata annullata. Ti rimborsiamo {{total}}.",
+      "expired": "Il venditore non ha confermato in tempo. Ti rimborsiamo {{total}}.",
+      "seller_no_show": "Il venditore non è venuto. Ti rimborsiamo {{total}}."
+    },
+    "sellerWarned": "Il venditore ha ricevuto un avviso. Le assenze ripetute sospendono l'account.",
+    "similar": "Trova un oggetto simile",
+    "buyerNoShowTitle": {
+      "buyer": "Hai mancato il ritiro",
+      "seller": "L'acquirente non è venuto"
+    },
+    "buyerNoShowText": {
+      "buyer": "Il venditore ha segnalato che non sei venuto al ritiro.",
+      "seller": "{{buyer}} non è venuto al ritiro. Il tuo oggetto è di nuovo in vendita."
+    },
+    "buyerWarned": "Le assenze ripetute sospendono l'account.",
+    "seeListing": "Vedi il mio annuncio",
+    "cancelledTitle": "Prenotazione annullata",
+    "cancelledText": "Il denaro è stato restituito a {{buyer}} e l'oggetto è di nuovo in vendita."
+  },
+  "bookFlow": {
+    "title": "Scegli le date",
+    "from": "Dal",
+    "until": "Al",
+    "message": "Messaggio al proprietario (facoltativo)",
+    "takenNote": "Le date già prenotate non si possono richiedere.",
+    "send": "Invia richiesta"
+  },
+  "bookingFlow": {
+    "title": "Richiesta stanza",
+    "notFound": "Richiesta non trovata.",
+    "sentTitle": "Richiesta inviata",
+    "sentText": "{{owner}} ha 24 ore per rispondere. Paghi solo dopo che la richiesta è accettata.",
+    "waiting": "In attesa",
+    "firstMonth": "Primo mese",
+    "rentTotal": "Noleggio",
+    "depositHeld": "Deposito (trattenuto)",
+    "fee": "Commissione di servizio ({{percent}}% dell'affitto)",
+    "depositNote": "L'app trattiene il deposito, non il proprietario, fino al trasloco.",
+    "newTitle": "Nuova richiesta",
+    "student": "Studente",
+    "room": "Stanza",
+    "dates": "Date",
+    "messageFrom": "Messaggio da {{student}}",
+    "answerWindow": "Rispondi entro 24 ore, altrimenti la richiesta scade.",
+    "decline": "Rifiuta",
+    "accept": "Accetta",
+    "waitingPayTitle": "In attesa del pagamento",
+    "waitingPayText": "Hai accettato. Ora {{student}} paga l'affitto e il deposito nell'app.",
+    "moveOutTitle": "Controllo al trasloco",
+    "moveOut": "Uscita",
+    "moveIn": "Ingresso",
+    "moveOutQuestion": "Restituito in tempo e senza danni?",
+    "allFine": "Sì, tutto a posto",
+    "allFineText": "Il deposito torna a {{student}}",
+    "problem": "No, in ritardo o danneggiato",
+    "problemText": "Trattieni parte del deposito e spiega perché",
+    "keptLabel": "Importo da trattenere (fino a {{max}})",
+    "noteLabel": "Cosa è successo",
+    "confirm": "Conferma",
+    "confirmedTitle": "Prenotazione confermata",
+    "blocked": "Queste date ora sono bloccate per gli altri.",
+    "calendarTitle": "Ingresso: {{room}}",
+    "returnedTitle": "Deposito restituito",
+    "returnedText": {
+      "student": "Il tuo deposito di {{amount}} sta tornando.",
+      "owner": "Il deposito di {{amount}} è tornato allo studente."
+    },
+    "problemTitle": "Problema confermato",
+    "used": "Usato per i danni",
+    "returnedTo": {
+      "student": "Restituito a te",
+      "owner": "Restituito allo studente"
+    },
+    "notAcceptedTitle": {
+      "student": "Richiesta non accettata",
+      "owner": "Richiesta chiusa"
+    },
+    "notAcceptedText": {
+      "student": "{{owner}} ha rifiutato o non ha risposto in 24 ore. Nessun addebito.",
+      "owner": "Hai rifiutato la richiesta di {{student}}, oppure è scaduta."
+    },
+    "similar": "Vedi stanze simili"
   }
 }
