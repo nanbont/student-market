@@ -15,6 +15,8 @@ import VerifiedPage from './pages/verify/VerifiedPage.jsx';
 import ProfileSetupPage from './pages/verify/ProfileSetupPage.jsx';
 import HomePage from './pages/HomePage.jsx';
 import SearchPage from './pages/browse/SearchPage.jsx';
+import SearchStartPage from './pages/browse/SearchStartPage.jsx';
+import FiltersPage from './pages/browse/FiltersPage.jsx';
 import ItemPage from './pages/browse/ItemPage.jsx';
 import SellPage from './pages/sell/SellPage.jsx';
 import DetailsStep from './pages/sell/DetailsStep.jsx';
@@ -54,6 +56,8 @@ export const router = createBrowserRouter([
           { path: 'profile/setup', element: <ProfileSetupPage /> },
           { path: 'sell', element: <SellPage /> },
           { path: 'listings/:id', element: <ItemPage /> },
+          { path: 'search/start', element: <SearchStartPage /> },
+          { path: 'search/filters', element: <FiltersPage /> },
           {
             element: <RequireVerified />,
             children: [

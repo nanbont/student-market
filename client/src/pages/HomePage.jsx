@@ -60,7 +60,8 @@ export default function HomePage() {
 
       <SearchBar
         onSearch={(q) => navigate(`/search?q=${encodeURIComponent(q)}`)}
-        filtersTo="/search"
+        onFocus={() => navigate('/search/start')}
+        filtersTo="/search/filters"
       />
 
       <NextPickupCard />
