@@ -1,10 +1,98 @@
-# Student Market
+<div align="center">
 
-A mobile-first marketplace where verified students buy, sell, rent, sublet and give away things near their campus. Only verified students can post, message or reserve, payments are held by the app until the exchange happens, and every failure case has a clear outcome.
+<img src="docs/assets/banner.png" alt="Student Market: buy, sell, rent and share with verified students near your campus" width="100%">
 
-Student Market works for any university. Universities, campuses and safe pickup spots are data, not code. The repo ships with the University of Rijeka (Campus Trsat) as demo data, because that is where the idea and the user research came from.
+<br>
 
-## Screenshots
+**[Open the live app](https://student-market-gamma-seven.vercel.app/)**
+&nbsp;·&nbsp; **[Try the clickable prototype](https://www.figma.com/proto/2VWmxaqMJ2kAmoFUPnbO96/Student-Marketplace?node-id=141-3&starting-point-node-id=141%3A3&scaling=scale-down)**
+&nbsp;·&nbsp; [Figma file](https://www.figma.com/design/2VWmxaqMJ2kAmoFUPnbO96/Student-Marketplace)
+&nbsp;·&nbsp; [Prototype video](https://youtu.be/DoGq1JPiNLk)
+<br>
+[Assignment 1 (PDF)](docs/assignments/Assignment_1_Research_and_Personas.pdf)
+&nbsp;·&nbsp; [Assignment 2 (PDF)](docs/assignments/Assignment_2_Process_Flows_and_Wireframes.pdf)
+&nbsp;·&nbsp; [Assignment 3 (PDF)](docs/assignments/Assignment_3_Prototype_and_Evaluation.pdf)
+
+<sub>User Interface and Interaction Design · Faculty of Informatics and Digital Technologies, University of Rijeka · 2026</sub>
+
+</div>
+
+---
+
+## The problem
+
+In Messina I tried to buy a used iPhone on Vinted. Most of the sellers who wrote to me were scammers. One moved the chat to WhatsApp, used a police officer as his profile picture and asked me to pay first. I didn't, but it showed me how little protection students have when they trade with strangers.
+
+My survey of 25 students from 9 countries showed I'm not alone:
+
+| 64% | 16% | 76% |
+|:---:|:---:|:---:|
+| have faced scams or fake accounts | feel safe trading with strangers online | would use a marketplace for verified students only |
+
+So this project asks one question:
+
+> **What would a second-hand marketplace look like if only verified students could use it, and the money stayed safe until the item changed hands?**
+
+<br>
+
+<div align="center">
+<img src="docs/assets/showcase.gif" alt="Walkthrough of the high-fidelity prototype: verify, find near campus, meet and confirm, sublet a room" width="100%">
+<br>
+<sub>The high-fidelity prototype: verify as a student, find items near campus, meet and confirm, and sublet a room.</sub>
+</div>
+
+<br>
+
+## How it came together
+
+| | Step | What's inside |
+|---|---|---|
+| 1 | **[Research and personas](docs/assignments/Assignment_1_Research_and_Personas.pdf)** | Market analysis, a competitive audit of four platforms, a survey of 25 students from 9 countries, two follow-up interviews and four personas |
+| 2 | **[Process flows and wireframes](docs/assignments/Assignment_2_Process_Flows_and_Wireframes.pdf)** | Five process flows with every error path, 52 numbered wireframes and a first clickable prototype |
+| 3 | **[High-fidelity prototype and testing](docs/assignments/Assignment_3_Prototype_and_Evaluation.pdf)** | 73 frames from one design system, 253 prototype interactions, an expert review, a usability test with 7 students, and a version 3 that fixes what the test found |
+| 4 | **[The web app](#the-app)** | The design built as a real full-stack app: React, Express and MongoDB, with tests and continuous integration |
+
+---
+
+## Research
+
+- **Four competitors audited:** ZWAP, Facebook Marketplace, Vinted and Njuškalo. General platforms have many users but no trust between them. Student apps focus on one campus, and ZWAP doesn't even require verification. No competitor combines student verification, renting, subletting and giveaways in one app that works at any university.
+- **What students want:** the two most wanted features are "only verified students" (64%) and safe payment inside the app (60%). The items they want most are electronics (84%) and textbooks (60%).
+- **Four personas** from the survey and interviews: Javier, the newcomer; Lucija, the local student going on exchange; Henok, the careful trader; and Mira, the student leaving the city.
+
+## Design
+
+Rules I kept to on every screen:
+
+- **Only verified students can post, message or reserve.** Verification is by university email or an ESNcard.
+- **The app holds the money** until the buyer confirms the pickup with a code, and the price with the fee is shown before paying.
+- **Pickups happen at public spots on campus**, never at someone's home, and the map shows only those spots.
+- **Every error has a way out.** A seller who doesn't come, a wrong item or a declined room request each ends with a clear outcome.
+
+<img src="docs/assets/screens.png" alt="Eight high-fidelity screens: welcome, home in dark mode, search results, item page, payment, pickup code, room listing and room request" width="100%">
+
+## Testing
+
+I tested the prototype remotely in Maze with six real tasks. 10 people opened the test and **7 students finished it**: international, Erasmus and local students aged 21–26, on phone, laptop and tablet. I set the targets and the decision rules before testing.
+
+- **37 of 42 tasks finished (88%).** Every task met its target for success and ease.
+- **SUS 92 of 100.** Paying in the app felt safe: 6.6 of 7.
+- 6 of 7 knew that the app holds the money, and 7 of 7 knew who keeps the deposit.
+
+<p>
+<img src="docs/assets/chart_tasks.png" alt="Success and ease per task" width="49%">
+<img src="docs/assets/chart_sus.png" alt="SUS score per participant" width="49%">
+</p>
+
+**What changed in version 3:** a chat with the room owner while a request is waiting, a "Next pickup" card on Home, a clearer log-in button, a profile photo that opens the profile, short explanations for "ESNcard" and "pickup spot", a cancel option, and the fee explained before paying.
+
+---
+
+## The app
+
+The design is built as a real web app. It is mobile-first and runs in any browser.
+
+**Live:** [student-market-gamma-seven.vercel.app](https://student-market-gamma-seven.vercel.app/)
 
 <table>
 <tr>
@@ -21,22 +109,28 @@ Student Market works for any university. Universities, campuses and safe pickup 
 </tr>
 </table>
 
-## Live
+Student Market works for any university. Universities, campuses and safe pickup spots are data, not code. The repo ships with the University of Rijeka (Campus Trsat) as demo data, because that is where the idea and the user research came from.
 
-- Client: _coming with the first deployment_
-- API health: _coming with the first deployment_
+### What works
 
-## Stack
+- **Accounts and verification:** sign-up, log-in, password reset, and verification by university email code or ESNcard review.
+- **Listings:** sell, rent out, sublet and give away, with photos, drafts and a preview before publishing.
+- **Browsing:** search, filters, sorting by distance from campus, saved searches, and a map of pickup spots.
+- **Buying:** the price is held until pickup, confirmed with a 4-digit code, with cancellation and no-show rules.
+- **Rooms and rentals:** date requests, accept or decline within 24 hours, rent and a separate deposit, and a move-out check.
+- **Languages and themes:** English, Croatian and Italian, and a dark mode.
+
+### Stack
 
 | Part     | Tech                                                                                      |
 | -------- | ----------------------------------------------------------------------------------------- |
 | Client   | React 19, Vite, React Router, TanStack Query, React Hook Form + Zod, i18next, CSS Modules |
 | Server   | Node.js 22, Express 5 (ESM), Zod, Mongoose, JWT in an httpOnly cookie, Multer             |
 | Database | MongoDB (Atlas in production)                                                             |
-| Tests    | Vitest, Supertest, mongodb-memory-server, Testing Library                                 |
+| Tests    | Vitest, Supertest, mongodb-memory-server, Testing Library, GitHub Actions                |
 | Hosting  | Vercel (client), Render (API), MongoDB Atlas                                              |
 
-## Project structure
+### Project structure
 
 ```
 client/                 React app
@@ -45,6 +139,7 @@ client/                 React app
     layouts/            page shells
     lib/api.js          fetch wrapper for /api
     pages/              one component per screen
+    i18n/               translations
     styles/tokens.css   colours, spacing, radius, type scale
   vercel.json           forwards /api to the API, SPA fallback
 server/                 Express API
@@ -54,11 +149,14 @@ server/                 Express API
     controllers/        HTTP in/out
     services/           business logic
     models/             Mongoose schemas
-    middleware/         error handling, later auth
-    utils/
+    middleware/         auth, validation, error handling
   seed/                 seed data (universities)
-  scripts/seed.js
+  scripts/              seed and admin scripts
   tests/
+docs/
+  assignments/          the three course reports (PDF)
+  assets/               images used in this README
+  screenshots/          app screenshots
 render.yaml             Render blueprint for the API
 ```
 
