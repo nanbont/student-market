@@ -39,7 +39,10 @@ const photoSchema = new mongoose.Schema(
   },
 );
 
+export const DEMO_PHOTO_PREFIX = 'demo/';
+
 photoSchema.virtual('url').get(function url() {
+  if (this.filename.startsWith(DEMO_PHOTO_PREFIX)) return `/${this.filename}`;
   return `/api/uploads/${LISTING_PHOTO_FOLDER}/${this.filename}`;
 });
 
