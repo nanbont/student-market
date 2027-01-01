@@ -96,7 +96,9 @@
     "forgotPassword": "Forgot password?",
     "submit": "Log in",
     "newHere": "New here?",
-    "createAccount": "Create an account"
+    "createAccount": "Create an account",
+    "heading": "Welcome back",
+    "lead": "Log in with your university or personal email."
   },
   "signUp": {
     "title": "Create account",
@@ -108,7 +110,9 @@
     "passwordHint": "At least 8 characters",
     "terms": "By continuing you accept the terms and privacy policy.",
     "haveAccount": "Already have an account?",
-    "logIn": "Log in"
+    "logIn": "Log in",
+    "heading": "Join students near you",
+    "lead": "Use your university email to get verified faster."
   },
   "validation": {
     "email": "Enter a valid email address",
@@ -135,7 +139,8 @@
     "email": "Email",
     "submit": "Send reset link",
     "validity": "The link is valid for 30 minutes.",
-    "sent": "If an account exists for this email, we sent a reset link. Check your inbox."
+    "sent": "If an account exists for this email, we sent a reset link. Check your inbox.",
+    "heading": "Forgot your password?"
   },
   "resetPassword": {
     "title": "Choose a new password",

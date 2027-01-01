@@ -32,6 +32,10 @@ export default function LoginPage() {
   return (
     <Screen title={t('login.title')} backTo="/welcome">
       <form className={styles.form} onSubmit={handleSubmit(onSubmit)} noValidate>
+        <div className={styles.intro}>
+          <h2 className={styles.heading}>{t('login.heading')}</h2>
+          <p className={styles.lead}>{t('login.lead')}</p>
+        </div>
         {location.state?.passwordChanged && <Alert tone="success">{t('resetPassword.done')}</Alert>}
         <TextField
           label={t('login.email')}

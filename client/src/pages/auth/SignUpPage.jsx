@@ -46,6 +46,10 @@ export default function SignUpPage() {
   return (
     <Screen title={t('signUp.title')} step={1} backTo="/welcome">
       <form className={styles.form} onSubmit={handleSubmit(onSubmit)} noValidate>
+        <div className={styles.intro}>
+          <h2 className={styles.heading}>{t('signUp.heading')}</h2>
+          <p className={styles.lead}>{t('signUp.lead')}</p>
+        </div>
         <TextField
           label={t('signUp.name')}
           autoComplete="name"

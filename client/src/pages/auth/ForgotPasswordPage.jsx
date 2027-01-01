@@ -29,7 +29,25 @@ export default function ForgotPasswordPage() {
         onSubmit={handleSubmit((values) => forgotPassword.mutate(values))}
         noValidate
       >
-        <p>{t('forgotPassword.intro')}</p>
+        <div className={`${styles.intro} ${styles.centered}`}>
+          <span className={styles.iconCircle} aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24">
+              <rect
+                x="3"
+                y="5"
+                width="18"
+                height="14"
+                rx="3"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+              />
+              <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" strokeWidth="1.8" />
+            </svg>
+          </span>
+          <h2 className={styles.heading}>{t('forgotPassword.heading')}</h2>
+          <p className={styles.lead}>{t('forgotPassword.intro')}</p>
+        </div>
         <TextField
           label={t('forgotPassword.email')}
           type="email"
@@ -42,7 +60,7 @@ export default function ForgotPasswordPage() {
         <Button type="submit" loading={forgotPassword.isPending}>
           {t('forgotPassword.submit')}
         </Button>
-        <p className={styles.footer}>{t('forgotPassword.validity')}</p>
+        <Alert tone="info">{t('forgotPassword.validity')}</Alert>
       </form>
     </Screen>
   );
